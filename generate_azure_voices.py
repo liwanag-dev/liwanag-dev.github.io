@@ -166,11 +166,17 @@ def cast_for_manifest(cast):
     return out
 
 
+def versioned(path):
+    """Add a short content hash so phones that saved a clip offline fetch it again when it is re-recorded."""
+    return path + '?v=' + hashlib.md5((ROOT / path).read_bytes()).hexdigest()[:8]
+
+
 def refresh_manifest(catalog, cast):
     available, by_text = {}, {}
     for clip in catalog['clips']:
         path = clip_path(clip['key'])
         if clip_done(clip):
+            path = versioned(path)
             available[clip['key']] = path
             if clip['kind'] not in ('dialogue', 'narration') and clip['text'] not in by_text:
                 by_text[clip['text']] = path

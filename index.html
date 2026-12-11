@@ -3,6 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<meta name="theme-color" content="#8a5a28">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="華語 Study">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Taiwan Mandarin Study Hub · Textbook, Zhuyin, Oral & Written Tests</title>
 <style>
 @font-face {
@@ -232,6 +240,10 @@ body { font-family: 'Georgia', 'Noto Serif TC', serif; background: var(--bg); co
 .tl-word-ctx{margin-top:8px;padding-top:8px;border-top:1px dashed var(--border);line-height:2}
 .tl-word-ctx-en{color:var(--muted);font-size:12px;line-height:1.4}
 .tl-mini{padding:2px 6px;font-size:12px}
+.app-steps{margin:8px 0 14px 18px;font-size:14px;line-height:1.8}
+.app-box{border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin:10px 0;font-size:14px;line-height:1.6}
+.app-bar{height:8px;border-radius:4px;background:var(--border);overflow:hidden;margin:8px 0}
+.app-bar>div{height:8px;background:var(--accent);width:0}
 .daily-page{max-width:880px}
 .daily-top{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
 .daily-teacher{font-size:15px;padding:10px 16px}
@@ -1523,6 +1535,10 @@ function renderSidebar(){
         <span class="lesson-num">⌂</span>
         <span class="lesson-info"><span class="lesson-zh">All Lessons</span></span>
       </button>
+      <button type="button" class="lesson-btn" onclick="showAppPanel()">
+        <span class="lesson-num" style="font-size:16px">📲</span>
+        <span class="lesson-info"><div class="lesson-zh" style="font-size:13px">Install app & offline</div><div class="lesson-en">${appIsInstalled()?'Installed':'Add to your Home Screen'}</div></span>
+      </button>
       ${LESSONS.map((l,i)=>{
         const p = getLessonProgress(l.id);
         const pct = p.quizBest ? Math.round(p.quizBest*10) : 0;
@@ -1958,6 +1974,63 @@ function answerZDrill(ans){
 }
 
 // Start
+// --- Installable app (PWA): service worker, Home Screen install help, offline recordings ---
+const AUDIO_CACHE='audio-v1';
+function appIsInstalled(){return window.matchMedia?.('(display-mode: standalone)').matches||navigator.standalone===true}
+function appIsIOS(){return /iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)}
+function appAudioUrls(){const c=(window.TAIWAN_AUDIO_MANIFEST||{}).clips||{};return [...new Set(Object.values(c))].map(u=>new URL(u,location.href).href)}
+function appMB(b){return (b/1048576).toFixed(b>1048576*10?0:1)+' MB'}
+let appDl=null;
+async function appOfflineStatus(){
+  const el=document.getElementById('appOfflineStatus');if(!el)return;
+  if(!('caches' in window)){el.textContent='Offline saving is not available in this browser.';return}
+  const want=new Set(appAudioUrls()),keys=await (await caches.open(AUDIO_CACHE)).keys();
+  const have=keys.filter(k=>want.has(k.url)).length;
+  let est='';try{const e=await navigator.storage?.estimate?.();if(e&&e.usage)est=` · ${appMB(e.usage)} used on this device`}catch(e){}
+  el.textContent=`${have} of ${want.size} recordings saved for offline use${est}.`;
+  const bar=document.querySelector('#appDlBar>div');if(bar&&!appDl)bar.style.width=(want.size?100*have/want.size:0)+'%';
+}
+async function appDownloadAudio(){
+  if(appDl){appDl.stop=true;return}
+  if(!('caches' in window))return;
+  try{await navigator.storage?.persist?.()}catch(e){}
+  const btn=document.getElementById('appDlBtn'),bar=document.querySelector('#appDlBar>div'),el=document.getElementById('appOfflineStatus');
+  const cache=await caches.open(AUDIO_CACHE),urls=appAudioUrls(),want=new Set(urls);
+  for(const k of await cache.keys())if(!want.has(k.url))await cache.delete(k);  // drop clips that were re-recorded or removed
+  const have=new Set((await cache.keys()).map(k=>k.url)),todo=urls.filter(u=>!have.has(u));
+  appDl={stop:false};let done=urls.length-todo.length,failed=0,i=0;btn.textContent='■ Pause download';
+  const viaSW=!!navigator.serviceWorker?.controller;
+  async function worker(){
+    while(i<todo.length&&!appDl.stop){const u=todo[i++];
+      try{const r=await fetch(u);if(!r.ok)throw 0;if(viaSW)await r.arrayBuffer();else await cache.put(u,r);done++}catch(e){failed++}
+      bar.style.width=(100*done/urls.length)+'%';el.textContent=`Saving recordings: ${done} of ${urls.length}${failed?` (${failed} failed, try again later)`:''}…`;
+    }
+  }
+  await Promise.all(Array.from({length:6},worker));
+  const stopped=appDl.stop;appDl=null;btn.textContent='⬇ Download all recordings';
+  if(stopped)el.textContent=`Paused at ${done} of ${urls.length}. Press download to continue.`;else await appOfflineStatus();
+}
+async function appClearAudio(){
+  if(appDl)appDl.stop=true;
+  if(!confirm('Remove the saved recordings from this device? Lessons still work online, and you can download them again.'))return;
+  await caches.delete(AUDIO_CACHE);await appOfflineStatus();
+}
+function showAppPanel(){
+  document.getElementById('appDialog')?.remove();closeMobileNav?.();
+  const installed=appIsInstalled(),ios=appIsIOS();
+  const install=installed?'<div class="app-box">✅ <b>Installed.</b> You\'re using the Home Screen app.</div>'
+    :ios?`<div class="app-box"><b>Install on iPhone or iPad</b><ol class="app-steps"><li>Open this page in <b>Safari</b>.</li><li>Tap the <b>Share</b> button (the square with an arrow ⬆︎).</li><li>Scroll down and tap <b>Add to Home Screen</b>, then <b>Add</b>.</li><li>Open <b>華語 Study</b> from your Home Screen.</li></ol></div>`
+    :`<div class="app-box"><b>Install on this device</b><ol class="app-steps"><li><b>iPhone or iPad:</b> open this site in Safari, tap Share ⬆︎, then <b>Add to Home Screen</b>.</li><li><b>Android (Chrome):</b> open the ⋮ menu and tap <b>Install app</b> or <b>Add to Home screen</b>.</li><li><b>Computer (Chrome or Edge):</b> click the install icon at the right of the address bar.</li></ol></div>`;
+  const el=document.createElement('div');el.id='appDialog';el.className='ai-cast-backdrop';
+  el.innerHTML=`<section class="ai-cast-panel" role="dialog" aria-modal="true" aria-label="Install app and offline use"><button class="btn-ghost" style="float:right" onclick="document.getElementById('appDialog').remove()">Close ×</button><h2>📲 Install app & offline use</h2>${install}
+  <div class="app-box"><b>Use it without internet</b><p style="margin:4px 0">Lessons, scripts, pinyin, zhuyin and word lists are saved automatically after your first visit. Recordings are saved as you play them, or all at once here (about 100 MB; use Wi-Fi).</p>
+  <div class="app-bar" id="appDlBar"><div></div></div><div id="appOfflineStatus" class="tl-sub">Checking…</div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button type="button" class="btn" id="appDlBtn" onclick="appDownloadAudio()">⬇ Download all recordings</button><button type="button" class="btn-ghost" onclick="appClearAudio()">Remove saved recordings</button></div>
+  <p class="tl-sub" style="margin-top:8px">iPhone note: iOS may clear saved data if your phone is low on storage or the app goes unused for a few weeks. Just download again.</p></div></section>`;
+  el.addEventListener('click',e=>{if(e.target===el)el.remove()});document.body.appendChild(el);appOfflineStatus();
+}
+if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+
 render();
 if('speechSynthesis' in window){speechSynthesis.addEventListener?.('voiceschanged',refreshVoiceChoices);refreshVoiceChoices();}
 </script>
