@@ -1,0 +1,2248 @@
+{
+  "z1": [
+    {
+      "zh": "注音符號",
+      "py": "zhù yīn fú hào",
+      "en": "Zhuyin, the phonetic symbols",
+      "note": "注音 = mark the sound + 符號 = symbols; Taiwan's official phonetic alphabet, also called Bopomofo.",
+      "context": "注音符號",
+      "context_en": "Zhuyin (phonetic symbols)"
+    },
+    {
+      "zh": "注音",
+      "py": "zhù yīn",
+      "en": "phonetic notation",
+      "note": "Short everyday name: people say 注音 for both the symbols and the Zhuyin keyboard.",
+      "context": "注音符號",
+      "context_en": "Zhuyin (phonetic symbols)"
+    },
+    {
+      "zh": "符號",
+      "py": "fú hào",
+      "en": "symbol, sign",
+      "note": "符 tally/sign + 號 mark; also used for punctuation marks (標點符號).",
+      "context": "注音符號",
+      "context_en": "Zhuyin (phonetic symbols)"
+    },
+    {
+      "zh": "馬",
+      "py": "mǎ",
+      "en": "horse",
+      "note": "ㄇ (m) + ㄚ (a) + ˇ third tone: initial, final and tone in one syllable.",
+      "context": "馬",
+      "context_en": "horse"
+    },
+    {
+      "zh": "你好",
+      "py": "nǐ hǎo",
+      "en": "hello",
+      "note": "Written with two third tones (ㄋㄧˇ ㄏㄠˇ), but the first is said as a rising tone.",
+      "context": "你好",
+      "context_en": "hello"
+    },
+    {
+      "zh": "你",
+      "py": "nǐ",
+      "en": "you",
+      "note": "ㄋ (n) + ㄧ (i) + third tone; the everyday word for you.",
+      "context": "你好",
+      "context_en": "hello"
+    },
+    {
+      "zh": "好",
+      "py": "hǎo",
+      "en": "good, well",
+      "note": "ㄏ (h) + ㄠ (ao) + third tone.",
+      "context": "你好",
+      "context_en": "hello"
+    },
+    {
+      "zh": "謝謝",
+      "py": "xiè xiè",
+      "en": "thank you",
+      "note": "ㄒㄧㄝˋ: the ㄧ glides into ㄝ (eh). Taiwan usually keeps both syllables fourth tone.",
+      "context": "謝謝",
+      "context_en": "thank you"
+    }
+  ],
+  "z2": [
+    {
+      "zh": "包",
+      "py": "bāo",
+      "en": "bag; to wrap",
+      "note": "Example for ㄅ (b): unaspirated, no puff of air. Pinyin b is not a voiced English b.",
+      "context": "包",
+      "context_en": "bag"
+    },
+    {
+      "zh": "跑",
+      "py": "pǎo",
+      "en": "to run",
+      "note": "Example for ㄆ (p): aspirated, a strong puff of air. Compare with 包.",
+      "context": "跑",
+      "context_en": "to run"
+    },
+    {
+      "zh": "大",
+      "py": "dà",
+      "en": "big",
+      "note": "Example for ㄉ (d): unaspirated, no puff of air.",
+      "context": "大",
+      "context_en": "big"
+    },
+    {
+      "zh": "他",
+      "py": "tā",
+      "en": "he, him",
+      "note": "Example for ㄊ (t): aspirated, with a puff of air. Compare with 大.",
+      "context": "他",
+      "context_en": "he"
+    },
+    {
+      "zh": "哥",
+      "py": "gē",
+      "en": "older brother",
+      "note": "Example for ㄍ (g): unaspirated, from the back of the mouth.",
+      "context": "哥",
+      "context_en": "older brother"
+    },
+    {
+      "zh": "看",
+      "py": "kàn",
+      "en": "to look, to watch",
+      "note": "Example for ㄎ (k): the aspirated partner of ㄍ.",
+      "context": "看",
+      "context_en": "to look"
+    },
+    {
+      "zh": "好",
+      "py": "hǎo",
+      "en": "good",
+      "note": "Example for ㄏ (h): rougher than English h, made further back in the throat.",
+      "context": "好",
+      "context_en": "good"
+    },
+    {
+      "zh": "家",
+      "py": "jiā",
+      "en": "home, family",
+      "note": "Example for ㄐ (j): tongue flat and raised, lips slightly spread; never an English j.",
+      "context": "家",
+      "context_en": "home"
+    },
+    {
+      "zh": "去",
+      "py": "qù",
+      "en": "to go",
+      "note": "Example for ㄑ (q): the aspirated partner of ㄐ. ㄑㄩˋ: the pinyin u here is really ü.",
+      "context": "去",
+      "context_en": "to go"
+    },
+    {
+      "zh": "知",
+      "py": "zhī",
+      "en": "to know",
+      "note": "Example for ㄓ (zh): tongue tip curled back, no puff. Written alone, ㄓ needs no vowel symbol.",
+      "context": "知",
+      "context_en": "to know"
+    },
+    {
+      "zh": "吃",
+      "py": "chī",
+      "en": "to eat",
+      "note": "Example for ㄔ (ch): curled tongue with a puff of air.",
+      "context": "吃",
+      "context_en": "to eat"
+    },
+    {
+      "zh": "是",
+      "py": "shì",
+      "en": "to be",
+      "note": "Example for ㄕ (sh): curled tongue; many Taiwan speakers curl it only slightly.",
+      "context": "是",
+      "context_en": "to be"
+    },
+    {
+      "zh": "日",
+      "py": "rì",
+      "en": "sun, day",
+      "note": "Example for ㄖ (r): curled like ㄕ but buzzing, not an English r.",
+      "context": "日",
+      "context_en": "sun, day"
+    },
+    {
+      "zh": "字",
+      "py": "zì",
+      "en": "character, word",
+      "note": "Example for ㄗ (z): flat tongue behind the teeth, like the ds in reads.",
+      "context": "字",
+      "context_en": "character"
+    },
+    {
+      "zh": "次",
+      "py": "cì",
+      "en": "time, occurrence",
+      "note": "Example for ㄘ (c): like ts in cats, with a puff of air.",
+      "context": "次",
+      "context_en": "time (occurrence)"
+    },
+    {
+      "zh": "四",
+      "py": "sì",
+      "en": "four",
+      "note": "Example for ㄙ (s): flat tongue. Contrast with curled 是 shì; mixing them turns four into to be.",
+      "context": "四",
+      "context_en": "four"
+    }
+  ],
+  "z3": [
+    {
+      "zh": "啊",
+      "py": "ā",
+      "en": "ah (exclamation)",
+      "note": "Example for ㄚ (a): mouth wide open, like ah.",
+      "context": "啊",
+      "context_en": "ah"
+    },
+    {
+      "zh": "喔",
+      "py": "ō",
+      "en": "oh (exclamation)",
+      "note": "Example for ㄛ (o): rounded lips; inside words it mostly follows ㄅ ㄆ ㄇ ㄈ (bo, po, mo, fo).",
+      "context": "喔",
+      "context_en": "oh"
+    },
+    {
+      "zh": "鵝",
+      "py": "é",
+      "en": "goose",
+      "note": "Example for ㄜ (e): unrounded uh from the back of the throat; not English e.",
+      "context": "鵝",
+      "context_en": "goose"
+    },
+    {
+      "zh": "謝謝",
+      "py": "xiè xiè",
+      "en": "thank you",
+      "note": "Example for ㄝ (ê): a short eh, almost always after ㄧ or ㄩ, as in ㄒㄧㄝˋ.",
+      "context": "謝謝",
+      "context_en": "thank you"
+    },
+    {
+      "zh": "衣",
+      "py": "yī",
+      "en": "clothes",
+      "note": "Example for ㄧ (i): ee. At the start of a syllable pinyin writes it as y.",
+      "context": "衣",
+      "context_en": "clothes"
+    },
+    {
+      "zh": "屋",
+      "py": "wū",
+      "en": "house",
+      "note": "Example for ㄨ (u): oo with rounded lips. At the start of a syllable pinyin writes w.",
+      "context": "屋",
+      "context_en": "house"
+    },
+    {
+      "zh": "魚",
+      "py": "yú",
+      "en": "fish",
+      "note": "Example for ㄩ (ü): say ee, then round your lips. Pinyin writes yu, but the sound is ü.",
+      "context": "魚",
+      "context_en": "fish"
+    },
+    {
+      "zh": "愛",
+      "py": "ài",
+      "en": "love; to love",
+      "note": "Example for ㄞ (ai): like English eye.",
+      "context": "愛",
+      "context_en": "love"
+    },
+    {
+      "zh": "杯",
+      "py": "bēi",
+      "en": "cup",
+      "note": "Example for ㄟ (ei): like ay in say.",
+      "context": "杯",
+      "context_en": "cup"
+    },
+    {
+      "zh": "澳",
+      "py": "ào",
+      "en": "Australia (first syllable)",
+      "note": "Example for ㄠ (ao): like ow in cow. 澳洲 = Australia.",
+      "context": "澳",
+      "context_en": "Australia (first syllable)"
+    },
+    {
+      "zh": "歐",
+      "py": "ōu",
+      "en": "Europe (first syllable)",
+      "note": "Example for ㄡ (ou): like oh. 歐洲 = Europe.",
+      "context": "歐",
+      "context_en": "Europe (first syllable)"
+    },
+    {
+      "zh": "安",
+      "py": "ān",
+      "en": "peace, safe",
+      "note": "Example for ㄢ (an): ends in n with the tongue behind the teeth.",
+      "context": "安",
+      "context_en": "peace"
+    },
+    {
+      "zh": "恩",
+      "py": "ēn",
+      "en": "kindness, grace",
+      "note": "Example for ㄣ (en): short uh + n.",
+      "context": "恩",
+      "context_en": "kindness"
+    },
+    {
+      "zh": "昂",
+      "py": "áng",
+      "en": "to raise (the head)",
+      "note": "Example for ㄤ (ang): ends in ng at the back of the mouth. Compare 安 ān.",
+      "context": "昂",
+      "context_en": "to raise (the head)"
+    },
+    {
+      "zh": "冷",
+      "py": "lěng",
+      "en": "cold",
+      "note": "Example for ㄥ (eng): uh + ng. Many Taiwan speakers blur eng and en, but keep them apart.",
+      "context": "冷",
+      "context_en": "cold"
+    },
+    {
+      "zh": "二",
+      "py": "èr",
+      "en": "two",
+      "note": "Example for ㄦ (er): tongue curled back. ㄦ stands alone (兒, 二, 耳) or as the erhua ending.",
+      "context": "二",
+      "context_en": "two"
+    }
+  ],
+  "z4": [
+    {
+      "zh": "媽",
+      "py": "mā",
+      "en": "mother",
+      "note": "First tone (high, level): no mark in Zhuyin.",
+      "context": "媽",
+      "context_en": "mother"
+    },
+    {
+      "zh": "麻",
+      "py": "má",
+      "en": "hemp; numb",
+      "note": "Second tone (rising): mark ˊ after the symbols.",
+      "context": "麻",
+      "context_en": "hemp"
+    },
+    {
+      "zh": "馬",
+      "py": "mǎ",
+      "en": "horse",
+      "note": "Third tone (dipping): mark ˇ. In speech it is often just low.",
+      "context": "馬",
+      "context_en": "horse"
+    },
+    {
+      "zh": "罵",
+      "py": "mà",
+      "en": "to scold",
+      "note": "Fourth tone (falling): mark ˋ.",
+      "context": "罵",
+      "context_en": "to scold"
+    },
+    {
+      "zh": "嗎",
+      "py": "ma",
+      "en": "question particle",
+      "note": "Neutral tone: short and light; Zhuyin puts a dot in front: ˙ㄇㄚ.",
+      "context": "嗎",
+      "context_en": "question particle"
+    },
+    {
+      "zh": "你好",
+      "py": "nǐ hǎo",
+      "en": "hello",
+      "note": "Third-tone rule: 3 + 3 is said as 2 + 3, but the dictionary spelling stays nǐ hǎo.",
+      "context": "你好",
+      "context_en": "hello"
+    },
+    {
+      "zh": "不是",
+      "py": "bú shì",
+      "en": "is not",
+      "note": "不 becomes second tone before a fourth tone; Taiwan textbooks print it as ㄅㄨˊ bú.",
+      "context": "不是",
+      "context_en": "is not"
+    },
+    {
+      "zh": "不忙",
+      "py": "bù máng",
+      "en": "not busy",
+      "note": "Before tones 1, 2 and 3, 不 keeps its fourth tone.",
+      "context": "不忙",
+      "context_en": "not busy"
+    }
+  ],
+  "z5": [
+    {
+      "zh": "八",
+      "py": "bā",
+      "en": "eight",
+      "note": "ㄅ + ㄚ, first tone: ㄅㄚ (no tone mark).",
+      "context": "八",
+      "context_en": "eight"
+    },
+    {
+      "zh": "大",
+      "py": "dà",
+      "en": "big",
+      "note": "ㄉ + ㄚ + ˋ: ㄉㄚˋ.",
+      "context": "大",
+      "context_en": "big"
+    },
+    {
+      "zh": "他",
+      "py": "tā",
+      "en": "he, she (spoken)",
+      "note": "ㄊ + ㄚ: ㄊㄚ. 他 he and 她 she sound the same.",
+      "context": "他",
+      "context_en": "he"
+    },
+    {
+      "zh": "好",
+      "py": "hǎo",
+      "en": "good",
+      "note": "ㄏ + ㄠ + ˇ: ㄏㄠˇ.",
+      "context": "好",
+      "context_en": "good"
+    },
+    {
+      "zh": "謝",
+      "py": "xiè",
+      "en": "to thank",
+      "note": "ㄒ + ㄧ + ㄝ + ˋ: three symbols, with ㄧ as the glide in the middle.",
+      "context": "謝",
+      "context_en": "to thank"
+    },
+    {
+      "zh": "台",
+      "py": "tái",
+      "en": "Tai (as in Taiwan)",
+      "note": "ㄊ + ㄞ + ˊ. 台 is the common form; the official form is 臺, which the textbook uses.",
+      "context": "台",
+      "context_en": "Tai (first syllable of Taiwan)"
+    },
+    {
+      "zh": "你好",
+      "py": "nǐ hǎo",
+      "en": "hello",
+      "note": "ㄋㄧˇ ㄏㄠˇ; the first third tone rises in speech.",
+      "context": "你好",
+      "context_en": "hello"
+    },
+    {
+      "zh": "謝謝",
+      "py": "xiè xiè",
+      "en": "thank you",
+      "note": "ㄒㄧㄝˋ ㄒㄧㄝˋ; Taiwan speakers usually say both syllables in full.",
+      "context": "謝謝",
+      "context_en": "thank you"
+    },
+    {
+      "zh": "台灣",
+      "py": "tái wān",
+      "en": "Taiwan",
+      "note": "ㄊㄞˊ ㄨㄢ: 灣 has no initial, so Zhuyin starts with ㄨ where pinyin writes w.",
+      "context": "台灣",
+      "context_en": "Taiwan"
+    },
+    {
+      "zh": "再見",
+      "py": "zài jiàn",
+      "en": "goodbye",
+      "note": "再 again + 見 see: see you again. ㄗㄞˋ ㄐㄧㄢˋ.",
+      "context": "再見",
+      "context_en": "goodbye"
+    },
+    {
+      "zh": "老師",
+      "py": "lǎo shī",
+      "en": "teacher",
+      "note": "Also used as a polite title: 王老師 = Teacher Wang.",
+      "context": "老師",
+      "context_en": "teacher"
+    },
+    {
+      "zh": "學生",
+      "py": "xué shēng",
+      "en": "student",
+      "note": "學 learn + 生 person. 學 is ㄒㄩㄝˊ: pinyin u after x is really ü.",
+      "context": "學生",
+      "context_en": "student"
+    }
+  ],
+  "z6": [
+    {
+      "zh": "你好",
+      "py": "nǐ hǎo",
+      "en": "hello",
+      "note": "Typed S U 3 (ㄋㄧˇ), C L 3 (ㄏㄠˇ). On the standard Taiwan layout the 3 key is the third tone.",
+      "context": "你好",
+      "context_en": "hello"
+    },
+    {
+      "zh": "你",
+      "py": "nǐ",
+      "en": "you",
+      "note": "ㄋ is on S, ㄧ is on U, the third-tone mark ˇ is on 3.",
+      "context": "你好",
+      "context_en": "hello"
+    },
+    {
+      "zh": "好",
+      "py": "hǎo",
+      "en": "good",
+      "note": "ㄏ is on C, ㄠ is on L, then 3 for the third tone.",
+      "context": "你好",
+      "context_en": "hello"
+    },
+    {
+      "zh": "謝謝",
+      "py": "xiè xiè",
+      "en": "thank you",
+      "note": "ㄒ is on V, ㄧ on U, ㄝ on the comma key, fourth tone ˋ on 4: V U , 4.",
+      "context": "謝謝",
+      "context_en": "thank you"
+    },
+    {
+      "zh": "台灣",
+      "py": "tái wān",
+      "en": "Taiwan",
+      "note": "台 = W 9 6 (ㄊㄞˊ); 灣 = J 0 then the space bar for the first tone (ㄨㄢ).",
+      "context": "台灣",
+      "context_en": "Taiwan"
+    },
+    {
+      "zh": "台",
+      "py": "tái",
+      "en": "Tai (as in Taiwan)",
+      "note": "Many characters share tái; type 台灣 as a word and the keyboard picks the right one.",
+      "context": "台灣",
+      "context_en": "Taiwan"
+    },
+    {
+      "zh": "我",
+      "py": "wǒ",
+      "en": "I, me",
+      "note": "ㄨ on J, ㄛ on I, third tone on 3: J I 3.",
+      "context": "我",
+      "context_en": "I"
+    },
+    {
+      "zh": "是",
+      "py": "shì",
+      "en": "to be",
+      "note": "ㄕ on G, fourth tone on 4: G 4. No vowel symbol is needed after ㄕ.",
+      "context": "是",
+      "context_en": "to be"
+    }
+  ],
+  "z7": [
+    {
+      "zh": "您",
+      "py": "nín",
+      "en": "you (polite)",
+      "note": "ㄋㄧㄣˊ; 你 with 心 heart underneath: the respectful you.",
+      "context": "您",
+      "context_en": "you (polite)"
+    },
+    {
+      "zh": "姓",
+      "py": "xìng",
+      "en": "surname; to be surnamed",
+      "note": "ㄒㄧㄥˋ; 女 woman + 生 birth: family name.",
+      "context": "姓",
+      "context_en": "surname"
+    },
+    {
+      "zh": "叫",
+      "py": "jiào",
+      "en": "to be called",
+      "note": "ㄐㄧㄠˋ; used with a full name or given name.",
+      "context": "叫",
+      "context_en": "to be called"
+    },
+    {
+      "zh": "不是",
+      "py": "bú shì",
+      "en": "is not",
+      "note": "ㄅㄨˊ ㄕˋ: Taiwan textbooks show the changed tone.",
+      "context": "不是",
+      "context_en": "is not"
+    },
+    {
+      "zh": "早",
+      "py": "zǎo",
+      "en": "early; good morning",
+      "note": "ㄗㄠˇ: flat ㄗ, not curled.",
+      "context": "早",
+      "context_en": "good morning"
+    },
+    {
+      "zh": "謝謝",
+      "py": "xiè xiè",
+      "en": "thank you",
+      "note": "ㄒㄧㄝˋ ㄒㄧㄝˋ.",
+      "context": "謝謝",
+      "context_en": "thank you"
+    },
+    {
+      "zh": "也",
+      "py": "yě",
+      "en": "also",
+      "note": "ㄧㄝˇ: Zhuyin writes the vowel ㄧ where pinyin writes y.",
+      "context": "也",
+      "context_en": "also"
+    },
+    {
+      "zh": "忙",
+      "py": "máng",
+      "en": "busy",
+      "note": "ㄇㄤˊ: ends in ng.",
+      "context": "忙",
+      "context_en": "busy"
+    },
+    {
+      "zh": "熱",
+      "py": "rè",
+      "en": "hot",
+      "note": "ㄖㄜˋ: curled ㄖ plus ㄜ.",
+      "context": "熱",
+      "context_en": "hot"
+    },
+    {
+      "zh": "再見",
+      "py": "zài jiàn",
+      "en": "goodbye",
+      "note": "ㄗㄞˋ ㄐㄧㄢˋ.",
+      "context": "再見",
+      "context_en": "goodbye"
+    },
+    {
+      "zh": "喜歡",
+      "py": "xǐ huān",
+      "en": "to like",
+      "note": "ㄒㄧˇ ㄏㄨㄢ; Taiwan says the second syllable in full, not as a neutral tone.",
+      "context": "喜歡",
+      "context_en": "to like"
+    },
+    {
+      "zh": "看",
+      "py": "kàn",
+      "en": "to watch, to look",
+      "note": "ㄎㄢˋ.",
+      "context": "看",
+      "context_en": "to watch"
+    },
+    {
+      "zh": "電影",
+      "py": "diàn yǐng",
+      "en": "movie",
+      "note": "ㄉㄧㄢˋ ㄧㄥˇ: 電 electric + 影 shadow.",
+      "context": "電影",
+      "context_en": "movie"
+    },
+    {
+      "zh": "都",
+      "py": "dōu",
+      "en": "all, both",
+      "note": "ㄉㄡ.",
+      "context": "都",
+      "context_en": "all"
+    },
+    {
+      "zh": "買",
+      "py": "mǎi",
+      "en": "to buy",
+      "note": "ㄇㄞˇ, third tone. Contrast 賣 mài (to sell), fourth tone.",
+      "context": "買",
+      "context_en": "to buy"
+    },
+    {
+      "zh": "貴",
+      "py": "guì",
+      "en": "expensive; honorable",
+      "note": "ㄍㄨㄟˋ: ㄨ glides into ㄟ; pinyin shortens it to ui.",
+      "context": "貴",
+      "context_en": "expensive"
+    }
+  ],
+  "L1": [
+    {
+      "zh": "貴姓",
+      "py": "guì xìng",
+      "en": "your surname (polite)",
+      "note": "Only for asking others: 您貴姓？ Answer with plain 我姓…, never 我貴姓.",
+      "context": "先生，您貴姓？",
+      "context_en": "Sir, may I ask your surname?"
+    },
+    {
+      "zh": "先生",
+      "py": "xiān shēng",
+      "en": "Mr.; sir; husband",
+      "note": "Goes after the surname: 李先生 = Mr. Li. In Taiwan it also means husband.",
+      "context": "先生，您貴姓？",
+      "context_en": "Sir, may I ask your surname?"
+    },
+    {
+      "zh": "姓",
+      "py": "xìng",
+      "en": "to be surnamed",
+      "note": "Followed by the surname only: 我姓王.",
+      "context": "我姓王，您貴姓？",
+      "context_en": "My surname is Wang. And yours?"
+    },
+    {
+      "zh": "叫",
+      "py": "jiào",
+      "en": "to be called",
+      "note": "Followed by a full name or given name: 我叫大衛 / 我叫李愛美.",
+      "context": "我姓李，叫大衛。",
+      "context_en": "My surname is Li, and my name is David."
+    },
+    {
+      "zh": "大衛",
+      "py": "dà wèi",
+      "en": "David",
+      "note": "A transliteration: 大 dà + 衛 wèi sounds like Da-vid.",
+      "context": "我姓李，叫大衛。",
+      "context_en": "My surname is Li, and my name is David."
+    },
+    {
+      "zh": "您",
+      "py": "nín",
+      "en": "you (polite)",
+      "note": "Use with teachers, elders and strangers.",
+      "context": "李先生，您好。",
+      "context_en": "Hello, Mr. Li."
+    },
+    {
+      "zh": "是",
+      "py": "shì",
+      "en": "to be",
+      "note": "Links two nouns (I am American); not used before adjectives.",
+      "context": "您是美國人嗎？",
+      "context_en": "Are you American?"
+    },
+    {
+      "zh": "美國",
+      "py": "měi guó",
+      "en": "the United States",
+      "note": "美 beautiful + 國 country. Country + 人 gives the nationality: 美國人.",
+      "context": "您是美國人嗎？",
+      "context_en": "Are you American?"
+    },
+    {
+      "zh": "嗎",
+      "py": "ma",
+      "en": "yes-no question particle",
+      "note": "Add to the end of any statement to turn it into a yes-no question.",
+      "context": "您是美國人嗎？",
+      "context_en": "Are you American?"
+    },
+    {
+      "zh": "不是",
+      "py": "bú shì",
+      "en": "is not; no",
+      "note": "不 is said bú before a fourth tone. Also the usual way to answer no to a 是 question.",
+      "context": "不是，我是英國人。",
+      "context_en": "No, I'm British."
+    },
+    {
+      "zh": "英國",
+      "py": "yīng guó",
+      "en": "Britain, the UK",
+      "note": "英 is short for England (英格蘭).",
+      "context": "不是，我是英國人。",
+      "context_en": "No, I'm British."
+    },
+    {
+      "zh": "什麼",
+      "py": "shén me",
+      "en": "what",
+      "note": "Taiwan says shén me; 麼 is neutral tone.",
+      "context": "我叫李愛美。你叫什麼名字？",
+      "context_en": "My name is Li Aimei. What's your name?"
+    },
+    {
+      "zh": "名字",
+      "py": "míng zi",
+      "en": "name",
+      "note": "Means the full name or given name; for the surname use 姓.",
+      "context": "我叫李愛美。你叫什麼名字？",
+      "context_en": "My name is Li Aimei. What's your name?"
+    },
+    {
+      "zh": "哪國人",
+      "py": "nǎ guó rén",
+      "en": "what nationality",
+      "note": "哪 which + 國 country + 人 person. Taiwan says nǎ; the něi you may hear in mainland media is a northern variant.",
+      "context": "你是哪國人？",
+      "context_en": "Which country are you from?"
+    },
+    {
+      "zh": "呢",
+      "py": "ne",
+      "en": "and you? what about…?",
+      "note": "After a short phrase it bounces the same question back.",
+      "context": "我是美國人，你呢？",
+      "context_en": "I'm American, and you?"
+    },
+    {
+      "zh": "臺灣",
+      "py": "tái wān",
+      "en": "Taiwan",
+      "note": "臺 is the official form; 台 is the everyday form. Both are correct.",
+      "context": "我是臺灣人。",
+      "context_en": "I'm Taiwanese."
+    }
+  ],
+  "L2": [
+    {
+      "zh": "早",
+      "py": "zǎo",
+      "en": "good morning; early",
+      "note": "A one-word morning greeting; 您早 is the polite form.",
+      "context": "張先生，您早。",
+      "context_en": "Good morning, Mr. Zhang."
+    },
+    {
+      "zh": "小姐",
+      "py": "xiǎo jiě",
+      "en": "Miss; young woman",
+      "note": "After the surname: 趙小姐 = Miss Zhao. Also how you address a female shop assistant.",
+      "context": "早，趙小姐，好久不見，你好啊？",
+      "context_en": "Morning, Miss Zhao. Long time no see, how are you?"
+    },
+    {
+      "zh": "好久不見",
+      "py": "hǎo jiǔ bú jiàn",
+      "en": "long time no see",
+      "note": "好久 a long time + 不見 not seen; 不 is bú before 見.",
+      "context": "早，趙小姐，好久不見，你好啊？",
+      "context_en": "Morning, Miss Zhao. Long time no see, how are you?"
+    },
+    {
+      "zh": "很",
+      "py": "hěn",
+      "en": "very",
+      "note": "Often just links a subject to an adjective without meaning very.",
+      "context": "很好，謝謝。您好嗎？",
+      "context_en": "Very well, thank you. And how are you?"
+    },
+    {
+      "zh": "謝謝",
+      "py": "xiè xiè",
+      "en": "thank you",
+      "note": "Taiwan speakers usually say both syllables in full.",
+      "context": "很好，謝謝。您好嗎？",
+      "context_en": "Very well, thank you. And how are you?"
+    },
+    {
+      "zh": "也",
+      "py": "yě",
+      "en": "also, too",
+      "note": "Always before the verb: 我也很好, never 也我很好.",
+      "context": "我也很好。這是我太太。",
+      "context_en": "I'm fine too. This is my wife."
+    },
+    {
+      "zh": "太太",
+      "py": "tài tai",
+      "en": "Mrs.; wife",
+      "note": "張太太 = Mrs. Zhang; 我太太 = my wife.",
+      "context": "我也很好。這是我太太。",
+      "context_en": "I'm fine too. This is my wife."
+    },
+    {
+      "zh": "天氣",
+      "py": "tiān qì",
+      "en": "weather",
+      "note": "天 sky + 氣 air.",
+      "context": "天氣好熱啊！你去上課嗎？",
+      "context_en": "It's so hot! Are you going to class?"
+    },
+    {
+      "zh": "熱",
+      "py": "rè",
+      "en": "hot",
+      "note": "An adjective-verb: 天氣好熱, no 是 needed. 好 here means so.",
+      "context": "天氣好熱啊！你去上課嗎？",
+      "context_en": "It's so hot! Are you going to class?"
+    },
+    {
+      "zh": "上課",
+      "py": "shàng kè",
+      "en": "to go to class, to have class",
+      "note": "上 attend + 課 class. Opposite: 下課 get out of class.",
+      "context": "天氣好熱啊！你去上課嗎？",
+      "context_en": "It's so hot! Are you going to class?"
+    },
+    {
+      "zh": "你們",
+      "py": "nǐ men",
+      "en": "you (plural)",
+      "note": "們 makes pronouns plural: 我們, 你們, 他們.",
+      "context": "你們很忙嗎？",
+      "context_en": "Are you all busy?"
+    },
+    {
+      "zh": "忙",
+      "py": "máng",
+      "en": "busy",
+      "note": "忙不忙 is the verb-not-verb question form.",
+      "context": "很忙。你呢？忙不忙？",
+      "context_en": "Very busy. And you, are you busy?"
+    },
+    {
+      "zh": "不太",
+      "py": "bú tài",
+      "en": "not very",
+      "note": "Softer than 不: 我不太忙 = I'm not too busy. 不 is bú before 太.",
+      "context": "我不太忙。",
+      "context_en": "I'm not too busy."
+    },
+    {
+      "zh": "再見",
+      "py": "zài jiàn",
+      "en": "goodbye",
+      "note": "再 again + 見 see.",
+      "context": "再見。",
+      "context_en": "Goodbye."
+    },
+    {
+      "zh": "冷",
+      "py": "lěng",
+      "en": "cold",
+      "note": "For weather or how you feel: 你冷不冷？",
+      "context": "你冷不冷？",
+      "context_en": "Are you cold?"
+    },
+    {
+      "zh": "累",
+      "py": "lèi",
+      "en": "tired",
+      "note": "你累嗎？ is a common, caring question.",
+      "context": "累",
+      "context_en": "tired"
+    }
+  ],
+  "L3": [
+    {
+      "zh": "喜歡",
+      "py": "xǐ huān",
+      "en": "to like",
+      "note": "Can take a noun or a verb phrase: 喜歡看電影.",
+      "context": "我喜歡看電影",
+      "context_en": "I like to watch movies."
+    },
+    {
+      "zh": "看",
+      "py": "kàn",
+      "en": "to watch; to read",
+      "note": "Used for movies, TV and books: 看電影, 看電視, 看書.",
+      "context": "你喜歡看電影嗎？",
+      "context_en": "Do you like watching movies?"
+    },
+    {
+      "zh": "電影",
+      "py": "diàn yǐng",
+      "en": "movie",
+      "note": "電 electric + 影 shadow.",
+      "context": "你喜歡看電影嗎？",
+      "context_en": "Do you like watching movies?"
+    },
+    {
+      "zh": "電視",
+      "py": "diàn shì",
+      "en": "television",
+      "note": "電 electric + 視 view.",
+      "context": "很喜歡，你呢？電影、電視，我都喜歡。",
+      "context_en": "Very much, and you? Movies and TV, I like them both."
+    },
+    {
+      "zh": "都",
+      "py": "dōu",
+      "en": "all, both",
+      "note": "Goes before the verb, after the things it sums up.",
+      "context": "很喜歡，你呢？電影、電視，我都喜歡。",
+      "context_en": "Very much, and you? Movies and TV, I like them both."
+    },
+    {
+      "zh": "不太",
+      "py": "bú tài",
+      "en": "not very",
+      "note": "不太喜歡 = don't much like; softer than 不喜歡.",
+      "context": "電視，我不太喜歡看。",
+      "context_en": "TV, I don't like watching it much."
+    },
+    {
+      "zh": "有",
+      "py": "yǒu",
+      "en": "to have; there is",
+      "note": "Its negative is always 沒有, never 不有.",
+      "context": "你有汽車沒有？",
+      "context_en": "Do you have a car?"
+    },
+    {
+      "zh": "沒有",
+      "py": "méi yǒu",
+      "en": "not have; no",
+      "note": "On its own it answers a 有 question: 沒有。= No, I don't.",
+      "context": "沒有。",
+      "context_en": "No."
+    },
+    {
+      "zh": "要",
+      "py": "yào",
+      "en": "to want; will",
+      "note": "要不要 asks do you want to…? 不 is bú before 要.",
+      "context": "你要不要買汽車？",
+      "context_en": "Do you want to buy a car?"
+    },
+    {
+      "zh": "買",
+      "py": "mǎi",
+      "en": "to buy",
+      "note": "Third tone. Do not confuse with 賣 mài, to sell.",
+      "context": "你要不要買汽車？",
+      "context_en": "Do you want to buy a car?"
+    },
+    {
+      "zh": "汽車",
+      "py": "qì chē",
+      "en": "car, automobile",
+      "note": "汽 steam/gas + 車 vehicle. In speech often just 車.",
+      "context": "你要不要買汽車？",
+      "context_en": "Do you want to buy a car?"
+    },
+    {
+      "zh": "哪國",
+      "py": "nǎ guó",
+      "en": "which country",
+      "note": "哪國車 = cars from which country.",
+      "context": "你喜歡哪國車？",
+      "context_en": "Which country's cars do you like?"
+    },
+    {
+      "zh": "好看",
+      "py": "hǎo kàn",
+      "en": "good-looking",
+      "note": "好 + a sense verb: 好看 nice to look at, 好聽 nice to hear.",
+      "context": "英國車很好看，你不喜歡嗎？",
+      "context_en": "British cars look great, don't you like them?"
+    },
+    {
+      "zh": "可是",
+      "py": "kě shì",
+      "en": "but",
+      "note": "Starts the second clause, like but.",
+      "context": "我也喜歡，可是英國車太貴。",
+      "context_en": "I like them too, but British cars are too expensive."
+    },
+    {
+      "zh": "太",
+      "py": "tài",
+      "en": "too (excessively)",
+      "note": "太貴 = too expensive. In speech often followed by 了: 太貴了.",
+      "context": "我也喜歡，可是英國車太貴。",
+      "context_en": "I like them too, but British cars are too expensive."
+    },
+    {
+      "zh": "書",
+      "py": "shū",
+      "en": "book",
+      "note": "看書 = to read (books).",
+      "context": "我不看書。",
+      "context_en": "I don't read books."
+    }
+  ],
+  "L4": [
+    {
+      "zh": "枝",
+      "py": "zhī",
+      "en": "measure word for pens",
+      "note": "For long thin objects: 一枝筆. Taiwan writes 枝; the mainland usually writes 支.",
+      "context": "這枝筆多少錢？",
+      "context_en": "How much is this pen?"
+    },
+    {
+      "zh": "多少錢",
+      "py": "duō shǎo qián",
+      "en": "how much (money)",
+      "note": "Taiwan says duō shǎo with a full third tone on 少.",
+      "context": "這枝筆多少錢？",
+      "context_en": "How much is this pen?"
+    },
+    {
+      "zh": "種",
+      "py": "zhǒng",
+      "en": "kind, type",
+      "note": "哪種 = which kind; 這種 = this kind.",
+      "context": "我們有很多筆，您喜歡哪種？",
+      "context_en": "We have lots of pens. Which kind do you like?"
+    },
+    {
+      "zh": "毛",
+      "py": "máo",
+      "en": "ten cents (spoken)",
+      "note": "Spoken unit = 1/10 dollar. 七毛四分 = 74 cents.",
+      "context": "七毛四分一枝，您要幾枝？",
+      "context_en": "Seventy-four cents each. How many would you like?"
+    },
+    {
+      "zh": "分",
+      "py": "fēn",
+      "en": "cent",
+      "note": "1/100 dollar; amounts this small are rarely used in Taiwan today.",
+      "context": "七毛四分一枝，您要幾枝？",
+      "context_en": "Seventy-four cents each. How many would you like?"
+    },
+    {
+      "zh": "幾",
+      "py": "jǐ",
+      "en": "how many (small number)",
+      "note": "Expects a small answer, usually under ten; needs a measure word: 幾枝.",
+      "context": "七毛四分一枝，您要幾枝？",
+      "context_en": "Seventy-four cents each. How many would you like?"
+    },
+    {
+      "zh": "兩",
+      "py": "liǎng",
+      "en": "two (before a measure word)",
+      "note": "兩枝, 兩個; use 二 only in counting and numbers like 十二.",
+      "context": "我要兩枝，兩枝多少錢？",
+      "context_en": "I'll take two. How much for two?"
+    },
+    {
+      "zh": "塊",
+      "py": "kuài",
+      "en": "dollar (spoken)",
+      "note": "Everyday word for 元; 一 before 塊 is said yí.",
+      "context": "兩枝一塊四毛八。",
+      "context_en": "Two are one dollar forty-eight."
+    },
+    {
+      "zh": "零錢",
+      "py": "líng qián",
+      "en": "small change, coins",
+      "note": "零 small/zero + 錢 money.",
+      "context": "我沒有零錢，我給你兩塊錢，請你找錢，好嗎？",
+      "context_en": "I don't have change. I'll give you two dollars, please give me change, OK?"
+    },
+    {
+      "zh": "給",
+      "py": "gěi",
+      "en": "to give",
+      "note": "給 + person + thing: 我給你兩塊錢.",
+      "context": "我沒有零錢，我給你兩塊錢，請你找錢，好嗎？",
+      "context_en": "I don't have change. I'll give you two dollars, please give me change, OK?"
+    },
+    {
+      "zh": "請",
+      "py": "qǐng",
+      "en": "please",
+      "note": "請你… = please (do something). Also means to treat or invite.",
+      "context": "我沒有零錢，我給你兩塊錢，請你找錢，好嗎？",
+      "context_en": "I don't have change. I'll give you two dollars, please give me change, OK?"
+    },
+    {
+      "zh": "找錢",
+      "py": "zhǎo qián",
+      "en": "to give change",
+      "note": "找 normally means to look for; with money it means to give change: 找你五毛二.",
+      "context": "我沒有零錢，我給你兩塊錢，請你找錢，好嗎？",
+      "context_en": "I don't have change. I'll give you two dollars, please give me change, OK?"
+    },
+    {
+      "zh": "元",
+      "py": "yuán",
+      "en": "dollar (written)",
+      "note": "The written unit on price tags: 一百元; people say 一百塊.",
+      "context": "元",
+      "context_en": "dollar (written form)"
+    },
+    {
+      "zh": "便宜",
+      "py": "pián yí",
+      "en": "cheap",
+      "note": "便 here is pián, not biàn as in 方便. Taiwan speakers usually say both syllables in full: pián yí.",
+      "context": "便宜",
+      "context_en": "cheap"
+    },
+    {
+      "zh": "本",
+      "py": "běn",
+      "en": "measure word for books",
+      "note": "三本書 = three books.",
+      "context": "三本書",
+      "context_en": "three books"
+    },
+    {
+      "zh": "個",
+      "py": "gè",
+      "en": "general measure word",
+      "note": "The default measure word when you are unsure: 兩個人.",
+      "context": "兩個人",
+      "context_en": "two people"
+    }
+  ],
+  "L5": [
+    {
+      "zh": "家",
+      "py": "jiā",
+      "en": "family; home",
+      "note": "我家 = my family or my home.",
+      "context": "我家有五個人",
+      "context_en": "There are five people in my family."
+    },
+    {
+      "zh": "爸爸",
+      "py": "bà ba",
+      "en": "dad",
+      "note": "Second syllable is light. Formal: 父親.",
+      "context": "這是你爸爸媽媽的照片嗎？",
+      "context_en": "Is this a photo of your mom and dad?"
+    },
+    {
+      "zh": "媽媽",
+      "py": "mā ma",
+      "en": "mom",
+      "note": "Formal: 母親.",
+      "context": "這是你爸爸媽媽的照片嗎？",
+      "context_en": "Is this a photo of your mom and dad?"
+    },
+    {
+      "zh": "的",
+      "py": "de",
+      "en": "possessive particle ('s)",
+      "note": "Like 's: 我妹妹的朋友. Often dropped with close family: 我爸爸.",
+      "context": "這是你爸爸媽媽的照片嗎？",
+      "context_en": "Is this a photo of your mom and dad?"
+    },
+    {
+      "zh": "照片",
+      "py": "zhào piàn",
+      "en": "photo",
+      "note": "照 shine/photograph + 片 flat piece; 片 is piàn, as in 影片 video.",
+      "context": "這是你爸爸媽媽的照片嗎？",
+      "context_en": "Is this a photo of your mom and dad?"
+    },
+    {
+      "zh": "英文",
+      "py": "yīng wén",
+      "en": "English (language)",
+      "note": "Country short name + 文 = language: 英文, 中文, 法文.",
+      "context": "對，他是英文老師。",
+      "context_en": "Yes, he's an English teacher."
+    },
+    {
+      "zh": "對",
+      "py": "duì",
+      "en": "correct; yes",
+      "note": "A very common way to say yes, that's right.",
+      "context": "對，他是英文老師。",
+      "context_en": "Yes, he's an English teacher."
+    },
+    {
+      "zh": "張",
+      "py": "zhāng",
+      "en": "measure word for flat things",
+      "note": "For photos, tables, tickets, paper. Also a common surname.",
+      "context": "這張呢？這是你哥哥還是你弟弟？",
+      "context_en": "And this one? Is this your older brother or your younger brother?"
+    },
+    {
+      "zh": "哥哥",
+      "py": "gē ge",
+      "en": "older brother",
+      "note": "Chinese always marks older vs. younger siblings.",
+      "context": "這張呢？這是你哥哥還是你弟弟？",
+      "context_en": "And this one? Is this your older brother or your younger brother?"
+    },
+    {
+      "zh": "還是",
+      "py": "hái shì",
+      "en": "or (in questions)",
+      "note": "Only in A-or-B questions; in statements use 或是.",
+      "context": "這張呢？這是你哥哥還是你弟弟？",
+      "context_en": "And this one? Is this your older brother or your younger brother?"
+    },
+    {
+      "zh": "弟弟",
+      "py": "dì di",
+      "en": "younger brother",
+      "note": "我沒有弟弟 = I don't have a younger brother (沒有, not 不有).",
+      "context": "是我哥哥，我沒有弟弟。",
+      "context_en": "It's my older brother. I don't have a younger brother."
+    },
+    {
+      "zh": "女孩子",
+      "py": "nǚ hái zi",
+      "en": "girl",
+      "note": "女 female + 孩子 child; also 男孩子 boy.",
+      "context": "這幾個女孩子都是你妹妹嗎？",
+      "context_en": "Are these girls all your younger sisters?"
+    },
+    {
+      "zh": "妹妹",
+      "py": "mèi mei",
+      "en": "younger sister",
+      "note": "Older sister is 姐姐 jiě jie, which Taiwan dictionaries and many textbooks write 姊姊.",
+      "context": "這幾個女孩子都是你妹妹嗎？",
+      "context_en": "Are these girls all your younger sisters?"
+    },
+    {
+      "zh": "朋友",
+      "py": "péng yǒu",
+      "en": "friend",
+      "note": "我妹妹的朋友 = my sister's friend; 的 is needed here.",
+      "context": "不，一個是我妹妹，一個是我妹妹的朋友。",
+      "context_en": "No. One is my sister, and one is my sister's friend."
+    },
+    {
+      "zh": "兒子",
+      "py": "ér zi",
+      "en": "son",
+      "note": "兒 child + 子 noun suffix (light tone).",
+      "context": "兒子",
+      "context_en": "son"
+    },
+    {
+      "zh": "女兒",
+      "py": "nǚ ér",
+      "en": "daughter",
+      "note": "Here 兒 is a full syllable ér, not the erhua ending.",
+      "context": "女兒",
+      "context_en": "daughter"
+    }
+  ],
+  "L6": [
+    {
+      "zh": "想",
+      "py": "xiǎng",
+      "en": "to want to; to think",
+      "note": "想 + verb = would like to; softer than 要.",
+      "context": "我想買一個新照像機",
+      "context_en": "I'm thinking of buying a new camera."
+    },
+    {
+      "zh": "一個",
+      "py": "yí gè",
+      "en": "one (general measure)",
+      "note": "一 becomes yí before the fourth tone of 個.",
+      "context": "我想買一個新照像機",
+      "context_en": "I'm thinking of buying a new camera."
+    },
+    {
+      "zh": "照像機",
+      "py": "zhào xiàng jī",
+      "en": "camera",
+      "note": "照 photograph + 像 image + 機 machine. Today people mostly say 相機.",
+      "context": "請問，先生，您要買照像機嗎？",
+      "context_en": "Excuse me, sir, would you like to buy a camera?"
+    },
+    {
+      "zh": "請問",
+      "py": "qǐng wèn",
+      "en": "excuse me, may I ask",
+      "note": "請 please + 問 ask; the polite opener for any question to a stranger.",
+      "context": "請問，先生，您要買照像機嗎？",
+      "context_en": "Excuse me, sir, would you like to buy a camera?"
+    },
+    {
+      "zh": "舊",
+      "py": "jiù",
+      "en": "old (things), used",
+      "note": "For objects; for people's age use 老.",
+      "context": "是啊，我的照像機太舊了，我想買一個新的。",
+      "context_en": "Yes, my camera is too old now. I'd like a new one."
+    },
+    {
+      "zh": "了",
+      "py": "le",
+      "en": "change of situation",
+      "note": "At the end of a sentence: something is now the case. 太…了 = too…",
+      "context": "是啊，我的照像機太舊了，我想買一個新的。",
+      "context_en": "Yes, my camera is too old now. I'd like a new one."
+    },
+    {
+      "zh": "新",
+      "py": "xīn",
+      "en": "new",
+      "note": "一個新的 = a new one; 的 stands in for the noun.",
+      "context": "是啊，我的照像機太舊了，我想買一個新的。",
+      "context_en": "Yes, my camera is too old now. I'd like a new one."
+    },
+    {
+      "zh": "貨",
+      "py": "huò",
+      "en": "goods, products",
+      "note": "Country + 貨: 日本貨 Japanese-made, 德國貨 German-made.",
+      "context": "您喜歡哪國貨？",
+      "context_en": "Which country's products do you prefer?"
+    },
+    {
+      "zh": "看看",
+      "py": "kàn kàn",
+      "en": "to take a look",
+      "note": "Doubling a verb makes it casual and brief.",
+      "context": "我都看看，好嗎？",
+      "context_en": "Can I have a look at all of them?"
+    },
+    {
+      "zh": "覺得",
+      "py": "jué de",
+      "en": "to feel, to think",
+      "note": "For opinions: 你覺得怎麼樣？ 得 is light here.",
+      "context": "這個是德國貨，您覺得怎麼樣？",
+      "context_en": "This one is German. What do you think?"
+    },
+    {
+      "zh": "怎麼樣",
+      "py": "zěn me yàng",
+      "en": "how is it? what do you think?",
+      "note": "Asks for an opinion: 這個怎麼樣？ = How about this one?",
+      "context": "這個是德國貨，您覺得怎麼樣？",
+      "context_en": "This one is German. What do you think?"
+    },
+    {
+      "zh": "一點兒",
+      "py": "yì diǎn r",
+      "en": "a little",
+      "note": "Adjective + 一點兒 = a bit more…: 小一點兒 smaller. Taiwan usually says 一點.",
+      "context": "這個太大了，有沒有小一點兒的？",
+      "context_en": "It's too big. Is there a smaller one?"
+    },
+    {
+      "zh": "日本",
+      "py": "rì běn",
+      "en": "Japan",
+      "note": "日 sun + 本 origin: the land of the rising sun.",
+      "context": "您看這個，這個是日本貨。",
+      "context_en": "Look at this one, it's Japanese."
+    },
+    {
+      "zh": "真",
+      "py": "zhēn",
+      "en": "really, truly",
+      "note": "Before adjectives: 真好看 = really nice-looking.",
+      "context": "真好看。多少錢？",
+      "context_en": "Really nice. How much is it?"
+    },
+    {
+      "zh": "相機",
+      "py": "xiàng jī",
+      "en": "camera",
+      "note": "The everyday modern word; 相 is xiàng here, not xiāng.",
+      "context": "相機",
+      "context_en": "camera"
+    },
+    {
+      "zh": "萬",
+      "py": "wàn",
+      "en": "ten thousand",
+      "note": "Chinese groups by 萬: 一百萬 = 100 × 10,000 = one million.",
+      "context": "一百萬",
+      "context_en": "one million"
+    }
+  ],
+  "L7": [
+    {
+      "zh": "念",
+      "py": "niàn",
+      "en": "to read aloud; to study",
+      "note": "In Taiwan 念書 means to study; also written 唸 for reading aloud.",
+      "context": "文生，你在念什麼呢？",
+      "context_en": "Wensheng, what are you reading?"
+    },
+    {
+      "zh": "在",
+      "py": "zài",
+      "en": "(be) in the middle of doing",
+      "note": "在 + verb = ongoing action: 我在念法文.",
+      "context": "我在念法文。",
+      "context_en": "I'm studying French."
+    },
+    {
+      "zh": "法文",
+      "py": "fǎ wén",
+      "en": "French (language)",
+      "note": "法 France + 文 language. 法國 is France.",
+      "context": "我在念法文。",
+      "context_en": "I'm studying French."
+    },
+    {
+      "zh": "得",
+      "py": "de",
+      "en": "degree complement marker",
+      "note": "Verb + 得 + description: 念得真好聽. Light tone here.",
+      "context": "你的法文，念得真好聽。",
+      "context_en": "Your French sounds really nice."
+    },
+    {
+      "zh": "好聽",
+      "py": "hǎo tīng",
+      "en": "nice to listen to",
+      "note": "好 + 聽 hear; compare 好看 nice to look at.",
+      "context": "你的法文，念得真好聽。",
+      "context_en": "Your French sounds really nice."
+    },
+    {
+      "zh": "慢",
+      "py": "màn",
+      "en": "slow",
+      "note": "學得很慢 = learn slowly; the description comes after 得.",
+      "context": "謝謝，可是我學得很慢。",
+      "context_en": "Thanks, but I learn slowly."
+    },
+    {
+      "zh": "有意思",
+      "py": "yǒu yì si",
+      "en": "interesting",
+      "note": "Literally has meaning; 沒有意思 = boring.",
+      "context": "學法文有意思嗎？",
+      "context_en": "Is learning French interesting?"
+    },
+    {
+      "zh": "難",
+      "py": "nán",
+      "en": "difficult",
+      "note": "有一點兒難 = a bit hard; 有一點兒 before an adjective usually sounds negative.",
+      "context": "很有意思，可是我覺得有一點兒難。",
+      "context_en": "Very interesting, but I find it a bit hard."
+    },
+    {
+      "zh": "可以",
+      "py": "kě yǐ",
+      "en": "may, can (permission)",
+      "note": "Asks or gives permission: 你可以教我嗎？",
+      "context": "我也想學一點兒法國語，你可以教我嗎？",
+      "context_en": "I'd like to learn some French too. Can you teach me?"
+    },
+    {
+      "zh": "教",
+      "py": "jiāo",
+      "en": "to teach",
+      "note": "The verb to teach is jiāo; jiào appears in nouns like 教室 classroom.",
+      "context": "我也想學一點兒法國語，你可以教我嗎？",
+      "context_en": "I'd like to learn some French too. Can you teach me?"
+    },
+    {
+      "zh": "現在",
+      "py": "xiàn zài",
+      "en": "now",
+      "note": "Time words go at the start or right after the subject.",
+      "context": "現在我的法國語還說得不好，不能教你。",
+      "context_en": "My French still isn't good enough, so I can't teach you yet."
+    },
+    {
+      "zh": "還",
+      "py": "hái",
+      "en": "still, yet",
+      "note": "還說得不好 = still doesn't speak well.",
+      "context": "現在我的法國語還說得不好，不能教你。",
+      "context_en": "My French still isn't good enough, so I can't teach you yet."
+    },
+    {
+      "zh": "能",
+      "py": "néng",
+      "en": "can (able, circumstances allow)",
+      "note": "不能教你 = not in a position to teach you.",
+      "context": "現在我的法國語還說得不好，不能教你。",
+      "context_en": "My French still isn't good enough, so I can't teach you yet."
+    },
+    {
+      "zh": "會",
+      "py": "huì",
+      "en": "can (learned skill)",
+      "note": "會唱 = know how to sing. 會不會 asks can you? 不 is bú before 會.",
+      "context": "你會不會唱法國歌兒？",
+      "context_en": "Can you sing any French songs?"
+    },
+    {
+      "zh": "歌兒",
+      "py": "gē r",
+      "en": "song",
+      "note": "Erhua: 兒 merges into 歌 as gēr. Taiwan usually just says 歌.",
+      "context": "你會不會唱法國歌兒？",
+      "context_en": "Can you sing any French songs?"
+    },
+    {
+      "zh": "只",
+      "py": "zhǐ",
+      "en": "only",
+      "note": "Before the verb phrase: 只會唱一首 (首 = measure word for songs).",
+      "context": "我只會唱一首。",
+      "context_en": "I can only sing one."
+    }
+  ],
+  "L8": [
+    {
+      "zh": "電視機",
+      "py": "diàn shì jī",
+      "en": "television set",
+      "note": "電視 TV + 機 machine; 電視 alone also means the set.",
+      "context": "這是你們新買的電視機嗎？",
+      "context_en": "Is this your new TV?"
+    },
+    {
+      "zh": "新買的",
+      "py": "xīn mǎi de",
+      "en": "newly bought",
+      "note": "Description + 的 + noun: 新買的電視機 = the TV we just bought.",
+      "context": "這是你們新買的電視機嗎？",
+      "context_en": "Is this your new TV?"
+    },
+    {
+      "zh": "常",
+      "py": "cháng",
+      "en": "often",
+      "note": "Before the verb: 常看電視. 常常 is also common.",
+      "context": "你常看電視嗎？",
+      "context_en": "Do you watch TV often?"
+    },
+    {
+      "zh": "最",
+      "py": "zuì",
+      "en": "most",
+      "note": "最 + verb/adjective: 最喜歡 like most of all.",
+      "context": "常看，我最喜歡看王英英唱歌兒。",
+      "context_en": "Often. Most of all I love watching Wang Yingying sing."
+    },
+    {
+      "zh": "唱歌兒",
+      "py": "chàng gē r",
+      "en": "to sing",
+      "note": "Verb-object: 唱 sing + 歌兒 song. Taiwan usually says 唱歌.",
+      "context": "常看，我最喜歡看王英英唱歌兒。",
+      "context_en": "Often. Most of all I love watching Wang Yingying sing."
+    },
+    {
+      "zh": "不錯",
+      "py": "bú cuò",
+      "en": "pretty good, not bad",
+      "note": "A positive compliment, warmer than its literal meaning.",
+      "context": "她跳舞也不錯。",
+      "context_en": "Her dancing is pretty good too."
+    },
+    {
+      "zh": "跳舞",
+      "py": "tiào wǔ",
+      "en": "to dance",
+      "note": "跳 jump + 舞 dance.",
+      "context": "她跳舞也不錯。",
+      "context_en": "Her dancing is pretty good too."
+    },
+    {
+      "zh": "穿",
+      "py": "chuān",
+      "en": "to wear",
+      "note": "For clothes and shoes; for hats and glasses use 戴.",
+      "context": "她穿的衣服，也很好看。",
+      "context_en": "And the clothes she wears look nice too."
+    },
+    {
+      "zh": "衣服",
+      "py": "yī fú",
+      "en": "clothes",
+      "note": "衣 garment + 服 clothing.",
+      "context": "她穿的衣服，也很好看。",
+      "context_en": "And the clothes she wears look nice too."
+    },
+    {
+      "zh": "因為",
+      "py": "yīn wèi",
+      "en": "because",
+      "note": "Taiwan says yīn wèi with a full fourth tone. Pairs with 所以.",
+      "context": "因為她是演員，所以很注意打扮。",
+      "context_en": "Because she's a performer, she pays a lot of attention to her appearance."
+    },
+    {
+      "zh": "所以",
+      "py": "suǒ yǐ",
+      "en": "so, therefore",
+      "note": "Unlike English, Chinese happily uses because and so together.",
+      "context": "因為她是演員，所以很注意打扮。",
+      "context_en": "Because she's a performer, she pays a lot of attention to her appearance."
+    },
+    {
+      "zh": "演員",
+      "py": "yǎn yuán",
+      "en": "actor, performer",
+      "note": "演 perform + 員 member/person (as in 店員 shop clerk).",
+      "context": "因為她是演員，所以很注意打扮。",
+      "context_en": "Because she's a performer, she pays a lot of attention to her appearance."
+    },
+    {
+      "zh": "注意",
+      "py": "zhù yì",
+      "en": "to pay attention to",
+      "note": "注意打扮 = cares about her looks; on signs 注意 means caution.",
+      "context": "因為她是演員，所以很注意打扮。",
+      "context_en": "Because she's a performer, she pays a lot of attention to her appearance."
+    },
+    {
+      "zh": "打扮",
+      "py": "dǎ bàn",
+      "en": "to dress up; appearance",
+      "note": "Covers clothes, hair and make-up.",
+      "context": "因為她是演員，所以很注意打扮。",
+      "context_en": "Because she's a performer, she pays a lot of attention to her appearance."
+    },
+    {
+      "zh": "漂亮",
+      "py": "piào liàng",
+      "en": "pretty, beautiful",
+      "note": "For people and things; 好看 is more casual.",
+      "context": "漂亮",
+      "context_en": "pretty"
+    },
+    {
+      "zh": "一定",
+      "py": "yí dìng",
+      "en": "definitely, certainly",
+      "note": "一 is yí before the fourth tone of 定.",
+      "context": "一定",
+      "context_en": "definitely"
+    }
+  ],
+  "L9": [
+    {
+      "zh": "學校",
+      "py": "xué xiào",
+      "en": "school",
+      "note": "學 learn + 校 school.",
+      "context": "你們學校在哪裡？",
+      "context_en": "Where is your school?"
+    },
+    {
+      "zh": "哪裡",
+      "py": "nǎ lǐ",
+      "en": "where",
+      "note": "Taiwan prefers 哪裡; 哪兒 is northern.",
+      "context": "你們學校在哪裡？",
+      "context_en": "Where is your school?"
+    },
+    {
+      "zh": "宿舍",
+      "py": "sù shè",
+      "en": "dormitory",
+      "note": "宿 stay overnight + 舍 lodging; 學生宿舍 = student dorm.",
+      "context": "你常在宿舍念書嗎？",
+      "context_en": "Do you often study in the dorm?"
+    },
+    {
+      "zh": "念書",
+      "py": "niàn shū",
+      "en": "to study",
+      "note": "Taiwan's everyday word for studying.",
+      "context": "你常在宿舍念書嗎？",
+      "context_en": "Do you often study in the dorm?"
+    },
+    {
+      "zh": "圖書館",
+      "py": "tú shū guǎn",
+      "en": "library",
+      "note": "圖 picture + 書 book + 館 hall.",
+      "context": "不，宿舍人太多，我常去圖書館念書。",
+      "context_en": "No, there are too many people in the dorm. I usually go to the library."
+    },
+    {
+      "zh": "附近",
+      "py": "fù jìn",
+      "en": "nearby, vicinity",
+      "note": "Place + 附近: 學校附近 = near the school.",
+      "context": "學校附近有書店嗎？",
+      "context_en": "Is there a bookstore near the school?"
+    },
+    {
+      "zh": "書店",
+      "py": "shū diàn",
+      "en": "bookstore",
+      "note": "店 = shop: 書店, 花店.",
+      "context": "學校附近有書店嗎？",
+      "context_en": "Is there a bookstore near the school?"
+    },
+    {
+      "zh": "外面",
+      "py": "wài miàn",
+      "en": "outside",
+      "note": "Comes after the place: 學校外面 = outside the school.",
+      "context": "有，學校外面有兩家書店，同學都喜歡去。",
+      "context_en": "Yes, there are two bookstores outside the school, and all the students like going there."
+    },
+    {
+      "zh": "家",
+      "py": "jiā",
+      "en": "measure word for shops",
+      "note": "兩家書店 = two bookstores; also used for companies and restaurants.",
+      "context": "有，學校外面有兩家書店，同學都喜歡去。",
+      "context_en": "Yes, there are two bookstores outside the school, and all the students like going there."
+    },
+    {
+      "zh": "同學",
+      "py": "tóng xué",
+      "en": "classmate, fellow student",
+      "note": "同 same + 學 study. Also how students address each other.",
+      "context": "有，學校外面有兩家書店，同學都喜歡去。",
+      "context_en": "Yes, there are two bookstores outside the school, and all the students like going there."
+    },
+    {
+      "zh": "樓上",
+      "py": "lóu shàng",
+      "en": "upstairs",
+      "note": "樓 floor/building + 上 above; 樓下 = downstairs.",
+      "context": "樓上有幾個房間？",
+      "context_en": "How many rooms are upstairs?"
+    },
+    {
+      "zh": "房間",
+      "py": "fáng jiān",
+      "en": "room",
+      "note": "Measure word 個: 四個房間.",
+      "context": "樓上有四個房間，都很大。",
+      "context_en": "Four rooms, all of them big."
+    },
+    {
+      "zh": "離",
+      "py": "lí",
+      "en": "(distance) from",
+      "note": "A 離 B 不遠 = A is not far from B.",
+      "context": "有，離這兒不遠。",
+      "context_en": "Yes, not far from here."
+    },
+    {
+      "zh": "這兒",
+      "py": "zhè r",
+      "en": "here",
+      "note": "Erhua form; Taiwan usually says 這裡.",
+      "context": "有，離這兒不遠。",
+      "context_en": "Yes, not far from here."
+    },
+    {
+      "zh": "遠",
+      "py": "yuǎn",
+      "en": "far",
+      "note": "Opposite: 近 jìn, near.",
+      "context": "我家離學校不遠。",
+      "context_en": "My home isn't far from school."
+    },
+    {
+      "zh": "旁邊",
+      "py": "páng biān",
+      "en": "next to, beside",
+      "note": "Place + 旁邊: 學校旁邊.",
+      "context": "旁邊",
+      "context_en": "next to"
+    }
+  ],
+  "L10": [
+    {
+      "zh": "到",
+      "py": "dào",
+      "en": "to go to, to arrive",
+      "note": "到 + place + 去 = go to a place: 到日本去.",
+      "context": "我到日本去了",
+      "context_en": "I went to Japan."
+    },
+    {
+      "zh": "聽說",
+      "py": "tīng shuō",
+      "en": "I heard that",
+      "note": "聽 hear + 說 say; starts a sentence of hearsay.",
+      "context": "聽說你到日本去了。",
+      "context_en": "I heard you went to Japan."
+    },
+    {
+      "zh": "為什麼",
+      "py": "wèi shén me",
+      "en": "why",
+      "note": "為 for + 什麼 what. 為 is wèi here.",
+      "context": "你是為什麼去的？",
+      "context_en": "Why did you go?"
+    },
+    {
+      "zh": "玩兒",
+      "py": "wán r",
+      "en": "to have fun",
+      "note": "去玩兒 = go for fun or on holiday. Taiwan usually says 玩 without 兒.",
+      "context": "我是去玩兒的。",
+      "context_en": "I went for fun."
+    },
+    {
+      "zh": "一個人",
+      "py": "yí gè rén",
+      "en": "alone, by oneself",
+      "note": "Literally one person; 一 is yí before 個.",
+      "context": "你是一個人去的嗎？",
+      "context_en": "Did you go by yourself?"
+    },
+    {
+      "zh": "跟",
+      "py": "gēn",
+      "en": "with",
+      "note": "跟 + person + verb: 跟朋友去.",
+      "context": "不是，我是跟兩個朋友一塊兒去的。",
+      "context_en": "No, I went with two friends."
+    },
+    {
+      "zh": "一塊兒",
+      "py": "yí kuài r",
+      "en": "together",
+      "note": "Northern erhua word; Taiwan says 一起.",
+      "context": "不是，我是跟兩個朋友一塊兒去的。",
+      "context_en": "No, I went with two friends."
+    },
+    {
+      "zh": "怎麼",
+      "py": "zěn me",
+      "en": "how",
+      "note": "怎麼去 = how (by what means) to go.",
+      "context": "你們是怎麼去的？",
+      "context_en": "How did you get there?"
+    },
+    {
+      "zh": "坐",
+      "py": "zuò",
+      "en": "to sit; to travel by",
+      "note": "坐飛機 fly, 坐車 go by car or bus, 坐捷運 take the MRT.",
+      "context": "我們是坐飛機去的。",
+      "context_en": "We flew."
+    },
+    {
+      "zh": "飛機",
+      "py": "fēi jī",
+      "en": "airplane",
+      "note": "飛 fly + 機 machine.",
+      "context": "我們是坐飛機去的。",
+      "context_en": "We flew."
+    },
+    {
+      "zh": "是…的",
+      "py": "shì de",
+      "en": "(stresses how/when/with whom)",
+      "note": "For past events: 是 before the detail, 的 at the end.",
+      "context": "你是怎麼去的？",
+      "context_en": "How did you go?"
+    },
+    {
+      "zh": "從",
+      "py": "cóng",
+      "en": "from",
+      "note": "從 A 到 B = from A to B.",
+      "context": "從臺灣到日本去。",
+      "context_en": "Go from Taiwan to Japan."
+    },
+    {
+      "zh": "票",
+      "py": "piào",
+      "en": "ticket",
+      "note": "買票 buy a ticket; 機票 plane ticket.",
+      "context": "票",
+      "context_en": "ticket"
+    },
+    {
+      "zh": "昨天",
+      "py": "zuó tiān",
+      "en": "yesterday",
+      "note": "昨 yesterday + 天 day; 今天 today, 明天 tomorrow.",
+      "context": "昨天",
+      "context_en": "yesterday"
+    },
+    {
+      "zh": "回",
+      "py": "huí",
+      "en": "to return, to go back",
+      "note": "回家 go home, 回國 return to one's country.",
+      "context": "回",
+      "context_en": "to go back"
+    },
+    {
+      "zh": "方便",
+      "py": "fāng biàn",
+      "en": "convenient",
+      "note": "Here 便 is biàn, unlike 便宜 pián yí.",
+      "context": "方便",
+      "context_en": "convenient"
+    }
+  ],
+  "L11": [
+    {
+      "zh": "幾點",
+      "py": "jǐ diǎn",
+      "en": "what time",
+      "note": "幾 how many + 點 o'clock.",
+      "context": "你幾點下課？",
+      "context_en": "What time do you get out of class?"
+    },
+    {
+      "zh": "下課",
+      "py": "xià kè",
+      "en": "to finish class",
+      "note": "Opposite of 上課.",
+      "context": "你幾點下課？",
+      "context_en": "What time do you get out of class?"
+    },
+    {
+      "zh": "下午",
+      "py": "xià wǔ",
+      "en": "afternoon",
+      "note": "午 = noon: 上午 morning, 中午 noon, 下午 afternoon.",
+      "context": "今天下午你有課嗎？",
+      "context_en": "Do you have class this afternoon?"
+    },
+    {
+      "zh": "鐘頭",
+      "py": "zhōng tóu",
+      "en": "hour (duration)",
+      "note": "兩個鐘頭 = two hours; needs 個. Same as 小時.",
+      "context": "有，下午我有兩個鐘頭的課。",
+      "context_en": "Yes, two hours of class."
+    },
+    {
+      "zh": "半",
+      "py": "bàn",
+      "en": "half",
+      "note": "三點半 = 3:30.",
+      "context": "三點半。",
+      "context_en": "Three thirty."
+    },
+    {
+      "zh": "一起",
+      "py": "yì qǐ",
+      "en": "together",
+      "note": "Taiwan's usual word; 一 is yì before a third tone.",
+      "context": "我也是三點半下課。聽說有一個電影不錯，我們一起去看，好不好？",
+      "context_en": "I also finish at three thirty. I heard there's a good movie. Shall we go together?"
+    },
+    {
+      "zh": "好不好",
+      "py": "hǎo bù hǎo",
+      "en": "OK? shall we?",
+      "note": "Added after a suggestion to ask for agreement.",
+      "context": "我也是三點半下課。聽說有一個電影不錯，我們一起去看，好不好？",
+      "context_en": "I also finish at three thirty. I heard there's a good movie. Shall we go together?"
+    },
+    {
+      "zh": "一刻",
+      "py": "yí kè",
+      "en": "a quarter hour",
+      "note": "四點一刻 = 4:15; 一 is yí before 刻. In everyday Taiwan speech, 四點十五分 is more common.",
+      "context": "四點一刻。我想下了課，馬上就去買票。",
+      "context_en": "Four fifteen. I'll go buy tickets right after class."
+    },
+    {
+      "zh": "馬上",
+      "py": "mǎ shàng",
+      "en": "right away",
+      "note": "Literally on horseback.",
+      "context": "四點一刻。我想下了課，馬上就去買票。",
+      "context_en": "Four fifteen. I'll go buy tickets right after class."
+    },
+    {
+      "zh": "就",
+      "py": "jiù",
+      "en": "then, right away",
+      "note": "Verb 了 …, 就 + verb: one action right after another.",
+      "context": "下了課，就去買票。",
+      "context_en": "As soon as class is out, I'll go buy tickets."
+    },
+    {
+      "zh": "那麼",
+      "py": "nà me",
+      "en": "then, in that case",
+      "note": "Starts a reply that builds on what was just said.",
+      "context": "那麼，我三點四十分在學校門口等你，好嗎？",
+      "context_en": "Then I'll wait for you at the school gate at three forty, OK?"
+    },
+    {
+      "zh": "門口",
+      "py": "mén kǒu",
+      "en": "entrance, doorway",
+      "note": "門 door + 口 opening; 學校門口 = school gate.",
+      "context": "那麼，我三點四十分在學校門口等你，好嗎？",
+      "context_en": "Then I'll wait for you at the school gate at three forty, OK?"
+    },
+    {
+      "zh": "等",
+      "py": "děng",
+      "en": "to wait (for)",
+      "note": "等你 = wait for you; no word for 'for' is needed.",
+      "context": "那麼，我三點四十分在學校門口等你，好嗎？",
+      "context_en": "Then I'll wait for you at the school gate at three forty, OK?"
+    },
+    {
+      "zh": "分",
+      "py": "fēn",
+      "en": "minute (clock time)",
+      "note": "三點四十分 = 3:40. For a length of time say 分鐘.",
+      "context": "那麼，我三點四十分在學校門口等你，好嗎？",
+      "context_en": "Then I'll wait for you at the school gate at three forty, OK?"
+    },
+    {
+      "zh": "差",
+      "py": "chà",
+      "en": "to lack, minus",
+      "note": "差十分四點 = ten minutes to four.",
+      "context": "差十分四點",
+      "context_en": "ten to four"
+    },
+    {
+      "zh": "小時",
+      "py": "xiǎo shí",
+      "en": "hour (duration)",
+      "note": "Same as 鐘頭; both are common in Taiwan.",
+      "context": "小時",
+      "context_en": "hour"
+    }
+  ],
+  "L12": [
+    {
+      "zh": "外國",
+      "py": "wài guó",
+      "en": "foreign country, abroad",
+      "note": "外 outside + 國 country; 外國人 = foreigner.",
+      "context": "我到外國去了八個多月",
+      "context_en": "I went abroad for more than eight months."
+    },
+    {
+      "zh": "歐洲",
+      "py": "ōu zhōu",
+      "en": "Europe",
+      "note": "歐 from Europa + 洲 continent.",
+      "context": "好久不見，聽說你到歐洲去了。",
+      "context_en": "Long time no see! I heard you went to Europe."
+    },
+    {
+      "zh": "多",
+      "py": "duō",
+      "en": "more than (after a measure word)",
+      "note": "八個多月 = over eight months; 多 comes after the measure word.",
+      "context": "是啊，我到歐洲去了八個多月。",
+      "context_en": "Yes, I was in Europe for over eight months."
+    },
+    {
+      "zh": "月",
+      "py": "yuè",
+      "en": "month",
+      "note": "Duration needs 個: 八個月 = eight months; 八月 = August.",
+      "context": "是啊，我到歐洲去了八個多月。",
+      "context_en": "Yes, I was in Europe for over eight months."
+    },
+    {
+      "zh": "哪些",
+      "py": "nǎ xiē",
+      "en": "which (plural)",
+      "note": "哪 which + 些 some: which ones.",
+      "context": "你都到了哪些國家？",
+      "context_en": "Which countries did you visit?"
+    },
+    {
+      "zh": "國家",
+      "py": "guó jiā",
+      "en": "country, nation",
+      "note": "國 country + 家 home.",
+      "context": "你都到了哪些國家？",
+      "context_en": "Which countries did you visit?"
+    },
+    {
+      "zh": "明年",
+      "py": "míng nián",
+      "en": "next year",
+      "note": "明 next + 年 year; 今年 this year, 去年 last year.",
+      "context": "明年我也想到德國去旅行，什麼時候去最好？",
+      "context_en": "Next year I'd like to travel to Germany too. When's the best time to go?"
+    },
+    {
+      "zh": "旅行",
+      "py": "lǚ xíng",
+      "en": "to travel; a trip",
+      "note": "到 + place + 去旅行 = travel to a place.",
+      "context": "明年我也想到德國去旅行，什麼時候去最好？",
+      "context_en": "Next year I'd like to travel to Germany too. When's the best time to go?"
+    },
+    {
+      "zh": "什麼時候",
+      "py": "shén me shí hòu",
+      "en": "when",
+      "note": "Taiwan says shí hòu with a full fourth tone.",
+      "context": "明年我也想到德國去旅行，什麼時候去最好？",
+      "context_en": "Next year I'd like to travel to Germany too. When's the best time to go?"
+    },
+    {
+      "zh": "從…到",
+      "py": "cóng dào",
+      "en": "from … to",
+      "note": "Works for time and place: 從六月到十月.",
+      "context": "我想從六月到十月天氣都不錯。冬天太冷了。",
+      "context_en": "I think the weather is good from June to October. Winter is too cold."
+    },
+    {
+      "zh": "冬天",
+      "py": "dōng tiān",
+      "en": "winter",
+      "note": "Season + 天: 春天, 夏天, 秋天, 冬天.",
+      "context": "我想從六月到十月天氣都不錯。冬天太冷了。",
+      "context_en": "I think the weather is good from June to October. Winter is too cold."
+    },
+    {
+      "zh": "春天",
+      "py": "chūn tiān",
+      "en": "spring",
+      "note": "呢 alone after a noun asks what about…?",
+      "context": "春天呢？",
+      "context_en": "What about spring?"
+    },
+    {
+      "zh": "下雨",
+      "py": "xià yǔ",
+      "en": "to rain",
+      "note": "Literally rain comes down; 下雪 = to snow.",
+      "context": "春天有的地方常下雨。",
+      "context_en": "In spring it often rains in some places."
+    },
+    {
+      "zh": "應該",
+      "py": "yīng gāi",
+      "en": "should",
+      "note": "Before the verb phrase: 我應該夏天去.",
+      "context": "那，我應該夏天去。",
+      "context_en": "Then I should go in summer."
+    },
+    {
+      "zh": "夏天",
+      "py": "xià tiān",
+      "en": "summer",
+      "note": "夏天去最好 = going in summer is best.",
+      "context": "對啊，夏天去最好。",
+      "context_en": "Right, summer is best."
+    },
+    {
+      "zh": "秋天",
+      "py": "qiū tiān",
+      "en": "autumn",
+      "note": "秋天 is often called the most pleasant season.",
+      "context": "秋天",
+      "context_en": "autumn"
+    }
+  ]
+}

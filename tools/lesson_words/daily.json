@@ -1,0 +1,1044 @@
+{
+  "D1": [
+    {
+      "zh": "歡迎光臨",
+      "py": "huān yíng guāng lín",
+      "en": "welcome (shop greeting)",
+      "note": "歡迎 welcome + 光臨 'your presence lights up the place'; staff say it automatically, so you never need to reply.",
+      "context": "歡迎光臨",
+      "context_en": "Welcome."
+    },
+    {
+      "zh": "袋子",
+      "py": "dài zi",
+      "en": "bag",
+      "note": "子 is a neutral-tone noun suffix; shops charge for plastic bags, so the clerk always asks.",
+      "context": "需要袋子嗎？",
+      "context_en": "Do you need a bag?"
+    },
+    {
+      "zh": "不用",
+      "py": "bú yòng",
+      "en": "no need; no thanks",
+      "note": "不 changes to bú before the fourth tone 用; this is the polite way to decline an offer, softer than 不要.",
+      "context": "不用袋子，謝謝。",
+      "context_en": "No bag, thanks."
+    },
+    {
+      "zh": "加熱",
+      "py": "jiā rè",
+      "en": "to heat up",
+      "note": "加 add + 熱 heat; you hear it whenever you buy a bento, rice ball or frozen meal.",
+      "context": "要加熱嗎？",
+      "context_en": "Shall I heat it up?"
+    },
+    {
+      "zh": "麻煩",
+      "py": "má fán",
+      "en": "to trouble (someone); please",
+      "note": "Saying 麻煩你 after a request is the everyday Taiwan way to say 'please, if you don't mind'.",
+      "context": "要，麻煩你。",
+      "context_en": "Yes, please."
+    },
+    {
+      "zh": "載具",
+      "py": "zài jù",
+      "en": "e-receipt carrier (phone barcode)",
+      "note": "載 carry + 具 tool: usually the 手機條碼 mobile barcode (starts with /) from the Ministry of Finance e-invoice system, shown in an app; receipts saved to it still enter the lottery automatically.",
+      "context": "有載具嗎？",
+      "context_en": "Do you have an e-receipt barcode?"
+    },
+    {
+      "zh": "會員",
+      "py": "huì yuán",
+      "en": "member (loyalty points)",
+      "note": "會 association + 員 person; each chain has its own points app, and 沒有 is a perfectly normal answer.",
+      "context": "有會員嗎？",
+      "context_en": "Are you a member?"
+    },
+    {
+      "zh": "一共",
+      "py": "yí gòng",
+      "en": "in total",
+      "note": "一 becomes yí before the fourth tone 共; clerks often drop it and just say 這樣 plus the number.",
+      "context": "一共八十五元",
+      "context_en": "That comes to eighty-five dollars."
+    },
+    {
+      "zh": "這樣",
+      "py": "zhè yàng",
+      "en": "so; this way (here: that makes)",
+      "note": "At a till, 這樣 + number means 'that'll be …', e.g. 這樣八十五 'that's 85'.",
+      "context": "這樣八十五",
+      "context_en": "That's eighty-five."
+    },
+    {
+      "zh": "悠遊卡",
+      "py": "yōu yóu kǎ",
+      "en": "EasyCard (Taipei transit card)",
+      "note": "悠遊 to roam leisurely + 卡 card; it also pays at convenience stores, and the other common card is 一卡通 iPASS.",
+      "context": "我用悠遊卡。",
+      "context_en": "I'll pay with my EasyCard."
+    },
+    {
+      "zh": "感應",
+      "py": "gǎn yìng",
+      "en": "to tap (a card on a reader)",
+      "note": "感 sense + 應 respond: the reader 'senses' the card; Taiwan reading is gǎn yìng, fourth tone.",
+      "context": "這邊感應",
+      "context_en": "Tap here."
+    },
+    {
+      "zh": "刷卡",
+      "py": "shuā kǎ",
+      "en": "to pay by card",
+      "note": "刷 to swipe + 卡 card; used for credit cards and also for tapping a transit card on a bus.",
+      "context": "可以刷卡嗎？",
+      "context_en": "Can I pay by card?"
+    },
+    {
+      "zh": "發票",
+      "py": "fā piào",
+      "en": "official receipt (uniform invoice)",
+      "note": "Every 發票 has a number for the bimonthly lottery drawn on the 25th of odd months, so keep it.",
+      "context": "發票給你",
+      "context_en": "Here's your receipt."
+    },
+    {
+      "zh": "便當",
+      "py": "biàn dāng",
+      "en": "boxed meal, bento",
+      "note": "Borrowed from Japanese bentō during the colonial era; convenience-store 便當 are microwaved at the counter.",
+      "context": "便當要加熱嗎？",
+      "context_en": "Shall I heat up the bento?"
+    }
+  ],
+  "D2": [
+    {
+      "zh": "杯",
+      "py": "bēi",
+      "en": "cup; measure word for drinks",
+      "note": "Use it after a number: 一杯 yì bēi, 兩杯 liǎng bēi; 一 is yì before first-tone 杯.",
+      "context": "我要一杯熱美式。",
+      "context_en": "I'd like a hot Americano."
+    },
+    {
+      "zh": "美式",
+      "py": "měi shì",
+      "en": "Americano",
+      "note": "Short for 美式咖啡 'American-style coffee'; at 7-Eleven it is the cheapest coffee on the menu.",
+      "context": "我要一杯熱美式。",
+      "context_en": "I'd like a hot Americano."
+    },
+    {
+      "zh": "拿鐵",
+      "py": "ná tiě",
+      "en": "latte",
+      "note": "A sound loan from Italian latte; order it as size + temperature + drink, as in 大杯冰拿鐵.",
+      "context": "大杯冰拿鐵。",
+      "context_en": "A large iced latte."
+    },
+    {
+      "zh": "還是",
+      "py": "hái shì",
+      "en": "or (in questions)",
+      "note": "Use 還是 for 'A or B?' questions; in statements 'or' is 或是. Taiwan reads 還 as hái here.",
+      "context": "熱的還是冰的？",
+      "context_en": "Hot or iced?"
+    },
+    {
+      "zh": "大杯",
+      "py": "dà bēi",
+      "en": "large (cup size)",
+      "note": "Coffee and tea sizes are 大杯 large and 中杯 medium; some chains add 特大杯 extra large.",
+      "context": "大杯還是中杯？",
+      "context_en": "Large or medium?"
+    },
+    {
+      "zh": "中杯",
+      "py": "zhōng bēi",
+      "en": "medium (cup size)",
+      "note": "Note there is usually no 小杯 'small'; 中杯 is the smallest on most menus.",
+      "context": "中杯，謝謝。",
+      "context_en": "Medium, thanks."
+    },
+    {
+      "zh": "取貨",
+      "py": "qǔ huò",
+      "en": "to pick up a parcel",
+      "note": "取 take + 貨 goods; online orders sent 店到店 'store to store' are collected with this phrase.",
+      "context": "我要取貨。",
+      "context_en": "I'm here to pick up a parcel."
+    },
+    {
+      "zh": "末三碼",
+      "py": "mò sān mǎ",
+      "en": "last three digits",
+      "note": "末 end + 三 three + 碼 digit/code; used for phone numbers and order numbers alike.",
+      "context": "電話末三碼？",
+      "context_en": "Last three digits of your phone number?"
+    },
+    {
+      "zh": "大名",
+      "py": "dà míng",
+      "en": "(your) name (polite)",
+      "note": "Literally 'great name'; 請問大名 is the set polite phrase staff use to ask your name at pick-up.",
+      "context": "請問大名？",
+      "context_en": "Your name, please?"
+    },
+    {
+      "zh": "繳費",
+      "py": "jiǎo fèi",
+      "en": "to pay a bill or fee",
+      "note": "繳 hand over + 費 fee; phone, water, electricity bills and traffic fines can all be paid at the counter.",
+      "context": "我要繳費。",
+      "context_en": "I'd like to pay a bill."
+    },
+    {
+      "zh": "加值",
+      "py": "jiā zhí",
+      "en": "to top up (a stored-value card)",
+      "note": "加 add + 值 value; at convenience stores top-ups are cash only, in multiples of 100.",
+      "context": "悠遊卡要加值五百元。",
+      "context_en": "I'd like to top up my EasyCard by 500."
+    },
+    {
+      "zh": "印",
+      "py": "yìn",
+      "en": "to print",
+      "note": "Self-service printing is done on the store kiosk (ibon at 7-Eleven, FamiPort at FamilyMart).",
+      "context": "自己去那邊印",
+      "context_en": "Print it yourself over there."
+    },
+    {
+      "zh": "借",
+      "py": "jiè",
+      "en": "to borrow",
+      "note": "Chinese 'borrows' a restroom: 借廁所; the same verb gives 借過 'excuse me, let me pass'.",
+      "context": "請問可以借廁所嗎？",
+      "context_en": "Could I use the restroom?"
+    },
+    {
+      "zh": "廁所",
+      "py": "cè suǒ",
+      "en": "restroom, toilet",
+      "note": "廁 toilet + 所 place; on signs you may also see 洗手間 'washroom'.",
+      "context": "請問可以借廁所嗎？",
+      "context_en": "Could I use the restroom?"
+    }
+  ],
+  "D3": [
+    {
+      "zh": "上車",
+      "py": "shàng chē",
+      "en": "to get on (a vehicle)",
+      "note": "上 up + 車 vehicle; its opposite is 下車, exactly the 上/下 pair on the bus sign.",
+      "context": "上車刷卡",
+      "context_en": "Tap your card when you get on."
+    },
+    {
+      "zh": "下車",
+      "py": "xià chē",
+      "en": "to get off (a vehicle)",
+      "note": "Taipei buses expect you to tap when you get off too, so the exit reader matters.",
+      "context": "下車刷卡",
+      "context_en": "Tap your card when you get off."
+    },
+    {
+      "zh": "餘額不足",
+      "py": "yú é bù zú",
+      "en": "insufficient balance",
+      "note": "餘額 remaining amount + 不足 not enough; the card reader beeps and shows these four characters.",
+      "context": "餘額不足",
+      "context_en": "Insufficient balance."
+    },
+    {
+      "zh": "這班車",
+      "py": "zhè bān chē",
+      "en": "this bus (this service)",
+      "note": "班 is the measure word for a scheduled run of a bus, train or flight.",
+      "context": "請問這班車有到台北車站嗎？",
+      "context_en": "Does this bus go to Taipei Main Station?"
+    },
+    {
+      "zh": "有到",
+      "py": "yǒu dào",
+      "en": "goes to, stops at",
+      "note": "Taiwan Mandarin uses 有 + verb for 'does it…?': 有到台北車站嗎 'does it stop at Taipei Main Station?'",
+      "context": "請問這班車有到台北車站嗎？",
+      "context_en": "Does this bus go to Taipei Main Station?"
+    },
+    {
+      "zh": "台北車站",
+      "py": "tái běi chē zhàn",
+      "en": "Taipei Main Station",
+      "note": "The hub for MRT, rail, high-speed rail and the airport MRT; signs also write it 臺北車站 with the formal 臺.",
+      "context": "請問這班車有到台北車站嗎？",
+      "context_en": "Does this bus go to Taipei Main Station?"
+    },
+    {
+      "zh": "下一站",
+      "py": "xià yí zhàn",
+      "en": "next stop",
+      "note": "一 is yí before fourth-tone 站; every bus and MRT announcement starts with this.",
+      "context": "下一站，台大醫院",
+      "context_en": "Next stop: NTU Hospital."
+    },
+    {
+      "zh": "幾站",
+      "py": "jǐ zhàn",
+      "en": "how many stops",
+      "note": "幾 asks 'how many' for small numbers; 還要幾站 'how many more stops'.",
+      "context": "到台大醫院還要幾站？",
+      "context_en": "How many more stops to NTU Hospital?"
+    },
+    {
+      "zh": "按鈴",
+      "py": "àn líng",
+      "en": "to press the bell",
+      "note": "按 press + 鈴 bell; Taipei buses skip a stop if no one presses and no one is waiting.",
+      "context": "下車請按鈴",
+      "context_en": "Press the bell to get off."
+    },
+    {
+      "zh": "往後面走",
+      "py": "wǎng hòu miàn zǒu",
+      "en": "move towards the back",
+      "note": "往 towards + 後面 the back + 走 walk; drivers shout it when the front is crowded.",
+      "context": "請往後面走",
+      "context_en": "Please move to the back."
+    },
+    {
+      "zh": "博愛座",
+      "py": "bó ài zuò",
+      "en": "priority seat",
+      "note": "博愛 universal love + 座 seat; for older, pregnant or disabled passengers and people with small children.",
+      "context": "博愛座",
+      "context_en": "Priority seat."
+    },
+    {
+      "zh": "不好意思",
+      "py": "bù hǎo yì si",
+      "en": "excuse me; sorry",
+      "note": "The all-purpose polite opener in Taiwan; 意思 ends in a neutral tone.",
+      "context": "不好意思，借過。",
+      "context_en": "Excuse me, coming through."
+    },
+    {
+      "zh": "借過",
+      "py": "jiè guò",
+      "en": "let me pass",
+      "note": "Literally 'lend (me) passage'; say it to get through a crowd or off the bus.",
+      "context": "不好意思，借過。",
+      "context_en": "Excuse me, coming through."
+    },
+    {
+      "zh": "司機",
+      "py": "sī jī",
+      "en": "driver",
+      "note": "司 manage + 機 machine; 謝謝司機 is a common, friendly thank-you as you get off.",
+      "context": "謝謝司機！",
+      "context_en": "Thank you, driver!"
+    }
+  ],
+  "D4": [
+    {
+      "zh": "捷運",
+      "py": "jié yùn",
+      "en": "MRT, metro",
+      "note": "捷 swift + 運 transport; Taipei's system is 台北捷運, and Kaohsiung and Taichung have their own.",
+      "context": "捷運",
+      "context_en": "MRT."
+    },
+    {
+      "zh": "往",
+      "py": "wǎng",
+      "en": "towards (direction)",
+      "note": "On platforms 往 + end station tells you the direction; check it before you board.",
+      "context": "往淡水",
+      "context_en": "Towards Tamsui."
+    },
+    {
+      "zh": "線",
+      "py": "xiàn",
+      "en": "(metro) line",
+      "note": "Taipei lines have a colour, a code and a name, e.g. 淡水信義線 = Red line R.",
+      "context": "請問去西門要坐哪一條線？",
+      "context_en": "Which line goes to Ximen?"
+    },
+    {
+      "zh": "藍線",
+      "py": "lán xiàn",
+      "en": "Blue line (Bannan line)",
+      "note": "Locals use colours: 藍線 is the 板南線 Bannan line through Taipei Main Station and Ximen.",
+      "context": "坐藍線，往頂埔方向。",
+      "context_en": "Take the Blue line towards Dingpu."
+    },
+    {
+      "zh": "換車",
+      "py": "huàn chē",
+      "en": "to change trains",
+      "note": "換 change + 車 vehicle; the everyday word, while announcements use the formal 轉乘.",
+      "context": "要在哪一站換車？",
+      "context_en": "Which station do I change at?"
+    },
+    {
+      "zh": "列車",
+      "py": "liè chē",
+      "en": "train (formal)",
+      "note": "Announcement word for a train; in conversation people just say 車.",
+      "context": "列車即將進站，請小心月台間隙",
+      "context_en": "Train arriving, please mind the gap."
+    },
+    {
+      "zh": "月台",
+      "py": "yuè tái",
+      "en": "platform",
+      "note": "月 moon + 台 platform; 月台間隙 is the gap between train and platform.",
+      "context": "列車即將進站，請小心月台間隙",
+      "context_en": "Train arriving, please mind the gap."
+    },
+    {
+      "zh": "轉乘",
+      "py": "zhuǎn chéng",
+      "en": "to transfer (formal)",
+      "note": "轉 turn + 乘 ride; you also see it in 轉乘優惠 'transfer discount' between MRT and bus.",
+      "context": "轉乘淡水信義線的旅客，請在本站換車",
+      "context_en": "Passengers transferring to the Tamsui-Xinyi line, please change here."
+    },
+    {
+      "zh": "旅客",
+      "py": "lǚ kè",
+      "en": "passenger(s)",
+      "note": "Formal announcement word; 乘客 is also used on buses.",
+      "context": "轉乘淡水信義線的旅客，請在本站換車",
+      "context_en": "Passengers transferring to the Tamsui-Xinyi line, please change here."
+    },
+    {
+      "zh": "禁止飲食",
+      "py": "jìn zhǐ yǐn shí",
+      "en": "no eating or drinking",
+      "note": "禁止 prohibit + 飲 drink + 食 eat; the rule applies past the yellow line at the fare gates (the paid area), where even water and gum can bring a fine of NT$1,500–7,500.",
+      "context": "付費區內禁止飲食",
+      "context_en": "No eating or drinking in the MRT station."
+    },
+    {
+      "zh": "電扶梯",
+      "py": "diàn fú tī",
+      "en": "escalator",
+      "note": "電 electric + 扶 handrail + 梯 stairs; an elevator is 電梯.",
+      "context": "搭乘電扶梯請緊握扶手",
+      "context_en": "Hold the handrail on the escalator."
+    },
+    {
+      "zh": "扶手",
+      "py": "fú shǒu",
+      "en": "handrail",
+      "note": "扶 hold on to + 手 hand; also the grab handles on buses and trains.",
+      "context": "搭乘電扶梯請緊握扶手",
+      "context_en": "Hold the handrail on the escalator."
+    },
+    {
+      "zh": "出口",
+      "py": "chū kǒu",
+      "en": "exit",
+      "note": "出 go out + 口 opening; MRT exits are numbered, so ask 幾號出口 'which exit number'.",
+      "context": "請問幾號出口？",
+      "context_en": "Which exit number?"
+    },
+    {
+      "zh": "方向",
+      "py": "fāng xiàng",
+      "en": "direction",
+      "note": "往 + end station + 方向 is how staff tell you which platform: 往頂埔方向 'towards Dingpu'.",
+      "context": "坐藍線，往頂埔方向。",
+      "context_en": "Take the Blue line towards Dingpu."
+    }
+  ],
+  "D5": [
+    {
+      "zh": "計程車",
+      "py": "jì chéng chē",
+      "en": "taxi",
+      "note": "計 calculate + 程 distance + 車 car: a 'meter car'; Taiwan says 計程車, not mainland 出租車.",
+      "context": "計程車",
+      "context_en": "Taxi."
+    },
+    {
+      "zh": "去哪裡",
+      "py": "qù nǎ lǐ",
+      "en": "where to?",
+      "note": "The driver's first question; answer with 麻煩到 + place.",
+      "context": "你好，去哪裡？",
+      "context_en": "Hello, where to?"
+    },
+    {
+      "zh": "麻煩到",
+      "py": "má fán dào",
+      "en": "(take me) to …, please",
+      "note": "麻煩 please + 到 to; the polite, natural way to give a destination.",
+      "context": "麻煩到台北車站。",
+      "context_en": "Taipei Main Station, please."
+    },
+    {
+      "zh": "指定",
+      "py": "zhǐ dìng",
+      "en": "to specify",
+      "note": "指 point + 定 fix; 有指定要走哪條路嗎 asks whether you have a preferred route.",
+      "context": "有指定要走哪條路嗎？",
+      "context_en": "Any particular route?"
+    },
+    {
+      "zh": "都可以",
+      "py": "dōu kě yǐ",
+      "en": "either is fine",
+      "note": "A handy all-purpose answer whenever you are offered a choice.",
+      "context": "都可以，你決定就好。",
+      "context_en": "Either way, your choice."
+    },
+    {
+      "zh": "決定",
+      "py": "jué dìng",
+      "en": "to decide",
+      "note": "你決定就好 'you decide' politely leaves the choice to the driver.",
+      "context": "都可以，你決定就好。",
+      "context_en": "Either way, your choice."
+    },
+    {
+      "zh": "前面",
+      "py": "qián miàn",
+      "en": "ahead, in front",
+      "note": "前面 + action gives a direction: 前面右轉 'turn right up ahead'.",
+      "context": "前面右轉。",
+      "context_en": "Turn right up ahead."
+    },
+    {
+      "zh": "右轉",
+      "py": "yòu zhuǎn",
+      "en": "to turn right",
+      "note": "右 right + 轉 turn; remember 右 yòu right and 左 zuǒ left.",
+      "context": "前面右轉。",
+      "context_en": "Turn right up ahead."
+    },
+    {
+      "zh": "左轉",
+      "py": "zuǒ zhuǎn",
+      "en": "to turn left",
+      "note": "Third tone 左 zuǒ vs fourth tone 右 yòu helps you hear the difference.",
+      "context": "前面左轉。",
+      "context_en": "Turn left up ahead."
+    },
+    {
+      "zh": "一直走",
+      "py": "yì zhí zǒu",
+      "en": "go straight on",
+      "note": "一 is yì before second-tone 直; 一直 means 'straight, continuously'.",
+      "context": "一直走。",
+      "context_en": "Go straight."
+    },
+    {
+      "zh": "停",
+      "py": "tíng",
+      "en": "to stop",
+      "note": "在這裡停 'stop here'; a parking lot is 停車場.",
+      "context": "在這裡停就好。",
+      "context_en": "You can stop here."
+    },
+    {
+      "zh": "就好",
+      "py": "jiù hǎo",
+      "en": "…will do, just …",
+      "note": "Softens a request: 在這裡停就好 'just stopping here is fine'.",
+      "context": "在這裡停就好。",
+      "context_en": "You can stop here."
+    },
+    {
+      "zh": "到了",
+      "py": "dào le",
+      "en": "we're here",
+      "note": "了 marks the change: we have now arrived.",
+      "context": "到了",
+      "context_en": "We're here."
+    },
+    {
+      "zh": "收據",
+      "py": "shōu jù",
+      "en": "receipt (handwritten or printed)",
+      "note": "For taxis it is a 收據; shops give a 發票, the lottery receipt.",
+      "context": "要收據嗎？",
+      "context_en": "Do you want a receipt?"
+    }
+  ],
+  "D6": [
+    {
+      "zh": "點",
+      "py": "diǎn",
+      "en": "to order (food or drinks)",
+      "note": "點 means 'to point/select'; 點餐 is ordering a meal, 要點什麼 'what would you like?'",
+      "context": "歡迎光臨，請問要點什麼？",
+      "context_en": "Welcome, what would you like?"
+    },
+    {
+      "zh": "一杯",
+      "py": "yì bēi",
+      "en": "a cup of",
+      "note": "一 is yì before first-tone 杯; start every drink order with 我要一杯.",
+      "context": "我要一杯冰拿鐵，中杯。",
+      "context_en": "I'd like an iced latte, medium."
+    },
+    {
+      "zh": "美式",
+      "py": "měi shì",
+      "en": "Americano",
+      "note": "Short for 美式咖啡; Taiwan cafés rarely say 'Americano' in English.",
+      "context": "美式",
+      "context_en": "Americano."
+    },
+    {
+      "zh": "拿鐵",
+      "py": "ná tiě",
+      "en": "latte",
+      "note": "Put 冰 or 熱 in front: 冰拿鐵 iced latte, 熱拿鐵 hot latte.",
+      "context": "我要一杯冰拿鐵，中杯。",
+      "context_en": "I'd like an iced latte, medium."
+    },
+    {
+      "zh": "卡布奇諾",
+      "py": "kǎ bù qí nuò",
+      "en": "cappuccino",
+      "note": "A sound loan from Italian, one character per syllable: kǎ-bù-qí-nuò.",
+      "context": "卡布奇諾",
+      "context_en": "Cappuccino."
+    },
+    {
+      "zh": "內用",
+      "py": "nèi yòng",
+      "en": "for here, eat in",
+      "note": "內 inside + 用 use; the opposite is 外帶 take away.",
+      "context": "內用還是外帶？",
+      "context_en": "For here or to go?"
+    },
+    {
+      "zh": "外帶",
+      "py": "wài dài",
+      "en": "to go, takeaway",
+      "note": "外 outside + 帶 carry; order takeaway with 外帶 from the start, while 打包 in Taiwan means boxing up leftovers.",
+      "context": "外帶。",
+      "context_en": "To go."
+    },
+    {
+      "zh": "換",
+      "py": "huàn",
+      "en": "to switch, change",
+      "note": "換 + item = swap to that item; oat milk swaps often cost NT$10–20 extra.",
+      "context": "可以換燕麥奶嗎？",
+      "context_en": "Can I switch to oat milk?"
+    },
+    {
+      "zh": "燕麥奶",
+      "py": "yàn mài nǎi",
+      "en": "oat milk",
+      "note": "燕麥 oats + 奶 milk; soy milk is 豆漿, a breakfast-shop classic.",
+      "context": "要換燕麥奶嗎？",
+      "context_en": "Would you like to switch to oat milk?"
+    },
+    {
+      "zh": "加糖",
+      "py": "jiā táng",
+      "en": "to add sugar",
+      "note": "不要加糖 'no sugar added'; at drink shops you use 甜度 levels instead.",
+      "context": "不要加糖。",
+      "context_en": "No sugar, please."
+    },
+    {
+      "zh": "稱呼",
+      "py": "chēng hū",
+      "en": "to address, call (by name)",
+      "note": "請問怎麼稱呼 is the polite way to ask what name to call you by.",
+      "context": "請問怎麼稱呼？",
+      "context_en": "What name shall I put?"
+    },
+    {
+      "zh": "低消",
+      "py": "dī xiāo",
+      "en": "minimum charge (per person)",
+      "note": "Short for 最低消費 'minimum spend'; common in independent cafés.",
+      "context": "每人低消一杯飲料",
+      "context_en": "Minimum order: one drink per person."
+    },
+    {
+      "zh": "限時",
+      "py": "xiàn shí",
+      "en": "time limit",
+      "note": "限 limit + 時 time; many cafés limit seats to 90 or 120 minutes at busy times.",
+      "context": "用餐限時九十分鐘",
+      "context_en": "There's a ninety-minute time limit."
+    },
+    {
+      "zh": "插座",
+      "py": "chā zuò",
+      "en": "power outlet",
+      "note": "插 plug in + 座 socket; ask before you start charging a laptop.",
+      "context": "請問有插座嗎？",
+      "context_en": "Is there a power outlet?"
+    },
+    {
+      "zh": "密碼",
+      "py": "mì mǎ",
+      "en": "password",
+      "note": "密 secret + 碼 code; Wi-Fi is 網路 in Taiwan (mainland: 網絡), so 網路密碼 = Wi-Fi password.",
+      "context": "請問網路密碼是多少？",
+      "context_en": "What's the Wi-Fi password?"
+    }
+  ],
+  "D7": [
+    {
+      "zh": "珍珠奶茶",
+      "py": "zhēn zhū nǎi chá",
+      "en": "bubble (pearl) milk tea",
+      "note": "珍珠 pearls + 奶茶 milk tea; locals shorten it to 珍奶.",
+      "context": "珍珠奶茶",
+      "context_en": "Bubble milk tea."
+    },
+    {
+      "zh": "甜度",
+      "py": "tián dù",
+      "en": "sweetness level",
+      "note": "甜 sweet + 度 degree; staff ask 甜度冰塊呢 if you forget to say it.",
+      "context": "甜度冰塊呢？",
+      "context_en": "Sweetness and ice?"
+    },
+    {
+      "zh": "冰塊",
+      "py": "bīng kuài",
+      "en": "ice (cubes)",
+      "note": "冰 ice + 塊 lump; the ice level is said after the sugar level.",
+      "context": "甜度冰塊呢？",
+      "context_en": "Sweetness and ice?"
+    },
+    {
+      "zh": "全糖",
+      "py": "quán táng",
+      "en": "full sugar",
+      "note": "全 whole + 糖 sugar; very sweet in Taiwan, so most locals order less.",
+      "context": "全糖",
+      "context_en": "Full sugar."
+    },
+    {
+      "zh": "少糖",
+      "py": "shǎo táng",
+      "en": "less sugar (about 70%)",
+      "note": "少 less; the same 少 appears in 少冰 'less ice'.",
+      "context": "少糖",
+      "context_en": "Less sugar."
+    },
+    {
+      "zh": "半糖",
+      "py": "bàn táng",
+      "en": "half sugar",
+      "note": "半 half; the most common choice and a safe first order.",
+      "context": "一杯珍珠奶茶，大杯，半糖少冰。",
+      "context_en": "One large bubble milk tea, half sugar, less ice."
+    },
+    {
+      "zh": "微糖",
+      "py": "wéi táng",
+      "en": "light sugar (about 30%)",
+      "note": "Taiwan reads 微 as wéi, second tone; it also appears in 微冰.",
+      "context": "微糖微冰。",
+      "context_en": "Light sugar, light ice."
+    },
+    {
+      "zh": "無糖",
+      "py": "wú táng",
+      "en": "no sugar",
+      "note": "無 none; fresh tea such as 綠茶 is often ordered 無糖.",
+      "context": "一杯綠茶，無糖去冰。",
+      "context_en": "One green tea, no sugar, no ice."
+    },
+    {
+      "zh": "正常冰",
+      "py": "zhèng cháng bīng",
+      "en": "regular ice",
+      "note": "正常 normal + 冰 ice; this is what you get if you say nothing.",
+      "context": "正常冰",
+      "context_en": "Regular ice."
+    },
+    {
+      "zh": "少冰",
+      "py": "shǎo bīng",
+      "en": "less ice",
+      "note": "Note the order: sugar first, then ice, as in 半糖少冰.",
+      "context": "半糖少冰。",
+      "context_en": "Half sugar, less ice."
+    },
+    {
+      "zh": "去冰",
+      "py": "qù bīng",
+      "en": "no ice (still served cold)",
+      "note": "去 remove + 冰 ice; the drink is chilled without ice cubes, while 溫 is warm.",
+      "context": "一杯綠茶，無糖去冰。",
+      "context_en": "One green tea, no sugar, no ice."
+    },
+    {
+      "zh": "加料",
+      "py": "jiā liào",
+      "en": "to add toppings",
+      "note": "加 add + 料 ingredients; each topping usually costs NT$5–15.",
+      "context": "要加料嗎？",
+      "context_en": "Any toppings?"
+    },
+    {
+      "zh": "椰果",
+      "py": "yē guǒ",
+      "en": "coconut jelly",
+      "note": "椰 coconut + 果 fruit; other toppings include 珍珠 pearls and 布丁 pudding.",
+      "context": "可以加椰果嗎？",
+      "context_en": "Can I add coconut jelly?"
+    },
+    {
+      "zh": "杯子",
+      "py": "bēi zi",
+      "en": "cup",
+      "note": "Bring your own: 自己帶杯子 usually earns a NT$5 discount at chain shops.",
+      "context": "我有自己帶杯子。",
+      "context_en": "I brought my own cup."
+    },
+    {
+      "zh": "叫號",
+      "py": "jiào hào",
+      "en": "to call out order numbers",
+      "note": "叫 call + 號 number: drink shops and cafés call your number when the order is ready; 號碼 is the number itself.",
+      "context": "好了會叫號",
+      "context_en": "We'll call your number when it's ready."
+    }
+  ],
+  "D8": [
+    {
+      "zh": "幾位",
+      "py": "jǐ wèi",
+      "en": "how many people?",
+      "note": "位 is the polite measure word for people; answer 兩位, 三位.",
+      "context": "歡迎光臨，幾位？",
+      "context_en": "Welcome, how many people?"
+    },
+    {
+      "zh": "這邊請",
+      "py": "zhè biān qǐng",
+      "en": "this way, please",
+      "note": "這邊 this side + 請 please; staff say it while leading you to a table.",
+      "context": "這邊請",
+      "context_en": "This way, please."
+    },
+    {
+      "zh": "點餐單",
+      "py": "diǎn cān dān",
+      "en": "order sheet",
+      "note": "點餐 order food + 單 sheet; tick or write the quantity beside each dish and hand it in.",
+      "context": "點餐單在這裡，寫好再給我",
+      "context_en": "Here's the order sheet; give it to me when you're done."
+    },
+    {
+      "zh": "推薦",
+      "py": "tuī jiàn",
+      "en": "to recommend",
+      "note": "推 push + 薦 present; 有什麼推薦的 'what do you recommend?' is a great conversation starter.",
+      "context": "請問有什麼推薦的？",
+      "context_en": "What do you recommend?"
+    },
+    {
+      "zh": "辣",
+      "py": "là",
+      "en": "spicy (hot)",
+      "note": "辣不辣 asks 'spicy or not?'; 不 is read bú before fourth-tone 辣.",
+      "context": "這個辣不辣？",
+      "context_en": "Is this spicy?"
+    },
+    {
+      "zh": "小辣",
+      "py": "xiǎo là",
+      "en": "mildly spicy",
+      "note": "Spice levels: 小辣 mild, 中辣 medium, 大辣 hot.",
+      "context": "小辣就好。",
+      "context_en": "Just a little spicy."
+    },
+    {
+      "zh": "香菜",
+      "py": "xiāng cài",
+      "en": "coriander, cilantro",
+      "note": "香 fragrant + 菜 vegetable; sprinkled on soups, noodles and even desserts.",
+      "context": "不要香菜。",
+      "context_en": "No coriander, please."
+    },
+    {
+      "zh": "吃素",
+      "py": "chī sù",
+      "en": "to be vegetarian",
+      "note": "素 plain/vegetarian; Buddhist 素 food also avoids onion and garlic, so ask about 蛋奶素 if you eat eggs and dairy.",
+      "context": "我吃素。",
+      "context_en": "I'm vegetarian."
+    },
+    {
+      "zh": "添",
+      "py": "tiān",
+      "en": "to add more (refill)",
+      "note": "添飯 is to help yourself to more rice, often free at cafeteria-style eateries.",
+      "context": "飯可以自己添",
+      "context_en": "You can help yourself to more rice."
+    },
+    {
+      "zh": "打包",
+      "py": "dǎ bāo",
+      "en": "to pack leftovers to take away",
+      "note": "打 do + 包 wrap; use it for leftovers, while 外帶 is ordering takeaway from the start.",
+      "context": "可以打包嗎？",
+      "context_en": "Can I take this to go?"
+    },
+    {
+      "zh": "買單",
+      "py": "mǎi dān",
+      "en": "to pay the bill",
+      "note": "Understood and used everywhere in Taiwan, but 結帳 (麻煩結帳, 我要結帳) is at least as common; in small eateries you simply pay at the counter.",
+      "context": "買單。",
+      "context_en": "The bill, please."
+    },
+    {
+      "zh": "結帳",
+      "py": "jié zhàng",
+      "en": "to pay, settle the bill",
+      "note": "結 settle + 帳 account; the counter is the 櫃檯 where you 結帳.",
+      "context": "前面結帳",
+      "context_en": "Pay at the front."
+    },
+    {
+      "zh": "慢用",
+      "py": "màn yòng",
+      "en": "enjoy your meal",
+      "note": "Literally 'use slowly'; staff say it when serving, no reply needed.",
+      "context": "慢用",
+      "context_en": "Enjoy your meal."
+    },
+    {
+      "zh": "牛肉麵",
+      "py": "niú ròu miàn",
+      "en": "beef noodle soup",
+      "note": "牛肉 beef + 麵 noodles; Taipei's signature dish, in 紅燒 braised or 清燉 clear broth.",
+      "context": "我們的牛肉麵很有名。",
+      "context_en": "The beef noodle soup is famous."
+    }
+  ],
+  "D9": [
+    {
+      "zh": "早餐店",
+      "py": "zǎo cān diàn",
+      "en": "breakfast shop",
+      "note": "早餐 breakfast + 店 shop; chains like 美而美 and 拉亞 are on every street.",
+      "context": "早餐店",
+      "context_en": "Breakfast shop."
+    },
+    {
+      "zh": "帥哥",
+      "py": "shuài gē",
+      "en": "handsome (form of address to a man)",
+      "note": "帥 handsome + 哥 big brother; a friendly vendor greeting, not flirting.",
+      "context": "帥哥，要什麼？",
+      "context_en": "Hey there, what will it be?"
+    },
+    {
+      "zh": "美女",
+      "py": "měi nǚ",
+      "en": "beautiful (form of address to a woman)",
+      "note": "The female counterpart of 帥哥; 小姐 is also used.",
+      "context": "美女，要吃什麼？",
+      "context_en": "Hey there, what would you like?"
+    },
+    {
+      "zh": "蛋餅",
+      "py": "dàn bǐng",
+      "en": "egg crepe",
+      "note": "蛋 egg + 餅 flatbread; a thin crepe rolled around egg with fillings such as ham or cheese.",
+      "context": "蛋餅",
+      "context_en": "Egg crepe."
+    },
+    {
+      "zh": "火腿",
+      "py": "huǒ tuǐ",
+      "en": "ham",
+      "note": "火 fire + 腿 leg; 火腿蛋餅 is egg crepe with ham.",
+      "context": "火腿蛋餅",
+      "context_en": "Ham egg crepe."
+    },
+    {
+      "zh": "蘿蔔糕",
+      "py": "luó bo gāo",
+      "en": "pan-fried turnip (radish) cake",
+      "note": "蘿蔔 radish (MOE luó bo) + 糕 cake; served with soy paste, ask 要辣 for chili.",
+      "context": "一份蘿蔔糕。",
+      "context_en": "One portion of turnip cake."
+    },
+    {
+      "zh": "鐵板麵",
+      "py": "tiě bǎn miàn",
+      "en": "iron-plate noodles",
+      "note": "鐵板 hot iron plate + 麵 noodles; you choose 黑胡椒 black pepper or 蘑菇 mushroom sauce.",
+      "context": "鐵板麵",
+      "context_en": "Iron-plate noodles."
+    },
+    {
+      "zh": "大冰奶",
+      "py": "dà bīng nǎi",
+      "en": "large iced milk tea",
+      "note": "Short for 大杯冰奶茶; the breakfast-shop drink everyone orders.",
+      "context": "一杯大冰奶。",
+      "context_en": "One large iced milk tea."
+    },
+    {
+      "zh": "份",
+      "py": "fèn",
+      "en": "portion (measure word)",
+      "note": "Use 一份 yí fèn for dishes served as a portion, 一個 for items like crepes.",
+      "context": "一份蘿蔔糕。",
+      "context_en": "One portion of turnip cake."
+    },
+    {
+      "zh": "外帶",
+      "py": "wài dài",
+      "en": "to go, takeaway",
+      "note": "At breakfast shops most people 外帶 and eat at work or school.",
+      "context": "外帶。",
+      "context_en": "To go."
+    },
+    {
+      "zh": "飲料",
+      "py": "yǐn liào",
+      "en": "drink, beverage",
+      "note": "飲 drink + 料 material; 飲料呢 'and your drink?'",
+      "context": "飲料呢？",
+      "context_en": "And to drink?"
+    },
+    {
+      "zh": "加辣",
+      "py": "jiā là",
+      "en": "to add chili sauce",
+      "note": "加 add + 辣 spicy; at breakfast shops it means a spoon of chili sauce.",
+      "context": "要加辣嗎？",
+      "context_en": "Want chili sauce?"
+    },
+    {
+      "zh": "等一下",
+      "py": "děng yí xià",
+      "en": "wait a moment",
+      "note": "一下 softens the verb: 'just a moment'; 喔 makes it friendly.",
+      "context": "等一下喔",
+      "context_en": "Just a moment."
+    },
+    {
+      "zh": "這樣",
+      "py": "zhè yàng",
+      "en": "that makes (at checkout)",
+      "note": "這樣 + price is how vendors give the total.",
+      "context": "這樣六十五",
+      "context_en": "That's sixty-five."
+    }
+  ]
+}

@@ -1,0 +1,1646 @@
+{
+  "W1": [
+    {
+      "zh": "誰",
+      "py": "shéi",
+      "en": "who",
+      "note": "Taiwan says shéi (the mainland often says shuí); in exam questions 由誰 means 'by whom'.",
+      "context": "中華民國總統是由誰直接投票選舉產生的？",
+      "context_en": "By whom is the President of the R.O.C. directly elected?"
+    },
+    {
+      "zh": "哪一項",
+      "py": "nǎ yí xiàng",
+      "en": "which item (of the choices)",
+      "note": "項 = item or clause; 哪一項 is the written-test way to say 'which one', and 一 changes to yí before the fourth tone 項.",
+      "context": "哪一項",
+      "context_en": "which one"
+    },
+    {
+      "zh": "幾年",
+      "py": "jǐ nián",
+      "en": "how many years",
+      "note": "幾 + unit asks for a number: 幾年 years, 幾歲 age, 幾天 days; match your answer to the unit.",
+      "context": "幾年",
+      "context_en": "how many years"
+    },
+    {
+      "zh": "哪一項不是",
+      "py": "nǎ yí xiàng bú shì",
+      "en": "which one is NOT",
+      "note": "The key trap: when 不是 follows 哪一項, three choices are true and you must pick the odd one out.",
+      "context": "哪一項不是",
+      "context_en": "which one is not"
+    },
+    {
+      "zh": "總統",
+      "py": "zǒng tǒng",
+      "en": "president",
+      "note": "總 overall + 統 to govern; the president is elected every four years (每四年).",
+      "context": "中華民國總統是由誰直接投票選舉產生的？",
+      "context_en": "By whom is the President of the R.O.C. directly elected?"
+    },
+    {
+      "zh": "政府",
+      "py": "zhèng fǔ",
+      "en": "government",
+      "note": "政 politics + 府 government office; the same 政 appears in 戶政事務所 and 行政.",
+      "context": "政府",
+      "context_en": "government"
+    },
+    {
+      "zh": "人民",
+      "py": "rén mín",
+      "en": "the people",
+      "note": "全體人民 = all the people; the president is elected by the people of the free area (自由地區), not by legislators.",
+      "context": "中華民國自由地區全體人民",
+      "context_en": "all the people of the free area of the Republic of China"
+    },
+    {
+      "zh": "選舉",
+      "py": "xuǎn jǔ",
+      "en": "election; to elect",
+      "note": "選 choose + 舉 raise (a hand); 選舉權 is the right to vote for a person.",
+      "context": "中華民國總統是由誰直接投票選舉產生的？",
+      "context_en": "By whom is the President of the R.O.C. directly elected?"
+    },
+    {
+      "zh": "立法",
+      "py": "lì fǎ",
+      "en": "legislation; to make laws",
+      "note": "立 establish + 法 law; 立法院 (Legislative Yuan) is the highest lawmaking body.",
+      "context": "立法",
+      "context_en": "legislation"
+    },
+    {
+      "zh": "行政",
+      "py": "xíng zhèng",
+      "en": "administration; executive",
+      "note": "行 is read xíng here (not háng); 行政院 is the Executive Yuan, the highest administrative body.",
+      "context": "行政",
+      "context_en": "administration"
+    },
+    {
+      "zh": "國旗",
+      "py": "guó qí",
+      "en": "national flag",
+      "note": "國 country + 旗 flag; 式樣 in the question means 'design' or 'pattern'.",
+      "context": "中華民國國旗的式樣是什麼？",
+      "context_en": "What is the design of the national flag of the R.O.C.?"
+    },
+    {
+      "zh": "參政權",
+      "py": "cān zhèng quán",
+      "en": "political rights",
+      "note": "參 take part + 政 politics + 權 right: the rights to vote, recall, and hold referendums.",
+      "context": "參政權",
+      "context_en": "political rights"
+    },
+    {
+      "zh": "中央研究院",
+      "py": "zhōng yāng yán jiù yuàn",
+      "en": "Academia Sinica",
+      "note": "It ends in 院 like the five Yuan (行政院, 立法院…), which is why it is the trap answer; 研究 is yán jiù in Taiwan.",
+      "context": "中央研究院",
+      "context_en": "Academia Sinica"
+    },
+    {
+      "zh": "青天白日",
+      "py": "qīng tiān bái rì",
+      "en": "blue sky and white sun",
+      "note": "青 here means blue; 紅地 = a red field (地 = background), so the flag is red with the emblem in the upper left (左上角).",
+      "context": "紅地，左上角青天白日",
+      "context_en": "a red field with a blue sky and white sun in the upper left corner"
+    },
+    {
+      "zh": "公民投票",
+      "py": "gōng mín tóu piào",
+      "en": "referendum",
+      "note": "公民 citizen + 投票 cast a vote; people vote on an issue, not a person, so it is the answer to 不是對「人」的投票.",
+      "context": "公民投票",
+      "context_en": "referendum"
+    }
+  ],
+  "W2": [
+    {
+      "zh": "哪個法律",
+      "py": "nǎ gè fǎ lǜ",
+      "en": "which law",
+      "note": "The bank also writes 哪個法 for short; look for the name of a law (…法) among the choices.",
+      "context": "哪個法律",
+      "context_en": "which law"
+    },
+    {
+      "zh": "是不是",
+      "py": "shì bú shì",
+      "en": "is it or not",
+      "note": "An A-not-A question: the answer choices are simply 是 (yes) or 不是 (no).",
+      "context": "是不是",
+      "context_en": "is it or not"
+    },
+    {
+      "zh": "可不可以",
+      "py": "kě bù kě yǐ",
+      "en": "may one or not",
+      "note": "Another A-not-A question; answer 可以 (allowed) or 不可以 (not allowed). The bank also writes 可否 for the same idea.",
+      "context": "可不可以",
+      "context_en": "may you or not"
+    },
+    {
+      "zh": "不合法",
+      "py": "bù hé fǎ",
+      "en": "illegal",
+      "note": "合法 = in line with the law; adding 不 flips the meaning, so read negatives one character at a time.",
+      "context": "不合法",
+      "context_en": "not legal"
+    },
+    {
+      "zh": "不可以",
+      "py": "bù kě yǐ",
+      "en": "must not; not allowed",
+      "note": "The most common correct answer in this lesson: taking gifts from candidates or keeping a gun is 不可以.",
+      "context": "不可以",
+      "context_en": "must not"
+    },
+    {
+      "zh": "憲法",
+      "py": "xiàn fǎ",
+      "en": "constitution",
+      "note": "The 基本大法 (fundamental law) of the country; the other choices, 民法 civil law and 國籍法 nationality law, are ordinary laws.",
+      "context": "憲法",
+      "context_en": "the Constitution"
+    },
+    {
+      "zh": "法律",
+      "py": "fǎ lǜ",
+      "en": "law",
+      "note": "律 is lǜ with ü; 法 alone at the end of a name means 'Act' or 'Code' (民法, 國籍法).",
+      "context": "法律",
+      "context_en": "law"
+    },
+    {
+      "zh": "基本",
+      "py": "jī běn",
+      "en": "basic; fundamental",
+      "note": "基本權利 = basic rights; 基本大法 = fundamental law.",
+      "context": "基本",
+      "context_en": "basic"
+    },
+    {
+      "zh": "權利",
+      "py": "quán lì",
+      "en": "a right",
+      "note": "Do not confuse with 權力 quán lì 'power', which sounds the same; 利 here means benefit.",
+      "context": "權利",
+      "context_en": "a right"
+    },
+    {
+      "zh": "平等",
+      "py": "píng děng",
+      "en": "equality; equal",
+      "note": "平等權 (equal rights) is one of the real constitutional rights in the 'which is NOT' question.",
+      "context": "平等",
+      "context_en": "equality"
+    },
+    {
+      "zh": "成年",
+      "py": "chéng nián",
+      "en": "adult; to come of age",
+      "note": "Under the Civil Code (民法) adulthood is 18, but the voting age in the Constitution is 20: two different questions.",
+      "context": "成年",
+      "context_en": "adult"
+    },
+    {
+      "zh": "遺產",
+      "py": "yí chǎn",
+      "en": "inheritance; estate",
+      "note": "遺 left behind + 產 property; daughters and sons have equal inheritance rights (繼承權).",
+      "context": "遺產",
+      "context_en": "inheritance"
+    },
+    {
+      "zh": "用路權",
+      "py": "yòng lù quán",
+      "en": "right of way (road-use right)",
+      "note": "用 use + 路 road + 權 right: a traffic idea, not a constitutional right, so it is the odd one out.",
+      "context": "用路權",
+      "context_en": "road-use rights"
+    },
+    {
+      "zh": "私自",
+      "py": "sī zì",
+      "en": "privately, without permission",
+      "note": "私自 signals doing something on your own without authorisation, which usually makes the answer 不可以.",
+      "context": "為了自身的安全，你可以私自持有槍械嗎？",
+      "context_en": "For your own safety, may you privately possess firearms?"
+    },
+    {
+      "zh": "槍械",
+      "py": "qiāng xiè",
+      "en": "firearms; guns",
+      "note": "槍 gun + 械 weapon or equipment; 持有 means to possess.",
+      "context": "為了自身的安全，你可以私自持有槍械嗎？",
+      "context_en": "For your own safety, may you privately possess firearms?"
+    }
+  ],
+  "W3": [
+    {
+      "zh": "哪個機關",
+      "py": "nǎ gè jī guān",
+      "en": "which agency",
+      "note": "機關 = a government body; when you see it, look for an office name in the choices (…署, …所, …局).",
+      "context": "哪個機關",
+      "context_en": "which office"
+    },
+    {
+      "zh": "幾個月",
+      "py": "jǐ gè yuè",
+      "en": "how many months",
+      "note": "個 is needed before 月 when counting months; 三個月 = three months, but 三月 = March.",
+      "context": "幾個月",
+      "context_en": "how many months"
+    },
+    {
+      "zh": "天以內",
+      "py": "tiān yǐ nèi",
+      "en": "within ... days",
+      "note": "以內 = within; a number goes before 天, e.g. 15天以內 = within 15 days.",
+      "context": "天以內",
+      "context_en": "within days"
+    },
+    {
+      "zh": "簽證",
+      "py": "qiān zhèng",
+      "en": "visa",
+      "note": "簽 sign + 證 certificate; 停留簽證 visitor visa, 觀光簽證 tourist visa, 居留簽證 resident visa.",
+      "context": "簽證",
+      "context_en": "visa"
+    },
+    {
+      "zh": "護照",
+      "py": "hù zhào",
+      "en": "passport",
+      "note": "It must be valid for 6 months or more (六個月以上) to apply for a visa.",
+      "context": "護照",
+      "context_en": "passport"
+    },
+    {
+      "zh": "居留",
+      "py": "jū liú",
+      "en": "residence; to reside",
+      "note": "居 live + 留 stay; 居留證 is the residence card (ARC).",
+      "context": "居留",
+      "context_en": "residence"
+    },
+    {
+      "zh": "移民署",
+      "py": "yí mín shǔ",
+      "en": "National Immigration Agency",
+      "note": "移民 immigrant + 署 agency; it handles ARCs, not household registration.",
+      "context": "移民署",
+      "context_en": "Immigration Agency"
+    },
+    {
+      "zh": "服務站",
+      "py": "fú wù zhàn",
+      "en": "service center",
+      "note": "站 = station; the immigration 服務站 is where you apply for or replace a residence card.",
+      "context": "居留地之移民署服務站",
+      "context_en": "the Immigration Agency service center where you reside"
+    },
+    {
+      "zh": "延期",
+      "py": "yán qí",
+      "en": "extension; to extend",
+      "note": "Taiwan reads 期 as qí; residence cards are extended within 3 months before expiry.",
+      "context": "延期",
+      "context_en": "extension"
+    },
+    {
+      "zh": "遺失",
+      "py": "yí shī",
+      "en": "to lose (a document)",
+      "note": "Formal word for 'lost'; pair it with 補發 or 補領 (to reissue, to get a replacement).",
+      "context": "遺失",
+      "context_en": "lost"
+    },
+    {
+      "zh": "申請",
+      "py": "shēn qǐng",
+      "en": "to apply",
+      "note": "The most frequent verb on the test: 向 + office + 申請 = apply at an office.",
+      "context": "申請",
+      "context_en": "to apply"
+    },
+    {
+      "zh": "以上",
+      "py": "yǐ shàng",
+      "en": "or more; above",
+      "note": "以上 = at or above, the opposite of 以下; the choices differ only in the number.",
+      "context": "六個月以上",
+      "context_en": "six months or more"
+    },
+    {
+      "zh": "居留簽證",
+      "py": "jū liú qiān zhèng",
+      "en": "resident visa",
+      "note": "Needed to stay more than 180 days; a 停留簽證 (visitor visa) is for short stays.",
+      "context": "居留簽證",
+      "context_en": "resident visa"
+    },
+    {
+      "zh": "戶政事務所",
+      "py": "hù zhèng shì wù suǒ",
+      "en": "household registration office",
+      "note": "戶 household + 政 administration + 事務所 office; for a first passport you confirm identity here.",
+      "context": "戶政事務所",
+      "context_en": "household registration office"
+    },
+    {
+      "zh": "居留地",
+      "py": "jū liú dì",
+      "en": "place of residence",
+      "note": "之 is the written form of 的, so 居留地之移民署服務站 = the immigration service center of your place of residence.",
+      "context": "居留地之移民署服務站",
+      "context_en": "the Immigration Agency service center where you reside"
+    },
+    {
+      "zh": "出國",
+      "py": "chū guó",
+      "en": "to go abroad",
+      "note": "出國超過三十日 = abroad for more than 30 days; this does NOT cancel a residence card.",
+      "context": "居留期間出國超過三十日",
+      "context_en": "leaving the country for more than thirty days during residence"
+    }
+  ],
+  "W4": [
+    {
+      "zh": "至少",
+      "py": "zhì shǎo",
+      "en": "at least",
+      "note": "至少 sets a minimum, like 至少五年 (at least five years); 以上 after a number means the same.",
+      "context": "至少",
+      "context_en": "at least"
+    },
+    {
+      "zh": "不包含",
+      "py": "bù bāo hán",
+      "en": "does not include",
+      "note": "A trap word: the question lists exceptions, and you pick the one that is not among them.",
+      "context": "不包含",
+      "context_en": "does not include"
+    },
+    {
+      "zh": "除外",
+      "py": "chú wài",
+      "en": "except; excluded",
+      "note": "除 remove + 外 outside; also appears as 除了…以外 (apart from).",
+      "context": "除外",
+      "context_en": "except"
+    },
+    {
+      "zh": "不需要",
+      "py": "bù xū yào",
+      "en": "not needed",
+      "note": "需要 = need; the bank also writes 不須 or 不須要 with the same meaning.",
+      "context": "不需要",
+      "context_en": "not needed"
+    },
+    {
+      "zh": "歸化",
+      "py": "guī huà",
+      "en": "naturalization",
+      "note": "歸 return or belong + 化 transform; 歸化國籍 = to naturalize.",
+      "context": "歸化",
+      "context_en": "naturalization"
+    },
+    {
+      "zh": "國籍",
+      "py": "guó jí",
+      "en": "nationality",
+      "note": "籍 = register or roll, the same 籍 as 戶籍 (household register).",
+      "context": "國籍",
+      "context_en": "nationality"
+    },
+    {
+      "zh": "資格",
+      "py": "zī gé",
+      "en": "eligibility; qualification",
+      "note": "取消考試資格 = disqualified from an exam; here, the qualifications to naturalize.",
+      "context": "資格",
+      "context_en": "eligibility"
+    },
+    {
+      "zh": "要件",
+      "py": "yào jiàn",
+      "en": "required condition",
+      "note": "Legal word: 必須要具備的要件 = conditions you must meet.",
+      "context": "要件",
+      "context_en": "requirement"
+    },
+    {
+      "zh": "配偶",
+      "py": "pèi ǒu",
+      "en": "spouse",
+      "note": "外籍配偶 = foreign spouse; several rules (72 hours, 60 points, 3 years) are for spouses only.",
+      "context": "配偶",
+      "context_en": "spouse"
+    },
+    {
+      "zh": "合法",
+      "py": "hé fǎ",
+      "en": "lawful; legal",
+      "note": "合法居留 = legal residence; 不合法 is the opposite.",
+      "context": "合法",
+      "context_en": "lawful"
+    },
+    {
+      "zh": "高級專業能力",
+      "py": "gāo jí zhuān yè néng lì",
+      "en": "advanced professional skills",
+      "note": "高級 advanced + 專業 professional + 能力 ability: helpful but not a required condition, so it is the answer.",
+      "context": "高級專業能力",
+      "context_en": "advanced professional skills"
+    },
+    {
+      "zh": "小時",
+      "py": "xiǎo shí",
+      "en": "hour",
+      "note": "Spouses can show basic language ability with 72 class hours (上課時數).",
+      "context": "七十二小時",
+      "context_en": "seventy-two hours"
+    },
+    {
+      "zh": "住所地",
+      "py": "zhù suǒ dì",
+      "en": "place of domicile",
+      "note": "住所 residence + 地 place; you first apply at the household office of your domicile, not the police or district office.",
+      "context": "住所地的戶政事務所",
+      "context_en": "the household registration office where you live"
+    },
+    {
+      "zh": "須",
+      "py": "xū",
+      "en": "must",
+      "note": "Written form of 必須; 須申請延期 = must apply for an extension, 不須 = need not.",
+      "context": "須申請延期",
+      "context_en": "must apply for an extension"
+    },
+    {
+      "zh": "原屬國",
+      "py": "yuán shǔ guó",
+      "en": "country of original nationality",
+      "note": "原 original + 屬 belong to + 國 country.",
+      "context": "當事人原屬國承認雙重國籍者",
+      "context_en": "cases where the applicant's original country recognises dual nationality"
+    },
+    {
+      "zh": "雙重國籍",
+      "py": "shuāng chóng guó jí",
+      "en": "dual nationality",
+      "note": "重 is chóng here (double), not zhòng (heavy); 者 at the end means 'cases where' or 'those who'.",
+      "context": "當事人原屬國承認雙重國籍者",
+      "context_en": "cases where the applicant's original country recognises dual nationality"
+    }
+  ],
+  "W5": [
+    {
+      "zh": "幾天內",
+      "py": "jǐ tiān nèi",
+      "en": "within how many days",
+      "note": "內 = within; check which event the deadline belongs to before choosing 30, 60 or 90.",
+      "context": "幾天內",
+      "context_en": "within how many days"
+    },
+    {
+      "zh": "戶籍",
+      "py": "hù jí",
+      "en": "household registration",
+      "note": "戶 household + 籍 register; 初設戶籍 = first registration of a household.",
+      "context": "戶籍",
+      "context_en": "household registration"
+    },
+    {
+      "zh": "身分證",
+      "py": "shēn fèn zhèng",
+      "en": "national ID card",
+      "note": "Taiwan writes 身分 (not 身份) and reads 分 as fèn; full name 國民身分證.",
+      "context": "身分證",
+      "context_en": "national ID card"
+    },
+    {
+      "zh": "登記",
+      "py": "dēng jì",
+      "en": "registration; to register",
+      "note": "出生登記 birth registration, 繼承登記 inheritance registration: the noun before 登記 tells you the office.",
+      "context": "登記",
+      "context_en": "registration"
+    },
+    {
+      "zh": "出生",
+      "py": "chū shēng",
+      "en": "birth; to be born",
+      "note": "A birth must be registered within 60 days (六十天) at the household office.",
+      "context": "出生",
+      "context_en": "birth"
+    },
+    {
+      "zh": "補領",
+      "py": "bǔ lǐng",
+      "en": "to get a replacement",
+      "note": "補 make up for + 領 collect; used when a document is lost (遺失).",
+      "context": "補領",
+      "context_en": "replacement"
+    },
+    {
+      "zh": "當天",
+      "py": "dāng tiān",
+      "en": "the same day",
+      "note": "當 is first tone here; after first household registration you can get your ID 當天.",
+      "context": "當天",
+      "context_en": "on the same day"
+    },
+    {
+      "zh": "十四歲",
+      "py": "shí sì suì",
+      "en": "fourteen years old",
+      "note": "Citizens must apply for an ID card at 14 (年滿十四歲 = having reached 14).",
+      "context": "十四歲",
+      "context_en": "fourteen years old"
+    },
+    {
+      "zh": "戶政事務所",
+      "py": "hù zhèng shì wù suǒ",
+      "en": "household registration office",
+      "note": "戶 household + 政 administration + 事務所 office; ID cards and household registration are both done here, not at the 區公所 or 警察局.",
+      "context": "戶政事務所",
+      "context_en": "household registration office"
+    },
+    {
+      "zh": "三十天",
+      "py": "sān shí tiān",
+      "en": "thirty days",
+      "note": "Deadline to register a household after receiving the settlement certificate (定居證).",
+      "context": "三十天",
+      "context_en": "thirty days"
+    },
+    {
+      "zh": "六十天",
+      "py": "liù shí tiān",
+      "en": "sixty days",
+      "note": "Deadline to register a child's birth (出生登記) without a fine.",
+      "context": "六十天",
+      "context_en": "sixty days"
+    },
+    {
+      "zh": "本人",
+      "py": "běn rén",
+      "en": "the person oneself",
+      "note": "本人 = the person concerned; the trap choice 委託他人 means sending someone else.",
+      "context": "本人親自補領",
+      "context_en": "the person must apply for the replacement in person"
+    },
+    {
+      "zh": "親自",
+      "py": "qīn zì",
+      "en": "in person",
+      "note": "親 personally + 自 oneself; 本人親自 = you yourself, in person.",
+      "context": "本人親自補領",
+      "context_en": "the person must apply for the replacement in person"
+    },
+    {
+      "zh": "一九九六",
+      "py": "yī jiǔ jiǔ liù",
+      "en": "1996 (Ministry of the Interior hotline)",
+      "note": "Phone numbers are read digit by digit with 一 as yī; don't mix it up with 1999 or 1995.",
+      "context": "一九九六",
+      "context_en": "1996"
+    }
+  ],
+  "W6": [
+    {
+      "zh": "幾歲",
+      "py": "jǐ suì",
+      "en": "how old",
+      "note": "歲 = years of age; 幾年 asks a length of time instead.",
+      "context": "幾歲",
+      "context_en": "how old"
+    },
+    {
+      "zh": "什麼稅",
+      "py": "shén me shuì",
+      "en": "which tax",
+      "note": "Choices are all …稅: 綜合所得稅 income tax, 地價稅 land value tax, 房屋稅 house tax.",
+      "context": "什麼稅",
+      "context_en": "which tax"
+    },
+    {
+      "zh": "什麼時候",
+      "py": "shén me shí hòu",
+      "en": "when",
+      "note": "Taiwan reads 候 with full fourth tone, hòu; the answer will be a date range.",
+      "context": "什麼時候",
+      "context_en": "when"
+    },
+    {
+      "zh": "學校",
+      "py": "xué xiào",
+      "en": "school",
+      "note": "國民小學 (國小) elementary school, 國民中學 (國中) junior high.",
+      "context": "學校",
+      "context_en": "school"
+    },
+    {
+      "zh": "國中",
+      "py": "guó zhōng",
+      "en": "junior high school",
+      "note": "Short for 國民中學; with 國小 it makes up the 9 years of compulsory education.",
+      "context": "國中",
+      "context_en": "junior high"
+    },
+    {
+      "zh": "納稅",
+      "py": "nà shuì",
+      "en": "to pay tax",
+      "note": "納 hand over + 稅 tax; paying tax is a citizen's duty (義務).",
+      "context": "納稅",
+      "context_en": "to pay tax"
+    },
+    {
+      "zh": "所得稅",
+      "py": "suǒ dé shuì",
+      "en": "income tax",
+      "note": "所得 = income, read suǒ dé (得 is not the neutral de here).",
+      "context": "所得稅",
+      "context_en": "income tax"
+    },
+    {
+      "zh": "發票",
+      "py": "fā piào",
+      "en": "receipt; invoice",
+      "note": "發 issue + 票 slip; 統一發票 is Taiwan's official lottery receipt.",
+      "context": "發票",
+      "context_en": "receipt"
+    },
+    {
+      "zh": "帳戶",
+      "py": "zhàng hù",
+      "en": "bank account",
+      "note": "帳 accounts + 戶 household or holder; 開設存款帳戶 = open a deposit account.",
+      "context": "帳戶",
+      "context_en": "bank account"
+    },
+    {
+      "zh": "九年",
+      "py": "jiǔ nián",
+      "en": "nine years",
+      "note": "國民義務教育 (compulsory education) lasts 9 years, for ages 6 to 15.",
+      "context": "九年",
+      "context_en": "nine years"
+    },
+    {
+      "zh": "綜合所得稅",
+      "py": "zòng hé suǒ dé shuì",
+      "en": "consolidated (personal) income tax",
+      "note": "綜合 = combined (Taiwan reads 綜 as zòng); this is the tax on your salary, not 營利事業所得稅 (business income tax).",
+      "context": "綜合所得稅",
+      "context_en": "consolidated income tax"
+    },
+    {
+      "zh": "次年",
+      "py": "cì nián",
+      "en": "the following year",
+      "note": "次 = next; the filing period is 次年五月一日至五月三十一日, May 1 to May 31.",
+      "context": "次年五月一日至五月三十一日",
+      "context_en": "from May first to May thirty-first of the following year"
+    },
+    {
+      "zh": "統一發票",
+      "py": "tǒng yī fā piào",
+      "en": "uniform invoice (official receipt)",
+      "note": "統一 = unified; ask for one to prevent tax evasion, not a 公益彩券 lottery ticket.",
+      "context": "統一發票",
+      "context_en": "uniform invoice"
+    },
+    {
+      "zh": "僅",
+      "py": "jǐn",
+      "en": "only",
+      "note": "Written form of 只; 僅持有外國護照者 = people holding only a foreign passport.",
+      "context": "僅持有外國護照者",
+      "context_en": "those holding only a foreign passport"
+    }
+  ],
+  "W7": [
+    {
+      "zh": "兵役",
+      "py": "bīng yì",
+      "en": "military service",
+      "note": "兵 soldier + 役 service; spoken Chinese says 當兵.",
+      "context": "兵役",
+      "context_en": "military service"
+    },
+    {
+      "zh": "保險",
+      "py": "bǎo xiǎn",
+      "en": "insurance",
+      "note": "險 is xiǎn (danger); 國民年金保險 = National Pension insurance.",
+      "context": "保險",
+      "context_en": "insurance"
+    },
+    {
+      "zh": "福利",
+      "py": "fú lì",
+      "en": "welfare",
+      "note": "社會福利 = social welfare; 福 blessing + 利 benefit.",
+      "context": "福利",
+      "context_en": "welfare"
+    },
+    {
+      "zh": "補助",
+      "py": "bǔ zhù",
+      "en": "subsidy",
+      "note": "補 make up + 助 help: government money for people in need.",
+      "context": "補助",
+      "context_en": "subsidy"
+    },
+    {
+      "zh": "家庭",
+      "py": "jiā tíng",
+      "en": "family; household",
+      "note": "家庭暴力 (家暴) = domestic violence.",
+      "context": "家庭",
+      "context_en": "family"
+    },
+    {
+      "zh": "暴力",
+      "py": "bào lì",
+      "en": "violence",
+      "note": "暴 violent + 力 force; 家庭暴力事件 = a domestic violence incident.",
+      "context": "暴力",
+      "context_en": "violence"
+    },
+    {
+      "zh": "法院",
+      "py": "fǎ yuàn",
+      "en": "court",
+      "note": "Not 衛生所, 區公所 or 警察局: apply to the 法院 for a protection order.",
+      "context": "法院",
+      "context_en": "court"
+    },
+    {
+      "zh": "保護令",
+      "py": "bǎo hù lìng",
+      "en": "protection order",
+      "note": "令 = order; only a court (法院) issues it.",
+      "context": "保護令",
+      "context_en": "protection order"
+    },
+    {
+      "zh": "勞動部勞工保險局",
+      "py": "láo dòng bù láo gōng bǎo xiǎn jú",
+      "en": "Bureau of Labor Insurance, Ministry of Labor",
+      "note": "勞動部 Ministry of Labor + 勞工保險局 Labor Insurance Bureau; it runs the National Pension, not the health insurance agency.",
+      "context": "勞動部勞工保險局",
+      "context_en": "the Bureau of Labor Insurance of the Ministry of Labor"
+    },
+    {
+      "zh": "所在地",
+      "py": "suǒ zài dì",
+      "en": "location; where something is",
+      "note": "戶籍所在地 = the place where your household is registered.",
+      "context": "戶籍所在地的鄉鎮市區公所",
+      "context_en": "the township, town, city or district office where your household is registered"
+    },
+    {
+      "zh": "鄉鎮市區公所",
+      "py": "xiāng zhèn shì qū gōng suǒ",
+      "en": "local district office",
+      "note": "鄉 township + 鎮 town + 市 city + 區 district + 公所 public office; low-income households apply for aid here.",
+      "context": "戶籍所在地的鄉鎮市區公所",
+      "context_en": "the township, town, city or district office where your household is registered"
+    },
+    {
+      "zh": "加害人",
+      "py": "jiā hài rén",
+      "en": "abuser; perpetrator",
+      "note": "加 inflict + 害 harm + 人 person; the opposite is 被害人 (victim). Only the 加害人 cannot apply for an order.",
+      "context": "加害人",
+      "context_en": "the abuser"
+    },
+    {
+      "zh": "專線",
+      "py": "zhuān xiàn",
+      "en": "dedicated hotline",
+      "note": "專 special + 線 line; 113 is the 婦幼保護專線 for domestic violence and sexual assault.",
+      "context": "一一三婦幼保護專線",
+      "context_en": "113 women and children protection hotline"
+    },
+    {
+      "zh": "婦幼",
+      "py": "fù yòu",
+      "en": "women and children",
+      "note": "婦 woman + 幼 young child.",
+      "context": "一一三婦幼保護專線",
+      "context_en": "113 women and children protection hotline"
+    },
+    {
+      "zh": "外來人士",
+      "py": "wài lái rén shì",
+      "en": "foreigners; people from abroad",
+      "note": "外來 from outside + 人士 persons; the 1990 hotline gives multilingual help with daily life.",
+      "context": "一九九零外來人士在臺生活諮詢服務熱線",
+      "context_en": "the 1990 hotline for foreigners' daily life in Taiwan"
+    },
+    {
+      "zh": "諮詢",
+      "py": "zī xún",
+      "en": "consultation; enquiry",
+      "note": "諮詢服務熱線 = advice hotline; 熱線 is another word for hotline.",
+      "context": "一九九零外來人士在臺生活諮詢服務熱線",
+      "context_en": "the 1990 hotline for foreigners' daily life in Taiwan"
+    }
+  ],
+  "W8": [
+    {
+      "zh": "衛生所",
+      "py": "wèi shēng suǒ",
+      "en": "public health center",
+      "note": "衛生 hygiene, health + 所 place; it gives vaccines and checkups, not land or household papers.",
+      "context": "衛生所",
+      "context_en": "health center"
+    },
+    {
+      "zh": "戶政事務所",
+      "py": "hù zhèng shì wù suǒ",
+      "en": "household registration office",
+      "note": "戶 household + 政 administration + 事務所 office: compare it with 地政事務所 one character at a time.",
+      "context": "戶政事務所",
+      "context_en": "household registration office"
+    },
+    {
+      "zh": "地政事務所",
+      "py": "dì zhèng shì wù suǒ",
+      "en": "land office",
+      "note": "地 land + 政 administration + 事務所 office; land transcripts and transfers are done here.",
+      "context": "地政事務所",
+      "context_en": "land office"
+    },
+    {
+      "zh": "土地",
+      "py": "tǔ dì",
+      "en": "land",
+      "note": "土地買賣 = sale of land; register the transfer within one month.",
+      "context": "土地",
+      "context_en": "land"
+    },
+    {
+      "zh": "繼承",
+      "py": "jì chéng",
+      "en": "inheritance; to inherit",
+      "note": "繼承登記 must be done within 6 months of the death.",
+      "context": "繼承",
+      "context_en": "inheritance"
+    },
+    {
+      "zh": "健保",
+      "py": "jiàn bǎo",
+      "en": "national health insurance",
+      "note": "Short for 全民健康保險 (健 health + 保 insurance).",
+      "context": "健保",
+      "context_en": "health insurance"
+    },
+    {
+      "zh": "診所",
+      "py": "zhěn suǒ",
+      "en": "clinic",
+      "note": "診 examine a patient + 所 place; 醫院 is a hospital.",
+      "context": "診所",
+      "context_en": "clinic"
+    },
+    {
+      "zh": "疫苗",
+      "py": "yì miáo",
+      "en": "vaccine",
+      "note": "疫 epidemic + 苗 seedling; 打預防針 is the everyday way to say 'get a vaccination'.",
+      "context": "疫苗",
+      "context_en": "vaccine"
+    },
+    {
+      "zh": "一個月內",
+      "py": "yí gè yuè nèi",
+      "en": "within one month",
+      "note": "一 is yí before 個; the land-sale deadline, compared with 六個月內 for inheritance.",
+      "context": "一個月內",
+      "context_en": "within one month"
+    },
+    {
+      "zh": "六個月起",
+      "py": "liù gè yuè qǐ",
+      "en": "from six months on",
+      "note": "起 = starting from, unlike 內 (within): an unemployed resident joins 健保 from 6 months of residence.",
+      "context": "六個月起",
+      "context_en": "from six months"
+    },
+    {
+      "zh": "衛生福利部",
+      "py": "wèi shēng fú lì bù",
+      "en": "Ministry of Health and Welfare",
+      "note": "衛生 health + 福利 welfare + 部 ministry; the 健保署 belongs to it.",
+      "context": "衛生福利部中央健康保險署",
+      "context_en": "the National Health Insurance Administration, Ministry of Health and Welfare"
+    },
+    {
+      "zh": "中央健康保險署",
+      "py": "zhōng yāng jiàn kāng bǎo xiǎn shǔ",
+      "en": "National Health Insurance Administration",
+      "note": "中央 central + 健康保險 health insurance + 署 administration; answers health insurance questions.",
+      "context": "衛生福利部中央健康保險署",
+      "context_en": "the National Health Insurance Administration, Ministry of Health and Welfare"
+    },
+    {
+      "zh": "預防接種",
+      "py": "yù fáng jiē zhòng",
+      "en": "vaccination",
+      "note": "預防 prevent + 接種 inoculate; 種 is zhòng here, not zhǒng (kind).",
+      "context": "全國各地衛生所或預防接種合約醫院診所",
+      "context_en": "health centers nationwide or contracted vaccination hospitals and clinics"
+    }
+  ],
+  "W9": [
+    {
+      "zh": "需不需要",
+      "py": "xū bù xū yào",
+      "en": "need or not",
+      "note": "A-not-A question: answer 需要 or 不需要.",
+      "context": "需不需要",
+      "context_en": "need or not"
+    },
+    {
+      "zh": "哪個單位",
+      "py": "nǎ gè dān wèi",
+      "en": "which unit / office",
+      "note": "單位 = an organization or office (it also means a unit of measure).",
+      "context": "哪個單位",
+      "context_en": "which office"
+    },
+    {
+      "zh": "百分之幾",
+      "py": "bǎi fēn zhī jǐ",
+      "en": "what percentage",
+      "note": "百分之六 = 6%: the number comes after 百分之.",
+      "context": "百分之幾",
+      "context_en": "what percentage"
+    },
+    {
+      "zh": "勞工",
+      "py": "láo gōng",
+      "en": "worker; labor",
+      "note": "勞 labor + 工 work; 勞工保險 (勞保) is labor insurance.",
+      "context": "勞工",
+      "context_en": "worker"
+    },
+    {
+      "zh": "雇主",
+      "py": "gù zhǔ",
+      "en": "employer",
+      "note": "雇 hire + 主 master; 僱用 (to employ) uses the variant 僱.",
+      "context": "雇主",
+      "context_en": "employer"
+    },
+    {
+      "zh": "契約",
+      "py": "qì yuē",
+      "en": "contract",
+      "note": "Formal word for contract (契 qì + 約 agreement); in daily life Taiwan says 合約, while 合同 sounds mainland.",
+      "context": "契約",
+      "context_en": "contract"
+    },
+    {
+      "zh": "求職",
+      "py": "qiú zhí",
+      "en": "job search",
+      "note": "求 seek + 職 position; 求職登記 = registering as a job seeker.",
+      "context": "求職",
+      "context_en": "job search"
+    },
+    {
+      "zh": "工資",
+      "py": "gōng zī",
+      "en": "wages",
+      "note": "工 work + 資 money.",
+      "context": "工資",
+      "context_en": "wage"
+    },
+    {
+      "zh": "申訴",
+      "py": "shēn sù",
+      "en": "complaint; to file a complaint",
+      "note": "申 state + 訴 complain; contrast 申請 (to apply).",
+      "context": "申訴",
+      "context_en": "complaint"
+    },
+    {
+      "zh": "不需要",
+      "py": "bù xū yào",
+      "en": "not needed",
+      "note": "A foreign spouse with a residence card does not need a work permit.",
+      "context": "不需要",
+      "context_en": "not needed"
+    },
+    {
+      "zh": "勞工局",
+      "py": "láo gōng jú",
+      "en": "labor bureau",
+      "note": "局 = bureau; the local labor bureau handles hiring refusals, disputes and discrimination.",
+      "context": "勞工局或社會局",
+      "context_en": "the labor bureau or the social affairs bureau"
+    },
+    {
+      "zh": "社會局",
+      "py": "shè huì jú",
+      "en": "social affairs bureau",
+      "note": "Often listed with 勞工局 as 勞工主管單位 (the labor authorities).",
+      "context": "勞工局或社會局",
+      "context_en": "the labor bureau or the social affairs bureau"
+    },
+    {
+      "zh": "工作地",
+      "py": "gōng zuò dì",
+      "en": "place of work",
+      "note": "Disputes go to the labor bureau where you work (工作地), not where you live.",
+      "context": "工作地的勞工局",
+      "context_en": "the labor bureau where you work"
+    },
+    {
+      "zh": "中央健康保險署",
+      "py": "zhōng yāng jiàn kāng bǎo xiǎn shǔ",
+      "en": "National Health Insurance Administration",
+      "note": "It handles health insurance, not job search, so it is the 'cannot help' answer here.",
+      "context": "中央健康保險署",
+      "context_en": "National Health Insurance Administration"
+    },
+    {
+      "zh": "一九五五",
+      "py": "yī jiǔ wǔ wǔ",
+      "en": "1955 (labor hotline)",
+      "note": "Read digit by digit; compare 110 police and 119 ambulance.",
+      "context": "一九五五",
+      "context_en": "1955"
+    }
+  ],
+  "W10": [
+    {
+      "zh": "可不可以",
+      "py": "kě bù kě yǐ",
+      "en": "may one or not",
+      "note": "Traffic and flight questions usually end with this; answer 可以 or 不可以.",
+      "context": "可不可以",
+      "context_en": "may you or not"
+    },
+    {
+      "zh": "會不會",
+      "py": "huì bú huì",
+      "en": "will it or not",
+      "note": "會 here means 'will happen', e.g. 會不會被罰錢 = will you be fined?",
+      "context": "會不會",
+      "context_en": "will or not"
+    },
+    {
+      "zh": "交通",
+      "py": "jiāo tōng",
+      "en": "traffic; transport",
+      "note": "交 cross + 通 pass through.",
+      "context": "交通",
+      "context_en": "transport"
+    },
+    {
+      "zh": "安全",
+      "py": "ān quán",
+      "en": "safety; safe",
+      "note": "Root of 安全帽 and 安全帶; 安全檢查 = security check.",
+      "context": "安全",
+      "context_en": "safety"
+    },
+    {
+      "zh": "機車",
+      "py": "jī chē",
+      "en": "scooter; motorcycle",
+      "note": "Taiwan word for motorbike (the mainland says 摩托車).",
+      "context": "機車",
+      "context_en": "scooter"
+    },
+    {
+      "zh": "安全帽",
+      "py": "ān quán mào",
+      "en": "helmet",
+      "note": "安全 safety + 帽 hat; no helmet on a scooter = a 500 dollar fine.",
+      "context": "安全帽",
+      "context_en": "helmet"
+    },
+    {
+      "zh": "安全帶",
+      "py": "ān quán dài",
+      "en": "seat belt",
+      "note": "帶 = belt; only the last character separates it from 安全帽.",
+      "context": "安全帶",
+      "context_en": "seat belt"
+    },
+    {
+      "zh": "乘客",
+      "py": "chéng kè",
+      "en": "passenger",
+      "note": "乘 ride + 客 guest; 後座乘客 = pillion passenger.",
+      "context": "乘客",
+      "context_en": "passenger"
+    },
+    {
+      "zh": "罰錢",
+      "py": "fá qián",
+      "en": "to be fined",
+      "note": "Spoken form; the official form is 罰鍰 (fine).",
+      "context": "罰錢",
+      "context_en": "fine"
+    },
+    {
+      "zh": "五百元",
+      "py": "wǔ bǎi yuán",
+      "en": "500 dollars",
+      "note": "元 is the written unit; in speech Taiwanese say 塊.",
+      "context": "五百元",
+      "context_en": "five hundred dollars"
+    },
+    {
+      "zh": "微型電動二輪車",
+      "py": "wéi xíng diàn dòng èr lún chē",
+      "en": "small electric two-wheeler",
+      "note": "微型 micro + 電動 electric + 二輪車 two-wheeler: the slow e-bike class, not an electric scooter like Gogoro, which counts as a 機車; Taiwan reads 微 as wéi.",
+      "context": "微型電動二輪車、機車及汽車",
+      "context_en": "small electric scooters, motorcycles and cars"
+    },
+    {
+      "zh": "汽車",
+      "py": "qì chē",
+      "en": "car",
+      "note": "汽 steam/gas + 車 vehicle; 及 is the written word for 'and'.",
+      "context": "微型電動二輪車、機車及汽車",
+      "context_en": "small electric scooters, motorcycles and cars"
+    },
+    {
+      "zh": "不可以",
+      "py": "bù kě yǐ",
+      "en": "not allowed",
+      "note": "Drinking and riding or driving, nail clippers in hand luggage, visiting the cockpit: all 不可以.",
+      "context": "不可以",
+      "context_en": "not allowed"
+    }
+  ],
+  "W11": [
+    {
+      "zh": "哪一類",
+      "py": "nǎ yí lèi",
+      "en": "which category",
+      "note": "類 = category; trash is sorted into 資源類, 廚餘類, 垃圾類 and 大型傢俱類.",
+      "context": "哪一類",
+      "context_en": "which type"
+    },
+    {
+      "zh": "哪支電話",
+      "py": "nǎ zhī diàn huà",
+      "en": "which phone number",
+      "note": "支 is the measure word for a phone line, as in 哪支專線.",
+      "context": "哪支電話",
+      "context_en": "which phone number"
+    },
+    {
+      "zh": "怎麼辦",
+      "py": "zěn me bàn",
+      "en": "what to do",
+      "note": "Spoken form; the bank writes 最佳避難動作為何 (what is the best protective action).",
+      "context": "怎麼辦",
+      "context_en": "what to do"
+    },
+    {
+      "zh": "環境",
+      "py": "huán jìng",
+      "en": "environment",
+      "note": "環保 (環境保護) = environmental protection.",
+      "context": "環境",
+      "context_en": "environment"
+    },
+    {
+      "zh": "資源",
+      "py": "zī yuán",
+      "en": "resources",
+      "note": "資源回收 = recycling; 資源類 is the recyclables category.",
+      "context": "資源",
+      "context_en": "resources"
+    },
+    {
+      "zh": "回收",
+      "py": "huí shōu",
+      "en": "recycling; to recycle",
+      "note": "回 back + 收 collect; the recycling logo means 可回收再利用.",
+      "context": "回收",
+      "context_en": "recycling"
+    },
+    {
+      "zh": "災害",
+      "py": "zāi hài",
+      "en": "disaster",
+      "note": "災 calamity + 害 harm; 防災 = disaster prevention.",
+      "context": "災害",
+      "context_en": "disaster"
+    },
+    {
+      "zh": "求救",
+      "py": "qiú jiù",
+      "en": "to call for rescue",
+      "note": "求 ask + 救 save; for rescue or an ambulance call 119.",
+      "context": "求救",
+      "context_en": "to seek rescue"
+    },
+    {
+      "zh": "一次",
+      "py": "yí cì",
+      "en": "once",
+      "note": "次 = time(s); 一 is yí before the fourth tone. Scooters over 5 years old: one emissions test a year.",
+      "context": "一次",
+      "context_en": "once"
+    },
+    {
+      "zh": "大型傢俱類",
+      "py": "dà xíng jiā jù lèi",
+      "en": "large furniture",
+      "note": "傢俱 is a variant of 家具 (furniture); it needs a special pickup, not the garbage truck.",
+      "context": "大型傢俱類",
+      "context_en": "large furniture"
+    },
+    {
+      "zh": "登革熱",
+      "py": "dēng gé rè",
+      "en": "dengue fever",
+      "note": "A sound loan for 'dengue'; clear standing water (積水) to stop the mosquitoes.",
+      "context": "登革熱",
+      "context_en": "dengue fever"
+    },
+    {
+      "zh": "度",
+      "py": "dù",
+      "en": "degree (temperature)",
+      "note": "The bank writes 26℃～28℃; read aloud as 二十六度到二十八度.",
+      "context": "二十六度到二十八度",
+      "context_en": "twenty-six to twenty-eight degrees"
+    },
+    {
+      "zh": "一一九",
+      "py": "yī yī jiǔ",
+      "en": "119 (fire and ambulance)",
+      "note": "Read digit by digit with 一 as yī; 110 is the police.",
+      "context": "一一九",
+      "context_en": "119"
+    },
+    {
+      "zh": "趴下",
+      "py": "pā xià",
+      "en": "drop down",
+      "note": "First of the earthquake steps 趴下、掩護、穩住: drop, cover, hold on.",
+      "context": "趴下、掩護、穩住",
+      "context_en": "drop, cover, hold on"
+    },
+    {
+      "zh": "掩護",
+      "py": "yǎn hù",
+      "en": "take cover",
+      "note": "掩 cover + 護 protect.",
+      "context": "趴下、掩護、穩住",
+      "context_en": "drop, cover, hold on"
+    },
+    {
+      "zh": "穩住",
+      "py": "wěn zhù",
+      "en": "hold on; stay steady",
+      "note": "穩 steady + 住 (verb ending meaning 'firmly').",
+      "context": "趴下、掩護、穩住",
+      "context_en": "drop, cover, hold on"
+    }
+  ],
+  "W12": [
+    {
+      "zh": "幾天",
+      "py": "jǐ tiān",
+      "en": "how many days",
+      "note": "Underline the unit: the return-period choices are 5, 7 or 10 days.",
+      "context": "幾天",
+      "context_en": "how many days"
+    },
+    {
+      "zh": "哪一個",
+      "py": "nǎ yí gè",
+      "en": "which one",
+      "note": "一 is yí before 個; spoken form of 哪一項.",
+      "context": "哪一個",
+      "context_en": "which one"
+    },
+    {
+      "zh": "什麼人",
+      "py": "shén me rén",
+      "en": "what people; who",
+      "note": "Asks for a group of people, e.g. 原住民 or 西班牙人.",
+      "context": "什麼人",
+      "context_en": "what people"
+    },
+    {
+      "zh": "消費者",
+      "py": "xiāo fèi zhě",
+      "en": "consumer",
+      "note": "消費 spend + 者 person.",
+      "context": "消費者",
+      "context_en": "consumer"
+    },
+    {
+      "zh": "退貨",
+      "py": "tuì huò",
+      "en": "to return goods",
+      "note": "退 send back + 貨 goods.",
+      "context": "退貨",
+      "context_en": "to return goods"
+    },
+    {
+      "zh": "保護",
+      "py": "bǎo hù",
+      "en": "protection; to protect",
+      "note": "Appears in 消費者保護法, 保護令 and 婦幼保護專線.",
+      "context": "保護",
+      "context_en": "protection"
+    },
+    {
+      "zh": "自然",
+      "py": "zì rán",
+      "en": "nature; natural",
+      "note": "自然環境 = natural environment.",
+      "context": "自然",
+      "context_en": "nature"
+    },
+    {
+      "zh": "文化",
+      "py": "wén huà",
+      "en": "culture",
+      "note": "原住民族文化 = Indigenous cultures.",
+      "context": "文化",
+      "context_en": "culture"
+    },
+    {
+      "zh": "消費者保護法",
+      "py": "xiāo fèi zhě bǎo hù fǎ",
+      "en": "Consumer Protection Act",
+      "note": "Short form 消保法; the distractors are 公平交易法 and 商品標示法.",
+      "context": "消費者保護法",
+      "context_en": "Consumer Protection Act"
+    },
+    {
+      "zh": "七天",
+      "py": "qī tiān",
+      "en": "seven days",
+      "note": "Online, TV or door-to-door purchases can be returned within 7 days without a reason.",
+      "context": "七天",
+      "context_en": "seven days"
+    },
+    {
+      "zh": "消費者保護官",
+      "py": "xiāo fèi zhě bǎo hù guān",
+      "en": "consumer protection officer",
+      "note": "官 = official; the city or county officer is the next step after an unanswered complaint.",
+      "context": "消費者保護官",
+      "context_en": "consumer protection officer"
+    },
+    {
+      "zh": "中央山脈",
+      "py": "zhōng yāng shān mài",
+      "en": "Central Mountain Range",
+      "note": "山脈 = mountain range; the longest in Taiwan.",
+      "context": "中央山脈",
+      "context_en": "Central Mountain Range"
+    },
+    {
+      "zh": "玉山",
+      "py": "yù shān",
+      "en": "Yushan (Jade Mountain)",
+      "note": "Taiwan's highest peak; not 阿里山 or 太平山.",
+      "context": "玉山",
+      "context_en": "Yushan"
+    },
+    {
+      "zh": "原住民",
+      "py": "yuán zhù mín",
+      "en": "Indigenous people",
+      "note": "原 original + 住 live + 民 people: the first people on Taiwan.",
+      "context": "原住民",
+      "context_en": "Indigenous people"
+    },
+    {
+      "zh": "阿美族",
+      "py": "ā měi zú",
+      "en": "the Amis people",
+      "note": "族 = ethnic group; the Amis are the largest Indigenous group, not the 泰雅族 (Atayal) or 鄒族 (Tsou).",
+      "context": "阿美族",
+      "context_en": "the Amis"
+    },
+    {
+      "zh": "原住民族委員會",
+      "py": "yuán zhù mín zú wěi yuán huì",
+      "en": "Council of Indigenous Peoples",
+      "note": "原住民族 Indigenous peoples + 委員會 council; the national agency, not the Taipei city office.",
+      "context": "原住民族委員會",
+      "context_en": "Council of Indigenous Peoples"
+    }
+  ],
+  "W13": [
+    {
+      "zh": "端午節",
+      "py": "duān wǔ jié",
+      "en": "Dragon Boat Festival",
+      "note": "Clues: 粽子 rice dumplings and 划龍舟 dragon-boat racing.",
+      "context": "端午節",
+      "context_en": "Dragon Boat Festival"
+    },
+    {
+      "zh": "清明節",
+      "py": "qīng míng jié",
+      "en": "Tomb Sweeping Day",
+      "note": "清明 = clear and bright; clue: 掃墓 sweeping ancestors' graves.",
+      "context": "清明節",
+      "context_en": "Tomb Sweeping Day"
+    },
+    {
+      "zh": "中秋節",
+      "py": "zhōng qiū jié",
+      "en": "Mid-Autumn Festival",
+      "note": "中 middle + 秋 autumn; clues: 月餅 mooncakes and 柚子 pomelos.",
+      "context": "中秋節",
+      "context_en": "Mid-Autumn Festival"
+    },
+    {
+      "zh": "春節",
+      "py": "chūn jié",
+      "en": "Lunar New Year",
+      "note": "Clues: 春聯 couplets, 團圓飯 reunion dinner, 壓歲錢 red-envelope money.",
+      "context": "春節",
+      "context_en": "Lunar New Year"
+    },
+    {
+      "zh": "元宵節",
+      "py": "yuán xiāo jié",
+      "en": "Lantern Festival",
+      "note": "Clues: 花燈 lanterns, 燈謎 riddles, 湯圓 sweet rice balls.",
+      "context": "元宵節",
+      "context_en": "Lantern Festival"
+    },
+    {
+      "zh": "農曆",
+      "py": "nóng lì",
+      "en": "lunar calendar",
+      "note": "農 farming + 曆 calendar; the exam choice is written 農曆春節.",
+      "context": "農曆春節",
+      "context_en": "Lunar New Year"
+    },
+    {
+      "zh": "十月十日",
+      "py": "shí yuè shí rì",
+      "en": "October 10 (National Day)",
+      "note": "日 is the written word for the day of the month; in speech Taiwanese say 號.",
+      "context": "十月十日",
+      "context_en": "October tenth"
+    },
+    {
+      "zh": "九月二十八日",
+      "py": "jiǔ yuè èr shí bā rì",
+      "en": "September 28 (Teachers' Day)",
+      "note": "Confucius' birthday; distractors are 9月1日 and 9月15日, so read the day, not just the month.",
+      "context": "九月二十八日",
+      "context_en": "September twenty-eighth"
+    },
+    {
+      "zh": "四月四日",
+      "py": "sì yuè sì rì",
+      "en": "April 4 (Children's Day)",
+      "note": "Same number twice, like the distractors 2月2日 and 6月6日.",
+      "context": "四月四日",
+      "context_en": "April fourth"
+    }
+  ],
+  "W14": [
+    {
+      "zh": "貨幣",
+      "py": "huò bì",
+      "en": "currency",
+      "note": "貨 goods + 幣 money; the distractors are 美金 US dollars and 日圓 yen.",
+      "context": "貨幣",
+      "context_en": "currency"
+    },
+    {
+      "zh": "新臺幣",
+      "py": "xīn tái bì",
+      "en": "New Taiwan dollar",
+      "note": "Official writing uses 臺 (often written 台 in daily life).",
+      "context": "新臺幣",
+      "context_en": "New Taiwan dollar"
+    },
+    {
+      "zh": "詐騙",
+      "py": "zhà piàn",
+      "en": "fraud; scam",
+      "note": "詐 deceive + 騙 cheat; report it to the 165 hotline.",
+      "context": "詐騙",
+      "context_en": "fraud"
+    },
+    {
+      "zh": "動物",
+      "py": "dòng wù",
+      "en": "animal",
+      "note": "動 move + 物 thing.",
+      "context": "動物",
+      "context_en": "animal"
+    },
+    {
+      "zh": "寵物",
+      "py": "chǒng wù",
+      "en": "pet",
+      "note": "寵 to dote on + 物 thing; 飼養寵物 = to keep a pet.",
+      "context": "寵物",
+      "context_en": "pet"
+    },
+    {
+      "zh": "檢疫",
+      "py": "jiǎn yì",
+      "en": "quarantine; inspection",
+      "note": "檢 inspect + 疫 epidemic; 動物檢疫物 = animal products under quarantine, such as meat.",
+      "context": "檢疫",
+      "context_en": "quarantine"
+    },
+    {
+      "zh": "一六五",
+      "py": "yī liù wǔ",
+      "en": "165 (anti-fraud hotline)",
+      "note": "Read digit by digit with 一 as yī; the distractors are 125 and 105.",
+      "context": "一六五",
+      "context_en": "165"
+    },
+    {
+      "zh": "以下",
+      "py": "yǐ xià",
+      "en": "or less; up to",
+      "note": "一千元以下 = up to 1,000 dollars, the opposite of 以上.",
+      "context": "會，罰新臺幣一千元以下罰鍰",
+      "context_en": "Yes, a fine of up to one thousand New Taiwan dollars."
+    },
+    {
+      "zh": "罰鍰",
+      "py": "fá huán",
+      "en": "administrative fine",
+      "note": "The official word for a fine (spoken: 罰錢); 鍰 is read huán.",
+      "context": "會，罰新臺幣一千元以下罰鍰",
+      "context_en": "Yes, a fine of up to one thousand New Taiwan dollars."
+    },
+    {
+      "zh": "十八歲",
+      "py": "shí bā suì",
+      "en": "eighteen years old",
+      "note": "未滿十八歲 = under eighteen: no arcades and no alcohol; the bank also says 18 for cigarettes, but since 2023 Taiwan law sets the smoking age at 20.",
+      "context": "十八歲",
+      "context_en": "eighteen years old"
+    },
+    {
+      "zh": "警察機關",
+      "py": "jǐng chá jī guān",
+      "en": "police authorities",
+      "note": "Report a missing family member to the police, not 戶政機關 or 衛生機關.",
+      "context": "警察機關",
+      "context_en": "the police"
+    },
+    {
+      "zh": "自生自滅",
+      "py": "zì shēng zì miè",
+      "en": "to be left to fend for itself",
+      "note": "Literally 'live by itself, die by itself'; abandoning a pet is the NOT-correct choice.",
+      "context": "不想養就丟到戶外讓他自生自滅",
+      "context_en": "If you don't want it any more, throw it outdoors to fend for itself."
+    },
+    {
+      "zh": "誘捕籠",
+      "py": "yòu bǔ lóng",
+      "en": "live trap cage",
+      "note": "誘 lure + 捕 catch + 籠 cage; the only allowed method, unlike 獸鋏 leg traps, 毒物 poison or 爆裂物 explosives.",
+      "context": "誘捕籠",
+      "context_en": "a live trap cage"
+    },
+    {
+      "zh": "加油",
+      "py": "jiā yóu",
+      "en": "keep going; good luck",
+      "note": "Literally 'add oil': the everyday cheer before an exam.",
+      "context": "加油！",
+      "context_en": "Good luck!"
+    }
+  ]
+}

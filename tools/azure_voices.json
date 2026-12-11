@@ -1,0 +1,20 @@
+{
+  "_note": "Azure zh-TW voice cast. Edit voice/pitch/rate per role BEFORE generating. pitch and rate are SSML prosody values like \"-8%\" or \"+5%\" (keep within about +/-12% to sound natural). Run generate_azure_voices.py --list-voices to see every zh-TW voice your region offers.",
+  "output_format": "audio-24khz-48kbitrate-mono-mp3",
+  "roles": {
+    "李先生":  {"voice": "zh-TW-YunJheNeural",    "pitch": "+0%",  "rate": "+0%",  "description": "Courteous adult male"},
+    "王先生":  {"voice": "zh-TW-YunJheNeural",    "pitch": "-10%", "rate": "-4%",  "description": "Warm, relaxed adult male (lower than 李先生)"},
+    "張先生":  {"voice": "zh-TW-YunJheNeural",    "pitch": "-6%",  "rate": "-3%",  "description": "Polite middle-aged male"},
+    "張太太":  {"voice": "zh-TW-HsiaoChenNeural", "pitch": "-6%",  "rate": "-4%",  "description": "Composed, gentle adult woman"},
+    "趙小姐":  {"voice": "zh-TW-HsiaoYuNeural",   "pitch": "+0%",  "rate": "+0%",  "description": "Cheerful young woman"},
+    "李愛美":  {"voice": "zh-TW-HsiaoYuNeural",   "pitch": "+4%",  "rate": "+3%",  "description": "Expressive young woman"},
+    "王珍妮":  {"voice": "zh-TW-HsiaoChenNeural", "pitch": "+3%",  "rate": "+0%",  "description": "Bright young woman"},
+    "店員":    {"voice": "zh-TW-HsiaoChenNeural", "pitch": "+4%",  "rate": "+0%",  "description": "Friendly store clerk"},
+    "客人":    {"voice": "zh-TW-YunJheNeural",    "pitch": "+4%",  "rate": "+0%",  "description": "Curious customer"},
+    "A":       {"voice": "zh-TW-HsiaoYuNeural",   "pitch": "+0%",  "rate": "+0%",  "description": "Conversation speaker A"},
+    "B":       {"voice": "zh-TW-YunJheNeural",    "pitch": "+0%",  "rate": "+0%",  "description": "Conversation speaker B"},
+    "examiner":{"voice": "zh-TW-YunJheNeural",    "pitch": "-3%",  "rate": "-5%",  "description": "Clear, neutral exam questions"},
+    "teacher": {"voice": "zh-TW-HsiaoChenNeural", "pitch": "+0%",  "rate": "-8%",  "description": "Patient teacher: vocab, examples, answers"},
+    "narrator":{"voice": "en-US-AvaNeural",       "pitch": "+0%",  "rate": "-5%",  "zh_role": "teacher", "description": "English guide for the teacher lessons (Chinese parts use the teacher voice)"}
+  }
+}

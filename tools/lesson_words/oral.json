@@ -1,0 +1,1522 @@
+{
+  "O1": [
+    {
+      "zh": "總統",
+      "py": "zǒng tǒng",
+      "en": "president",
+      "note": "總 overall + 統 to command; add 副 'deputy' for the vice president, 副總統.",
+      "context": "中華民國總統每幾年選一次？",
+      "context_en": "How often is the president of the R.O.C. elected?"
+    },
+    {
+      "zh": "選舉",
+      "py": "xuǎn jǔ",
+      "en": "election",
+      "note": "選 to choose + 舉 to raise (a hand); 選 alone is the verb 'to elect', as in 選一次 'elect once'.",
+      "context": "歸化國籍後，可不可以登記成為總統、副總統選舉的候選人？",
+      "context_en": "After naturalizing, can you register as a candidate in the presidential or vice-presidential election?"
+    },
+    {
+      "zh": "投票",
+      "py": "tóu piào",
+      "en": "to vote",
+      "note": "Literally 'throw a ballot': 投 to throw + 票 ticket, ballot.",
+      "context": "投票",
+      "context_en": "To vote."
+    },
+    {
+      "zh": "行政院",
+      "py": "xíng zhèng yuàn",
+      "en": "Executive Yuan",
+      "note": "行政 administration + 院 branch of government; it is the answer to 'the highest executive body' (最高的行政機關).",
+      "context": "行政院、立法院、司法院、考試院、監察院",
+      "context_en": "Executive, Legislative, Judicial, Examination and Control Yuan."
+    },
+    {
+      "zh": "立法院",
+      "py": "lì fǎ yuàn",
+      "en": "Legislative Yuan (parliament)",
+      "note": "立 to set up + 法 law + 院 branch: the body that makes laws.",
+      "context": "立法院",
+      "context_en": "The Legislative Yuan."
+    },
+    {
+      "zh": "移民署",
+      "py": "yí mín shǔ",
+      "en": "National Immigration Agency",
+      "note": "移民 immigrant + 署 agency; it sits under the Ministry of the Interior, so the full answer is 內政部移民署.",
+      "context": "內政部移民署",
+      "context_en": "The Ministry of the Interior's National Immigration Agency."
+    },
+    {
+      "zh": "中華民國",
+      "py": "zhōng huá mín guó",
+      "en": "Republic of China (R.O.C.)",
+      "note": "Taiwan's official name; most official questions start with it, so learn to hear it as one block.",
+      "context": "中華民國最高的行政機關是什麼機關？",
+      "context_en": "What is the R.O.C.'s highest executive body?"
+    },
+    {
+      "zh": "每幾年",
+      "py": "měi jǐ nián",
+      "en": "every how many years",
+      "note": "每 every + 幾 how many + 年 year: answer with just the number of years, 四年.",
+      "context": "中華民國總統每幾年選一次？",
+      "context_en": "How often is the president of the R.O.C. elected?"
+    },
+    {
+      "zh": "五院",
+      "py": "wǔ yuàn",
+      "en": "the five Yuan (branches)",
+      "note": "The question ends 五院之一, 'one of the five Yuan', so naming one is enough.",
+      "context": "中華民國的中央政府組織有五院，請說出你所知道的五院之一？",
+      "context_en": "The central government has five Yuan; please name one you know."
+    },
+    {
+      "zh": "機關",
+      "py": "jī guān",
+      "en": "government agency, authority",
+      "note": "The key word in 'which office' questions: 什麼機關 / 哪個機關 always asks you to name an agency.",
+      "context": "中華民國最高的立法機關是什麼機關？",
+      "context_en": "What is the R.O.C.'s highest legislative body?"
+    },
+    {
+      "zh": "為何",
+      "py": "wèi hé",
+      "en": "what is it (formal 'what / why')",
+      "note": "Written-style question ending; 主管機關為何 means 'which is the agency in charge?'.",
+      "context": "請問全國移民事務主管機關為何？",
+      "context_en": "Which agency is in charge of immigration affairs nationwide?"
+    },
+    {
+      "zh": "年滿",
+      "py": "nián mǎn",
+      "en": "to reach the age of",
+      "note": "年 age + 滿 full: 年滿幾歲 asks 'at what full age', so answer with an age, 二十歲.",
+      "context": "中華民國憲法規定，國民年滿幾歲就具有選舉權？",
+      "context_en": "Under the R.O.C. Constitution, at what age do citizens have the right to vote?"
+    },
+    {
+      "zh": "選舉權",
+      "py": "xuǎn jǔ quán",
+      "en": "right to vote",
+      "note": "選舉 election + 權 right; compare 繼承權 'right to inherit' in Lesson 2.",
+      "context": "中華民國憲法規定，國民年滿幾歲就具有選舉權？",
+      "context_en": "Under the R.O.C. Constitution, at what age do citizens have the right to vote?"
+    },
+    {
+      "zh": "候選人",
+      "py": "hòu xuǎn rén",
+      "en": "candidate",
+      "note": "候 to wait + 選 to be chosen + 人 person: 'a person waiting to be elected'.",
+      "context": "歸化國籍後，可不可以登記成為總統、副總統選舉的候選人？",
+      "context_en": "After naturalizing, can you register as a candidate in the presidential or vice-presidential election?"
+    },
+    {
+      "zh": "答案",
+      "py": "dá àn",
+      "en": "answer",
+      "note": "答案是… 'the answer is…' is a safe frame for any number question.",
+      "context": "答案是四年。",
+      "context_en": "The answer is four years."
+    }
+  ],
+  "O2": [
+    {
+      "zh": "憲法",
+      "py": "xiàn fǎ",
+      "en": "constitution",
+      "note": "The answer to both 'fundamental law' and 'which law protects basic rights'.",
+      "context": "憲法",
+      "context_en": "The Constitution."
+    },
+    {
+      "zh": "權利",
+      "py": "quán lì",
+      "en": "a right",
+      "note": "權利 'right' and 權力 'power' sound the same (quán lì); context tells them apart.",
+      "context": "國民的基本權利是受到哪個法律的保障？",
+      "context_en": "Which law protects citizens' basic rights?"
+    },
+    {
+      "zh": "法律",
+      "py": "fǎ lǜ",
+      "en": "law",
+      "note": "Note the ü in lǜ; 哪個法律 means 'which law'.",
+      "context": "國民的基本權利是受到哪個法律的保障？",
+      "context_en": "Which law protects citizens' basic rights?"
+    },
+    {
+      "zh": "成年",
+      "py": "chéng nián",
+      "en": "to come of age, legal adult",
+      "note": "成 to become + 年 years; under the Civil Code adulthood is 十八歲, not the voting age 二十歲.",
+      "context": "民法規定幾歲為成年？",
+      "context_en": "Under the Civil Code, at what age is one an adult?"
+    },
+    {
+      "zh": "可不可以",
+      "py": "kě bù kě yǐ",
+      "en": "is it allowed or not",
+      "note": "A yes/no question built as 'can-not-can': answer only 可以 or 不可以.",
+      "context": "選舉時，可不可以拿候選人贈送的禮物或金錢？",
+      "context_en": "During an election, may you take gifts or money given by a candidate?"
+    },
+    {
+      "zh": "基本大法",
+      "py": "jī běn dà fǎ",
+      "en": "fundamental law",
+      "note": "基本 basic + 大法 great law: a formal name for the Constitution.",
+      "context": "哪個法是國家基本大法？",
+      "context_en": "Which law is the country's fundamental law?"
+    },
+    {
+      "zh": "保障",
+      "py": "bǎo zhàng",
+      "en": "to protect, to guarantee",
+      "note": "受到…的保障 means 'is protected by…'.",
+      "context": "國民的基本權利是受到哪個法律的保障？",
+      "context_en": "Which law protects citizens' basic rights?"
+    },
+    {
+      "zh": "民法",
+      "py": "mín fǎ",
+      "en": "Civil Code",
+      "note": "民 civil, people + 法 law; it covers adulthood, inheritance and family matters.",
+      "context": "民法規定幾歲為成年？",
+      "context_en": "Under the Civil Code, at what age is one an adult?"
+    },
+    {
+      "zh": "禮物",
+      "py": "lǐ wù",
+      "en": "gift",
+      "note": "Taking a candidate's 禮物 or 金錢 'money' is vote-buying, so the answer is 不可以.",
+      "context": "選舉時，可不可以拿候選人贈送的禮物或金錢？",
+      "context_en": "During an election, may you take gifts or money given by a candidate?"
+    },
+    {
+      "zh": "繼承權",
+      "py": "jì chéng quán",
+      "en": "right of inheritance",
+      "note": "繼承 to inherit + 權 right; daughters and sons have equal rights, so the answer is 是.",
+      "context": "依民法規定，女兒和兒子是不是都有遺產的繼承權？",
+      "context_en": "Under the Civil Code, do daughters and sons both have the right to inherit?"
+    },
+    {
+      "zh": "遺失",
+      "py": "yí shī",
+      "en": "to lose (something)",
+      "note": "Official word for 'lost'; 遺失者 is 'the person who lost it'.",
+      "context": "撿到別人遺失的財物，可以送到哪裡讓遺失者認領？",
+      "context_en": "If you find property someone lost, where can you take it so the owner can claim it?"
+    },
+    {
+      "zh": "警察機關",
+      "py": "jǐng chá jī guān",
+      "en": "police (as an agency)",
+      "note": "警察 police + 機關 agency; in practice the local police station, 派出所.",
+      "context": "警察機關",
+      "context_en": "The police."
+    },
+    {
+      "zh": "離婚",
+      "py": "lí hūn",
+      "en": "to divorce",
+      "note": "離 to leave + 婚 marriage; opposite of 結婚 'to marry'.",
+      "context": "已經離婚的夫妻，如果先生持續到前妻住家、辦公室吵鬧，前妻可否向法院聲請保護令？",
+      "context_en": "If a divorced man keeps making trouble at his ex-wife's home or office, can she ask the court for a protection order?"
+    },
+    {
+      "zh": "保護令",
+      "py": "bǎo hù lìng",
+      "en": "protection order",
+      "note": "保護 protect + 令 order; you 聲請 'petition' a 法院 'court' for one.",
+      "context": "已經離婚的夫妻，如果先生持續到前妻住家、辦公室吵鬧，前妻可否向法院聲請保護令？",
+      "context_en": "If a divorced man keeps making trouble at his ex-wife's home or office, can she ask the court for a protection order?"
+    },
+    {
+      "zh": "是不是",
+      "py": "shì bú shì",
+      "en": "is it or not",
+      "note": "Answer with 是 or 不是; 不 becomes bú before the fourth tone of 是.",
+      "context": "是不是",
+      "context_en": "Is it or isn't it?"
+    }
+  ],
+  "O3": [
+    {
+      "zh": "護照",
+      "py": "hù zhào",
+      "en": "passport",
+      "note": "護 to protect + 照 license, permit.",
+      "context": "外國護照的效期在幾個月以上，才可以申請來臺簽證？",
+      "context_en": "How many months must a foreign passport be valid to apply for a visa to Taiwan?"
+    },
+    {
+      "zh": "簽證",
+      "py": "qiān zhèng",
+      "en": "visa",
+      "note": "簽 to sign + 證 certificate; 居留簽證 is a resident visa.",
+      "context": "申請中華民國入國簽證，應向哪個機關申請核發？",
+      "context_en": "Where do you apply for an R.O.C. entry visa?"
+    },
+    {
+      "zh": "居留證",
+      "py": "jū liú zhèng",
+      "en": "residence card (ARC)",
+      "note": "居留 to reside + 證 card; the official full name is 外僑居留證.",
+      "context": "居留證",
+      "context_en": "Residence card."
+    },
+    {
+      "zh": "服務站",
+      "py": "fú wù zhàn",
+      "en": "service center",
+      "note": "服務 service + 站 station; the Immigration Agency's local offices are 移民署服務站.",
+      "context": "我應該向移民署服務站申請。",
+      "context_en": "I should apply at an Immigration Agency service center."
+    },
+    {
+      "zh": "申請",
+      "py": "shēn qǐng",
+      "en": "to apply",
+      "note": "Appears in almost every agency question: 向哪個機關申請 'apply to which agency'.",
+      "context": "我應該向移民署服務站申請。",
+      "context_en": "I should apply at an Immigration Agency service center."
+    },
+    {
+      "zh": "延期",
+      "py": "yán qí",
+      "en": "to extend (a permit)",
+      "note": "延 to prolong + 期 period; in Taiwan 期 is read qí.",
+      "context": "外國人持有的外僑居留證在到期前多久，應該辦理延期？",
+      "context_en": "How long before a foreigner's residence card expires should it be extended?"
+    },
+    {
+      "zh": "多久",
+      "py": "duō jiǔ",
+      "en": "how long",
+      "note": "Asks for a length of time: answer with 三個月內 'within three months'.",
+      "context": "外國人持有的外僑居留證在到期前多久，應該辦理延期？",
+      "context_en": "How long before a foreigner's residence card expires should it be extended?"
+    },
+    {
+      "zh": "向",
+      "py": "xiàng",
+      "en": "to, at (an office)",
+      "note": "向 + agency + 申請 = 'apply to an agency'; listen for what follows 向.",
+      "context": "我應該向移民署服務站申請。",
+      "context_en": "I should apply at an Immigration Agency service center."
+    },
+    {
+      "zh": "駐外館處",
+      "py": "zhù wài guǎn chù",
+      "en": "overseas missions (embassies and offices)",
+      "note": "駐 stationed + 外 abroad + 館 embassy + 處 office: Taiwan's embassies and representative offices.",
+      "context": "中華民國駐外館處",
+      "context_en": "An R.O.C. overseas mission."
+    },
+    {
+      "zh": "效期",
+      "py": "xiào qí",
+      "en": "period of validity",
+      "note": "效 effect + 期 period; the passport needs 六個月以上 'six months or more'.",
+      "context": "外國護照的效期在幾個月以上，才可以申請來臺簽證？",
+      "context_en": "How many months must a foreign passport be valid to apply for a visa to Taiwan?"
+    },
+    {
+      "zh": "以上",
+      "py": "yǐ shàng",
+      "en": "or more, above",
+      "note": "Placed after a number: 六個月以上 'six months or more'; its opposite is 以下.",
+      "context": "六個月以上",
+      "context_en": "Six months or more."
+    },
+    {
+      "zh": "居留簽證",
+      "py": "jū liú qiān zhèng",
+      "en": "resident visa",
+      "note": "Needed to stay over 180 days; it is different from the 居留證 card you get after arrival.",
+      "context": "居留簽證",
+      "context_en": "A resident visa."
+    },
+    {
+      "zh": "外僑",
+      "py": "wài qiáo",
+      "en": "foreign resident",
+      "note": "外 foreign + 僑 person living away from home; 外僑居留證 is the ARC.",
+      "context": "外國人持居留簽證入境後，必須在15天以內，向哪一個機關申請外僑居留證？",
+      "context_en": "Within 15 days of entering on a resident visa, which agency do foreigners apply to for a residence card?"
+    },
+    {
+      "zh": "補發",
+      "py": "bǔ fā",
+      "en": "to reissue",
+      "note": "補 to make up for + 發 to issue: what you ask for after losing a card.",
+      "context": "遺失外僑居留證或永久居留證，應向哪個機關申請補發？",
+      "context_en": "If you lose your residence card or permanent residence card, which agency reissues it?"
+    },
+    {
+      "zh": "居留地",
+      "py": "jū liú dì",
+      "en": "place of residence",
+      "note": "居留地之 means 'of your place of residence': you go to the service center where you live.",
+      "context": "居留地之移民署服務站",
+      "context_en": "The Immigration Agency service center where you live."
+    },
+    {
+      "zh": "到期",
+      "py": "dào qí",
+      "en": "to expire",
+      "note": "到 to reach + 期 the deadline; 到期前 is 'before it expires'.",
+      "context": "外國人持有的外僑居留證在到期前多久，應該辦理延期？",
+      "context_en": "How long before a foreigner's residence card expires should it be extended?"
+    }
+  ],
+  "O4": [
+    {
+      "zh": "歸化",
+      "py": "guī huà",
+      "en": "to naturalize",
+      "note": "歸 to return, belong + 化 to change: becoming a citizen of a new country.",
+      "context": "你為什麼想申請歸化中華民國國籍？",
+      "context_en": "Why do you want to apply for R.O.C. nationality?"
+    },
+    {
+      "zh": "國籍",
+      "py": "guó jí",
+      "en": "nationality",
+      "note": "國 country + 籍 register; 戶籍 'household registration' uses the same 籍.",
+      "context": "你為什麼想申請歸化中華民國國籍？",
+      "context_en": "Why do you want to apply for R.O.C. nationality?"
+    },
+    {
+      "zh": "戶政事務所",
+      "py": "hù zhèng shì wù suǒ",
+      "en": "household registration office",
+      "note": "戶 household + 政 administration + 事務所 office; it is the answer to many questions in Lessons 4 and 5.",
+      "context": "住所地的戶政事務所",
+      "context_en": "The household registration office where you live."
+    },
+    {
+      "zh": "內政部",
+      "py": "nèi zhèng bù",
+      "en": "Ministry of the Interior",
+      "note": "內政 internal affairs + 部 ministry; it gives the final approval for naturalization.",
+      "context": "內政部",
+      "context_en": "The Ministry of the Interior."
+    },
+    {
+      "zh": "本人",
+      "py": "běn rén",
+      "en": "oneself, the applicant in person",
+      "note": "本 own + 人 person; forms say 本人 for 'the applicant himself or herself'.",
+      "context": "本人",
+      "context_en": "Oneself, the applicant."
+    },
+    {
+      "zh": "配偶",
+      "py": "pèi ǒu",
+      "en": "spouse",
+      "note": "Formal word for husband or wife; 外籍配偶 is a foreign spouse.",
+      "context": "配偶",
+      "context_en": "Spouse."
+    },
+    {
+      "zh": "證書",
+      "py": "zhèng shū",
+      "en": "certificate",
+      "note": "證 proof + 書 document; the naturalization certificate fee is 一千兩百元.",
+      "context": "辦理歸化中華民國國籍之證書規費為新臺幣多少元？",
+      "context_en": "What is the fee in NT dollars for the R.O.C. naturalization certificate?"
+    },
+    {
+      "zh": "為什麼",
+      "py": "wèi shén me",
+      "en": "why",
+      "note": "Answer a 為什麼 question with a reason, often 因為… or 我想….",
+      "context": "你為什麼想申請歸化中華民國國籍？",
+      "context_en": "Why do you want to apply for R.O.C. nationality?"
+    },
+    {
+      "zh": "原屬國",
+      "py": "yuán shǔ guó",
+      "en": "country of origin",
+      "note": "原 original + 屬 belong to + 國 country: the nationality you held before.",
+      "context": "我的原屬國籍是菲律賓。",
+      "context_en": "My original nationality is Filipino."
+    },
+    {
+      "zh": "住所地",
+      "py": "zhù suǒ dì",
+      "en": "place where you live",
+      "note": "住所 residence + 地 place: you apply at the household office of your own area.",
+      "context": "住所地的戶政事務所",
+      "context_en": "The household registration office where you live."
+    },
+    {
+      "zh": "親自",
+      "py": "qīn zì",
+      "en": "in person, personally",
+      "note": "親 personally + 自 self; the answer to 'yourself or a friend?' is 親自申請.",
+      "context": "親自申請",
+      "context_en": "Apply in person."
+    },
+    {
+      "zh": "委託",
+      "py": "wěi tuō",
+      "en": "to entrust (someone to act for you)",
+      "note": "The wrong option in the question: 委託好朋友代為申請 'ask a friend to apply for you'.",
+      "context": "申請歸化國籍，應親自申請或是委託好朋友代為申請？",
+      "context_en": "To apply for naturalization, should you apply in person or ask a good friend to apply for you?"
+    },
+    {
+      "zh": "許可",
+      "py": "xǔ kě",
+      "en": "approval, permission",
+      "note": "經過…的許可 means 'after approval by…'; here the approver is 內政部.",
+      "context": "歸化國籍的申請，須經過哪個機關的許可後生效？",
+      "context_en": "Which agency must approve a naturalization application before it takes effect?"
+    },
+    {
+      "zh": "規費",
+      "py": "guī fèi",
+      "en": "official fee",
+      "note": "規 regulation + 費 fee: a fee set by the government.",
+      "context": "辦理歸化中華民國國籍之證書規費為新臺幣多少元？",
+      "context_en": "What is the fee in NT dollars for the R.O.C. naturalization certificate?"
+    },
+    {
+      "zh": "立刻",
+      "py": "lì kè",
+      "en": "immediately",
+      "note": "The answer is 不可以: you must first get a settlement certificate from the Immigration Agency.",
+      "context": "歸化成為我國國民後，可不可以立刻到戶政事務所申請國民身分證？",
+      "context_en": "After naturalizing, can you immediately apply for a national ID card at the household registration office?"
+    }
+  ],
+  "O5": [
+    {
+      "zh": "戶籍",
+      "py": "hù jí",
+      "en": "household registration",
+      "note": "戶 household + 籍 register; Taiwan records residents by household.",
+      "context": "申請戶籍謄本要向哪個機關申請？",
+      "context_en": "Which agency do you apply to for a household registration transcript?"
+    },
+    {
+      "zh": "身分證",
+      "py": "shēn fèn zhèng",
+      "en": "national ID card",
+      "note": "Taiwan writes 身分 with 分 (not 份); the full name is 國民身分證.",
+      "context": "國民身分證是要向哪個機關申請？",
+      "context_en": "Which agency do you apply to for a national ID card?"
+    },
+    {
+      "zh": "出生",
+      "py": "chū shēng",
+      "en": "birth, to be born",
+      "note": "出 come out + 生 be born; birth registration has its own deadline, 六十天.",
+      "context": "子女出生後，最遲幾天內向戶政事務所辦理登記，才不會受罰？",
+      "context_en": "After a child is born, within how many days must you register at the household office to avoid a fine?"
+    },
+    {
+      "zh": "結婚",
+      "py": "jié hūn",
+      "en": "to marry",
+      "note": "結 to tie + 婚 marriage; the opposite is 離婚.",
+      "context": "結婚",
+      "context_en": "Marriage."
+    },
+    {
+      "zh": "登記",
+      "py": "dēng jì",
+      "en": "to register",
+      "note": "辦理登記 'to complete a registration' is the standard official phrase.",
+      "context": "子女出生後，最遲幾天內向戶政事務所辦理登記，才不會受罰？",
+      "context_en": "After a child is born, within how many days must you register at the household office to avoid a fine?"
+    },
+    {
+      "zh": "補領",
+      "py": "bǔ lǐng",
+      "en": "to get a replacement",
+      "note": "補 to make up + 領 to collect: what you do after losing an ID card.",
+      "context": "國民身分證遺失應向哪個機關申請補領？",
+      "context_en": "Which agency do you apply to for a replacement if you lose your national ID card?"
+    },
+    {
+      "zh": "國民",
+      "py": "guó mín",
+      "en": "citizen, national",
+      "note": "國 country + 民 people; 國民身分證 is the citizen's ID card.",
+      "context": "國民年滿幾歲應請領國民身分證？",
+      "context_en": "At what age must citizens apply for a national ID card?"
+    },
+    {
+      "zh": "請領",
+      "py": "qǐng lǐng",
+      "en": "to apply for and collect",
+      "note": "請 to request + 領 to receive; the age is 十四歲.",
+      "context": "國民年滿幾歲應請領國民身分證？",
+      "context_en": "At what age must citizens apply for a national ID card?"
+    },
+    {
+      "zh": "戶籍謄本",
+      "py": "hù jí téng běn",
+      "en": "household registration transcript",
+      "note": "謄 to copy out + 本 copy: an official copy of your household record.",
+      "context": "申請戶籍謄本要向哪個機關申請？",
+      "context_en": "Which agency do you apply to for a household registration transcript?"
+    },
+    {
+      "zh": "子女",
+      "py": "zǐ nǚ",
+      "en": "children (sons and daughters)",
+      "note": "子 son + 女 daughter; a formal word for one's children.",
+      "context": "子女出生後，最遲幾天內向戶政事務所辦理登記，才不會受罰？",
+      "context_en": "After a child is born, within how many days must you register at the household office to avoid a fine?"
+    },
+    {
+      "zh": "最遲",
+      "py": "zuì chí",
+      "en": "at the latest",
+      "note": "最 most + 遲 late; 最遲幾天內 asks for a deadline in days.",
+      "context": "子女出生後，最遲幾天內向戶政事務所辦理登記，才不會受罰？",
+      "context_en": "After a child is born, within how many days must you register at the household office to avoid a fine?"
+    },
+    {
+      "zh": "受罰",
+      "py": "shòu fá",
+      "en": "to be fined, to be punished",
+      "note": "受 to receive + 罰 penalty; 才不會受罰 'so that you won't be fined'.",
+      "context": "子女出生後，最遲幾天內向戶政事務所辦理登記，才不會受罰？",
+      "context_en": "After a child is born, within how many days must you register at the household office to avoid a fine?"
+    },
+    {
+      "zh": "熱線",
+      "py": "rè xiàn",
+      "en": "hotline",
+      "note": "熱 hot + 線 line, just like English; 是幾號 asks for the number.",
+      "context": "請問內政服務熱線是幾號？",
+      "context_en": "What is the Ministry of the Interior service hotline number?"
+    },
+    {
+      "zh": "辦理",
+      "py": "bàn lǐ",
+      "en": "to handle, to process (paperwork)",
+      "note": "The everyday verb for doing official procedures at any office.",
+      "context": "本人親自辦理。",
+      "context_en": "Handle it yourself, in person."
+    }
+  ],
+  "O6": [
+    {
+      "zh": "教育",
+      "py": "jiào yù",
+      "en": "education",
+      "note": "義務教育 is compulsory education: nine years, ages six to fifteen.",
+      "context": "國民義務教育共有幾年？",
+      "context_en": "How many years of compulsory education are there?"
+    },
+    {
+      "zh": "國小",
+      "py": "guó xiǎo",
+      "en": "elementary school",
+      "note": "Short for 國民小學; junior high is 國中 (國民中學).",
+      "context": "國小",
+      "context_en": "Elementary school."
+    },
+    {
+      "zh": "稅",
+      "py": "shuì",
+      "en": "tax",
+      "note": "納稅 'to pay tax'; 所得稅 is income tax.",
+      "context": "綜合所得稅",
+      "context_en": "Individual income tax."
+    },
+    {
+      "zh": "所得",
+      "py": "suǒ dé",
+      "en": "income, earnings",
+      "note": "所 that which + 得 is gained; Taiwan reads it suǒ dé with a full second tone.",
+      "context": "你如果有個人工作的所得收入，在納稅的時候，應該要繳納綜合所得稅還是營利事業所得稅？",
+      "context_en": "If you have income from your own work, should you pay individual income tax or business income tax?"
+    },
+    {
+      "zh": "銀行",
+      "py": "yín háng",
+      "en": "bank",
+      "note": "Here 行 is háng 'firm, business', not xíng 'to walk'.",
+      "context": "銀行",
+      "context_en": "Bank."
+    },
+    {
+      "zh": "雙證件",
+      "py": "shuāng zhèng jiàn",
+      "en": "two forms of ID",
+      "note": "雙 pair + 證件 ID documents; the opposite option in the question is 單證件, one ID.",
+      "context": "雙證件",
+      "context_en": "Two forms of ID."
+    },
+    {
+      "zh": "義務教育",
+      "py": "yì wù jiào yù",
+      "en": "compulsory education",
+      "note": "義務 duty + 教育 education: school that every child must attend.",
+      "context": "國民義務教育的對象是幾歲到幾歲的國民？",
+      "context_en": "Compulsory education is for citizens from what age to what age?"
+    },
+    {
+      "zh": "就讀",
+      "py": "jiù dú",
+      "en": "to attend (school)",
+      "note": "就 to go to + 讀 to study; the starting age is 滿六歲.",
+      "context": "年滿幾歲的國民應就讀國民小學？",
+      "context_en": "At what age must children attend elementary school?"
+    },
+    {
+      "zh": "收入",
+      "py": "shōu rù",
+      "en": "income",
+      "note": "收 to receive + 入 to come in; 所得收入 is 'earned income'.",
+      "context": "你如果有個人工作的所得收入，在納稅的時候，應該要繳納綜合所得稅還是營利事業所得稅？",
+      "context_en": "If you have income from your own work, should you pay individual income tax or business income tax?"
+    },
+    {
+      "zh": "繳納",
+      "py": "jiǎo nà",
+      "en": "to pay (a tax or fee)",
+      "note": "Formal 'to pay'; 繳稅 and 納稅 both mean 'pay tax'.",
+      "context": "你如果有個人工作的所得收入，在納稅的時候，應該要繳納綜合所得稅還是營利事業所得稅？",
+      "context_en": "If you have income from your own work, should you pay individual income tax or business income tax?"
+    },
+    {
+      "zh": "綜合所得稅",
+      "py": "zòng hé suǒ dé shuì",
+      "en": "individual income tax",
+      "note": "綜合 combined + 所得稅 income tax: the tax on a person's salary; Taiwan (MOE) reads 綜 as zòng, not zōng.",
+      "context": "綜合所得稅",
+      "context_en": "Individual income tax."
+    },
+    {
+      "zh": "營利事業",
+      "py": "yíng lì shì yè",
+      "en": "for-profit business",
+      "note": "營利 to make profit + 事業 enterprise; 營利事業所得稅 is the tax businesses pay, the wrong option here.",
+      "context": "營利事業所得稅",
+      "context_en": "Business income tax."
+    },
+    {
+      "zh": "申報",
+      "py": "shēn bào",
+      "en": "to file, to declare",
+      "note": "申 to state + 報 to report; you file income tax every May.",
+      "context": "申報年度綜合所得稅的期間是什麼時候？",
+      "context_en": "When is the period for filing annual individual income tax?"
+    },
+    {
+      "zh": "期間",
+      "py": "qí jiān",
+      "en": "period, time span",
+      "note": "Taiwan reads 期 as qí; 期間 asks for a range of dates.",
+      "context": "申報年度綜合所得稅的期間是什麼時候？",
+      "context_en": "When is the period for filing annual individual income tax?"
+    },
+    {
+      "zh": "次年",
+      "py": "cì nián",
+      "en": "the following year",
+      "note": "次 next + 年 year: you file last year's income in May of the next year.",
+      "context": "次年的五月一日至五月三十一日",
+      "context_en": "May 1 to May 31 of the following year."
+    },
+    {
+      "zh": "統一發票",
+      "py": "tǒng yī fā piào",
+      "en": "official uniform receipt",
+      "note": "統一 uniform + 發票 receipt; asking for it stops stores evading tax, and it doubles as a lottery ticket.",
+      "context": "統一發票",
+      "context_en": "An official uniform receipt."
+    }
+  ],
+  "O7": [
+    {
+      "zh": "兵役",
+      "py": "bīng yì",
+      "en": "military service",
+      "note": "兵 soldier + 役 service; spoken Chinese usually says 當兵.",
+      "context": "未滿36歲歸化我國國籍的男子，是不是有服兵役的義務？",
+      "context_en": "Do men who naturalize before age 36 have a duty to do military service?"
+    },
+    {
+      "zh": "保險",
+      "py": "bǎo xiǎn",
+      "en": "insurance",
+      "note": "勞工保險 labor insurance, 國民年金保險 national pension insurance, 健康保險 health insurance.",
+      "context": "保險",
+      "context_en": "Insurance."
+    },
+    {
+      "zh": "補助",
+      "py": "bǔ zhù",
+      "en": "subsidy",
+      "note": "補 to supplement + 助 to help: money the government gives toward a cost.",
+      "context": "補助",
+      "context_en": "Subsidy."
+    },
+    {
+      "zh": "法院",
+      "py": "fǎ yuàn",
+      "en": "court",
+      "note": "法 law + 院 court; you ask the court, not the police, for a protection order.",
+      "context": "有家庭暴力事件發生時，可以向法院聲請什麼？",
+      "context_en": "When domestic violence happens, what can you ask the court for?"
+    },
+    {
+      "zh": "公所",
+      "py": "gōng suǒ",
+      "en": "township or district office",
+      "note": "The local government office; full name 鄉鎮市區公所.",
+      "context": "戶籍所在地的鄉鎮市區公所",
+      "context_en": "The township or district office where you are registered."
+    },
+    {
+      "zh": "求助",
+      "py": "qiú zhù",
+      "en": "to ask for help",
+      "note": "求 to seek + 助 help.",
+      "context": "求助",
+      "context_en": "To ask for help."
+    },
+    {
+      "zh": "未滿",
+      "py": "wèi mǎn",
+      "en": "under (an age), not yet reached",
+      "note": "未 not yet + 滿 full: 未滿36歲 'under thirty-six'; compare 年滿 'having reached'.",
+      "context": "未滿36歲歸化我國國籍的男子，是不是有服兵役的義務？",
+      "context_en": "Do men who naturalize before age 36 have a duty to do military service?"
+    },
+    {
+      "zh": "義務",
+      "py": "yì wù",
+      "en": "duty, obligation",
+      "note": "The opposite of 權利 'right'; 服兵役的義務 is the duty to serve.",
+      "context": "我國女子有沒有服兵役的義務？",
+      "context_en": "Do women in our country have a duty to do military service?"
+    },
+    {
+      "zh": "女子",
+      "py": "nǚ zǐ",
+      "en": "woman (formal)",
+      "note": "Formal pair 男子 / 女子 'man / woman'; women have no service duty, answer 沒有.",
+      "context": "我國女子有沒有服兵役的義務？",
+      "context_en": "Do women in our country have a duty to do military service?"
+    },
+    {
+      "zh": "低收入戶",
+      "py": "dī shōu rù hù",
+      "en": "low-income household",
+      "note": "低 low + 收入 income + 戶 household.",
+      "context": "低收入戶可以向哪個機關申請生活扶助？",
+      "context_en": "Where can a low-income household apply for living assistance?"
+    },
+    {
+      "zh": "扶助",
+      "py": "fú zhù",
+      "en": "assistance, support",
+      "note": "扶 to hold up + 助 to help; 生活扶助 is living assistance.",
+      "context": "低收入戶可以向哪個機關申請生活扶助？",
+      "context_en": "Where can a low-income household apply for living assistance?"
+    },
+    {
+      "zh": "鄉鎮市區",
+      "py": "xiāng zhèn shì qū",
+      "en": "township, town, city or district",
+      "note": "The four kinds of local unit: 鄉 rural township, 鎮 town, 市 city, 區 district.",
+      "context": "戶籍所在地的鄉鎮市區公所",
+      "context_en": "The township or district office where you are registered."
+    },
+    {
+      "zh": "家庭暴力",
+      "py": "jiā tíng bào lì",
+      "en": "domestic violence",
+      "note": "家庭 family + 暴力 violence; often shortened to 家暴.",
+      "context": "有家庭暴力事件發生時，可以向法院聲請什麼？",
+      "context_en": "When domestic violence happens, what can you ask the court for?"
+    },
+    {
+      "zh": "聲請",
+      "py": "shēng qǐng",
+      "en": "to petition (a court)",
+      "note": "Legal word used with courts; with ordinary offices the word is 申請.",
+      "context": "有家庭暴力事件發生時，可以向法院聲請什麼？",
+      "context_en": "When domestic violence happens, what can you ask the court for?"
+    },
+    {
+      "zh": "婦幼",
+      "py": "fù yòu",
+      "en": "women and children",
+      "note": "婦 woman + 幼 young child; the bank calls 113 the 婦幼保護專線, though its current official name is 113保護專線 and it also covers elder abuse.",
+      "context": "一一三婦幼保護專線",
+      "context_en": "The 113 women and children protection hotline."
+    },
+    {
+      "zh": "專線",
+      "py": "zhuān xiàn",
+      "en": "dedicated hotline",
+      "note": "專 special + 線 line; official name for a help line.",
+      "context": "一一三婦幼保護專線",
+      "context_en": "The 113 women and children protection hotline."
+    }
+  ],
+  "O8": [
+    {
+      "zh": "地政事務所",
+      "py": "dì zhèng shì wù suǒ",
+      "en": "land administration office",
+      "note": "地 land + 政 administration + 事務所 office; don't confuse it with 戶政事務所, the household office.",
+      "context": "地政事務所",
+      "context_en": "Land administration office."
+    },
+    {
+      "zh": "繼承",
+      "py": "jì chéng",
+      "en": "to inherit",
+      "note": "繼 to continue + 承 to receive; inherited land must be registered within 六個月內.",
+      "context": "繼承",
+      "context_en": "Inheritance."
+    },
+    {
+      "zh": "健保",
+      "py": "jiàn bǎo",
+      "en": "National Health Insurance",
+      "note": "Everyday short form of 全民健康保險.",
+      "context": "健保",
+      "context_en": "National Health Insurance."
+    },
+    {
+      "zh": "健保卡",
+      "py": "jiàn bǎo kǎ",
+      "en": "health insurance card",
+      "note": "Bring it to every clinic or hospital visit.",
+      "context": "看醫生要帶健保卡。",
+      "context_en": "Bring your health insurance card when you see a doctor."
+    },
+    {
+      "zh": "診所",
+      "py": "zhěn suǒ",
+      "en": "clinic",
+      "note": "診 to examine + 所 place; smaller than a 醫院 hospital.",
+      "context": "診所",
+      "context_en": "Clinic."
+    },
+    {
+      "zh": "衛生所",
+      "py": "wèi shēng suǒ",
+      "en": "public health center",
+      "note": "衛生 health + 所 office: the local center for vaccines and health advice.",
+      "context": "衛生所",
+      "context_en": "Public health center."
+    },
+    {
+      "zh": "土地",
+      "py": "tǔ dì",
+      "en": "land",
+      "note": "土 soil + 地 ground; land matters go to the 地政事務所.",
+      "context": "要申請土地建物登記謄本或是地價謄本等證明，可以向哪一個機關申請？",
+      "context_en": "Where can you apply for land and building registration transcripts or land value transcripts?"
+    },
+    {
+      "zh": "建物",
+      "py": "jiàn wù",
+      "en": "building (legal term)",
+      "note": "建 to build + 物 thing: the legal word for a building in property records.",
+      "context": "要申請土地建物登記謄本或是地價謄本等證明，可以向哪一個機關申請？",
+      "context_en": "Where can you apply for land and building registration transcripts or land value transcripts?"
+    },
+    {
+      "zh": "地價",
+      "py": "dì jià",
+      "en": "land value",
+      "note": "地 land + 價 price; 地價謄本 is a land value transcript.",
+      "context": "要申請土地建物登記謄本或是地價謄本等證明，可以向哪一個機關申請？",
+      "context_en": "Where can you apply for land and building registration transcripts or land value transcripts?"
+    },
+    {
+      "zh": "全民健康保險",
+      "py": "quán mín jiàn kāng bǎo xiǎn",
+      "en": "National Health Insurance (full name)",
+      "note": "全民 all the people + 健康 health + 保險 insurance; joining is required, so the answer is 是.",
+      "context": "國民符合參加全民健康保險的資格，是不是一定要參加全民健康保險？",
+      "context_en": "If citizens are eligible for National Health Insurance, must they join it?"
+    },
+    {
+      "zh": "資格",
+      "py": "zī gé",
+      "en": "eligibility, qualification",
+      "note": "符合…的資格 means 'meet the requirements for…'.",
+      "context": "國民符合參加全民健康保險的資格，是不是一定要參加全民健康保險？",
+      "context_en": "If citizens are eligible for National Health Insurance, must they join it?"
+    },
+    {
+      "zh": "一定",
+      "py": "yí dìng",
+      "en": "must, definitely",
+      "note": "一 changes to yí before the fourth tone of 定; 一定要 is 'must'.",
+      "context": "國民符合參加全民健康保險的資格，是不是一定要參加全民健康保險？",
+      "context_en": "If citizens are eligible for National Health Insurance, must they join it?"
+    },
+    {
+      "zh": "看醫生",
+      "py": "kàn yī shēng",
+      "en": "to see a doctor",
+      "note": "Literally 'look at the doctor', the everyday way to say you are going to the doctor.",
+      "context": "看醫生要帶健保卡。",
+      "context_en": "Bring your health insurance card when you see a doctor."
+    },
+    {
+      "zh": "諮詢",
+      "py": "zī xún",
+      "en": "consultation, advice",
+      "note": "Common in service names: 健康諮詢 health advice, 法律諮詢 legal advice.",
+      "context": "哪個機關可以提供各種健康服務及諮詢？",
+      "context_en": "Which agency provides all kinds of health services and advice?"
+    },
+    {
+      "zh": "預防",
+      "py": "yù fáng",
+      "en": "to prevent",
+      "note": "預 in advance + 防 to guard against.",
+      "context": "預防腸病毒的最好方法是什麼？",
+      "context_en": "What is the best way to prevent enterovirus?"
+    },
+    {
+      "zh": "腸病毒",
+      "py": "cháng bìng dú",
+      "en": "enterovirus",
+      "note": "腸 intestine + 病毒 virus; common among young children in Taiwan, prevented by 常洗手.",
+      "context": "預防腸病毒的最好方法是什麼？",
+      "context_en": "What is the best way to prevent enterovirus?"
+    }
+  ],
+  "O9": [
+    {
+      "zh": "工作",
+      "py": "gōng zuò",
+      "en": "job; to work",
+      "note": "Works as both noun and verb: 有工作 'have a job', 在工作 'be working'.",
+      "context": "請問你現在有工作嗎？喜歡你的工作嗎？",
+      "context_en": "Do you have a job now? Do you like your job?"
+    },
+    {
+      "zh": "雇主",
+      "py": "gù zhǔ",
+      "en": "employer",
+      "note": "雇 to hire + 主 master; the verb 'to employ' is usually written 僱用 with the 亻 radical.",
+      "context": "雇主僱用外籍人士時，可以收取保證金或扣留證件嗎？",
+      "context_en": "When employing foreigners, may an employer collect a deposit or keep their documents?"
+    },
+    {
+      "zh": "勞工",
+      "py": "láo gōng",
+      "en": "worker, laborer",
+      "note": "勞 labor + 工 worker; 勞雇 means 'workers and employers'.",
+      "context": "勞工",
+      "context_en": "Worker."
+    },
+    {
+      "zh": "退休金",
+      "py": "tuì xiū jīn",
+      "en": "pension",
+      "note": "退休 to retire + 金 money; employers pay at least 百分之六 of wages into it.",
+      "context": "退休金",
+      "context_en": "Pension."
+    },
+    {
+      "zh": "找工作",
+      "py": "zhǎo gōng zuò",
+      "en": "to look for work",
+      "note": "找 to look for + 工作 job.",
+      "context": "找工作",
+      "context_en": "To look for work."
+    },
+    {
+      "zh": "薪水",
+      "py": "xīn shuǐ",
+      "en": "salary",
+      "note": "Everyday word for pay; official texts say 工資 'wages'.",
+      "context": "薪水",
+      "context_en": "Salary."
+    },
+    {
+      "zh": "現在",
+      "py": "xiàn zài",
+      "en": "now",
+      "note": "Put it before the verb: 我現在沒有工作 'I don't have a job now'.",
+      "context": "我現在沒有工作。",
+      "context_en": "I don't have a job at the moment."
+    },
+    {
+      "zh": "喜歡",
+      "py": "xǐ huān",
+      "en": "to like",
+      "note": "In Taiwan 歡 keeps its first tone: xǐ huān.",
+      "context": "有，我是英文老師。我喜歡我的工作。",
+      "context_en": "Yes, I'm an English teacher. I like my job."
+    },
+    {
+      "zh": "老師",
+      "py": "lǎo shī",
+      "en": "teacher",
+      "note": "Swap in your own job: 我是＿＿ 'I am a ＿＿'.",
+      "context": "有，我是英文老師。我喜歡我的工作。",
+      "context_en": "Yes, I'm an English teacher. I like my job."
+    },
+    {
+      "zh": "僱用",
+      "py": "gù yòng",
+      "en": "to employ",
+      "note": "僱 to hire + 用 to use.",
+      "context": "雇主僱用外籍人士時，可以收取保證金或扣留證件嗎？",
+      "context_en": "When employing foreigners, may an employer collect a deposit or keep their documents?"
+    },
+    {
+      "zh": "外籍人士",
+      "py": "wài jí rén shì",
+      "en": "foreign nationals",
+      "note": "外籍 foreign nationality + 人士 persons: the polite official word for foreigners.",
+      "context": "雇主僱用外籍人士時，可以收取保證金或扣留證件嗎？",
+      "context_en": "When employing foreigners, may an employer collect a deposit or keep their documents?"
+    },
+    {
+      "zh": "保證金",
+      "py": "bǎo zhèng jīn",
+      "en": "deposit, security money",
+      "note": "保證 guarantee + 金 money; employers may not demand one, answer 不可以.",
+      "context": "雇主僱用外籍人士時，可以收取保證金或扣留證件嗎？",
+      "context_en": "When employing foreigners, may an employer collect a deposit or keep their documents?"
+    },
+    {
+      "zh": "扣留",
+      "py": "kòu liú",
+      "en": "to withhold, to keep",
+      "note": "扣 to detain + 留 to keep; keeping a worker's passport or ARC is illegal.",
+      "context": "雇主僱用外籍人士時，可以收取保證金或扣留證件嗎？",
+      "context_en": "When employing foreigners, may an employer collect a deposit or keep their documents?"
+    },
+    {
+      "zh": "證件",
+      "py": "zhèng jiàn",
+      "en": "identity documents",
+      "note": "General word for ID papers: passport, ARC, ID card.",
+      "context": "雇主僱用外籍人士時，可以收取保證金或扣留證件嗎？",
+      "context_en": "When employing foreigners, may an employer collect a deposit or keep their documents?"
+    },
+    {
+      "zh": "勞雇雙方",
+      "py": "láo gù shuāng fāng",
+      "en": "both worker and employer",
+      "note": "勞 worker + 雇 employer + 雙方 both sides: both must agree to change a contract.",
+      "context": "勞雇雙方",
+      "context_en": "Both the worker and the employer."
+    },
+    {
+      "zh": "百分之六",
+      "py": "bǎi fēn zhī liù",
+      "en": "six percent",
+      "note": "Chinese says the whole first: 百分之 'of a hundred parts' + 六.",
+      "context": "百分之六",
+      "context_en": "Six percent."
+    }
+  ],
+  "O10": [
+    {
+      "zh": "安全帽",
+      "py": "ān quán mào",
+      "en": "helmet",
+      "note": "安全 safety + 帽 hat; riding without one costs the rider a 五百元 fine.",
+      "context": "安全帽",
+      "context_en": "Helmet."
+    },
+    {
+      "zh": "駕照",
+      "py": "jià zhào",
+      "en": "driver's license",
+      "note": "Short for 駕駛執照, the form used in the official question.",
+      "context": "我不會開車，也沒有駕照。",
+      "context_en": "I can't drive, and I don't have a license."
+    },
+    {
+      "zh": "紅燈",
+      "py": "hóng dēng",
+      "en": "red light",
+      "note": "闖紅燈 means 'to run a red light'.",
+      "context": "交通號誌燈顯示紅燈時，可不可以因為沒有來車，就闖越紅燈自行通過馬路？",
+      "context_en": "When the traffic light is red, may you cross the road because no cars are coming?"
+    },
+    {
+      "zh": "安全帶",
+      "py": "ān quán dài",
+      "en": "seat belt",
+      "note": "安全 safety + 帶 belt; compare 安全帽, safety hat.",
+      "context": "安全帶",
+      "context_en": "Seat belt."
+    },
+    {
+      "zh": "垃圾",
+      "py": "lè sè",
+      "en": "trash, garbage",
+      "note": "Taiwan's standard reading is lè sè; the mainland says lā jī.",
+      "context": "資源類、廚餘類、垃圾類",
+      "context_en": "Recyclables, food waste, and general trash."
+    },
+    {
+      "zh": "回收",
+      "py": "huí shōu",
+      "en": "recycling",
+      "note": "回 back + 收 to collect; recyclables are called 資源 'resources'.",
+      "context": "回收",
+      "context_en": "Recycling."
+    },
+    {
+      "zh": "登革熱",
+      "py": "dēng gé rè",
+      "en": "dengue fever",
+      "note": "登革 is a sound loan for 'dengue' + 熱 fever; spread by mosquitoes breeding in standing water.",
+      "context": "登革熱",
+      "context_en": "Dengue fever."
+    },
+    {
+      "zh": "開車",
+      "py": "kāi chē",
+      "en": "to drive a car",
+      "note": "開 is used for cars; for scooters and bikes the verb is 騎.",
+      "context": "我不會開車，也沒有駕照。",
+      "context_en": "I can't drive, and I don't have a license."
+    },
+    {
+      "zh": "騎",
+      "py": "qí",
+      "en": "to ride (straddling)",
+      "note": "Used for anything you sit astride: 騎機車, 騎腳踏車, 騎馬.",
+      "context": "我會騎機車，也有駕照。",
+      "context_en": "I ride a scooter, and I have a license."
+    },
+    {
+      "zh": "機車",
+      "py": "jī chē",
+      "en": "scooter, motorcycle",
+      "note": "Taiwan word; in mainland usage 機車 can mean 'locomotive'.",
+      "context": "我會騎機車，也有駕照。",
+      "context_en": "I ride a scooter, and I have a license."
+    },
+    {
+      "zh": "駕駛執照",
+      "py": "jià shǐ zhí zhào",
+      "en": "driver's license (full term)",
+      "note": "駕駛 to drive + 執照 license; spoken short form 駕照.",
+      "context": "請問你會開車或騎機車嗎？有駕駛執照嗎？",
+      "context_en": "Can you drive a car or ride a scooter? Do you have a driver's license?"
+    },
+    {
+      "zh": "闖越",
+      "py": "chuǎng yuè",
+      "en": "to rush through (illegally)",
+      "note": "闖 to barge + 越 to cross; the answer is always 不可以.",
+      "context": "交通號誌燈顯示紅燈時，可不可以因為沒有來車，就闖越紅燈自行通過馬路？",
+      "context_en": "When the traffic light is red, may you cross the road because no cars are coming?"
+    },
+    {
+      "zh": "飲酒",
+      "py": "yǐn jiǔ",
+      "en": "to drink alcohol",
+      "note": "Formal for 喝酒; drunk driving is 酒駕.",
+      "context": "飲酒後，是否可以慢慢的開車回家？",
+      "context_en": "After drinking, may you drive home slowly?"
+    },
+    {
+      "zh": "是否",
+      "py": "shì fǒu",
+      "en": "whether or not",
+      "note": "Written form of 是不是 / 可不可以; 是否可以 is answered 可以 or 不可以.",
+      "context": "飲酒後，是否可以慢慢的開車回家？",
+      "context_en": "After drinking, may you drive home slowly?"
+    },
+    {
+      "zh": "資源",
+      "py": "zī yuán",
+      "en": "resources (recyclables)",
+      "note": "資源類 is the recyclables category in Taiwan's trash sorting.",
+      "context": "資源類、廚餘類、垃圾類",
+      "context_en": "Recyclables, food waste, and general trash."
+    },
+    {
+      "zh": "廚餘",
+      "py": "chú yú",
+      "en": "food waste",
+      "note": "廚 kitchen + 餘 leftovers; collected separately from trash in Taiwan.",
+      "context": "資源類、廚餘類、垃圾類",
+      "context_en": "Recyclables, food waste, and general trash."
+    }
+  ],
+  "O11": [
+    {
+      "zh": "地震",
+      "py": "dì zhèn",
+      "en": "earthquake",
+      "note": "地 ground + 震 to shake.",
+      "context": "地震",
+      "context_en": "Earthquake."
+    },
+    {
+      "zh": "颱風",
+      "py": "tái fēng",
+      "en": "typhoon",
+      "note": "Taiwan writes 颱 with the wind radical 風.",
+      "context": "颱風期間可不可以進入山區、海邊等危險警戒管制區域？",
+      "context_en": "During a typhoon, may you enter dangerous restricted areas such as the mountains or the coast?"
+    },
+    {
+      "zh": "報警",
+      "py": "bào jǐng",
+      "en": "to call the police",
+      "note": "報 to report + 警 police; the number is 一一零.",
+      "context": "報警",
+      "context_en": "To call the police."
+    },
+    {
+      "zh": "消防",
+      "py": "xiāo fáng",
+      "en": "fire service",
+      "note": "消 to put out + 防 to prevent; fire and ambulance share 一一九.",
+      "context": "消防",
+      "context_en": "Fire service."
+    },
+    {
+      "zh": "消費者",
+      "py": "xiāo fèi zhě",
+      "en": "consumer",
+      "note": "消費 to spend + 者 person; the consumer hotline is 一九五零.",
+      "context": "消費者",
+      "context_en": "Consumer."
+    },
+    {
+      "zh": "退貨",
+      "py": "tuì huò",
+      "en": "to return goods",
+      "note": "退 to return + 貨 goods; for TV, online or door-to-door sales you have 七天內.",
+      "context": "退貨",
+      "context_en": "To return goods."
+    },
+    {
+      "zh": "玉山",
+      "py": "yù shān",
+      "en": "Jade Mountain (Yushan)",
+      "note": "玉 jade + 山 mountain: Taiwan's highest peak.",
+      "context": "玉山",
+      "context_en": "Jade Mountain."
+    },
+    {
+      "zh": "原住民",
+      "py": "yuán zhù mín",
+      "en": "Indigenous peoples",
+      "note": "原 original + 住 to live + 民 people: the first people of Taiwan.",
+      "context": "原住民",
+      "context_en": "Indigenous peoples."
+    },
+    {
+      "zh": "山區",
+      "py": "shān qū",
+      "en": "mountain area",
+      "note": "山 mountain + 區 area.",
+      "context": "颱風期間可不可以進入山區、海邊等危險警戒管制區域？",
+      "context_en": "During a typhoon, may you enter dangerous restricted areas such as the mountains or the coast?"
+    },
+    {
+      "zh": "海邊",
+      "py": "hǎi biān",
+      "en": "seaside, coast",
+      "note": "海 sea + 邊 edge.",
+      "context": "颱風期間可不可以進入山區、海邊等危險警戒管制區域？",
+      "context_en": "During a typhoon, may you enter dangerous restricted areas such as the mountains or the coast?"
+    },
+    {
+      "zh": "危險",
+      "py": "wéi xiǎn",
+      "en": "dangerous",
+      "note": "Taiwan reads 危 as wéi (second tone), not wēi.",
+      "context": "颱風期間可不可以進入山區、海邊等危險警戒管制區域？",
+      "context_en": "During a typhoon, may you enter dangerous restricted areas such as the mountains or the coast?"
+    },
+    {
+      "zh": "趴下",
+      "py": "pā xià",
+      "en": "drop (down)",
+      "note": "Step one of 'drop, cover, hold on': get down low.",
+      "context": "趴下、掩護、穩住",
+      "context_en": "Drop, cover, hold on."
+    },
+    {
+      "zh": "掩護",
+      "py": "yǎn hù",
+      "en": "take cover",
+      "note": "掩 to cover + 護 to protect: shelter under a sturdy table.",
+      "context": "趴下、掩護、穩住",
+      "context_en": "Drop, cover, hold on."
+    },
+    {
+      "zh": "穩住",
+      "py": "wěn zhù",
+      "en": "hold on",
+      "note": "穩 steady + 住 (result: firmly): hold still until the shaking stops.",
+      "context": "趴下、掩護、穩住",
+      "context_en": "Drop, cover, hold on."
+    },
+    {
+      "zh": "中央山脈",
+      "py": "zhōng yāng shān mài",
+      "en": "Central Mountain Range",
+      "note": "中央 central + 山脈 mountain range: Taiwan's longest range.",
+      "context": "中央山脈",
+      "context_en": "The Central Mountain Range."
+    },
+    {
+      "zh": "最早",
+      "py": "zuì zǎo",
+      "en": "earliest",
+      "note": "最 most + 早 early; the earliest people in Taiwan are the 原住民.",
+      "context": "最早生活在臺灣這片土地上的人是什麼人？",
+      "context_en": "Who were the first people to live on this land of Taiwan?"
+    }
+  ],
+  "O12": [
+    {
+      "zh": "端午節",
+      "py": "duān wǔ jié",
+      "en": "Dragon Boat Festival",
+      "note": "Fifth day of the fifth lunar month; clues: 粽子 and 划龍舟.",
+      "context": "端午節",
+      "context_en": "The Dragon Boat Festival."
+    },
+    {
+      "zh": "中秋節",
+      "py": "zhōng qiū jié",
+      "en": "Mid-Autumn Festival",
+      "note": "中 middle + 秋 autumn + 節 festival; clues: 月餅 and 柚子.",
+      "context": "中秋節",
+      "context_en": "The Mid-Autumn Festival."
+    },
+    {
+      "zh": "春節",
+      "py": "chūn jié",
+      "en": "Lunar New Year",
+      "note": "Literally 'Spring Festival'; the bank's answer is 農曆春節.",
+      "context": "春節",
+      "context_en": "Lunar New Year."
+    },
+    {
+      "zh": "國慶日",
+      "py": "guó qìng rì",
+      "en": "National Day",
+      "note": "October 10, so it is also called 雙十節 'Double Ten Day'.",
+      "context": "國慶日是幾月幾日？",
+      "context_en": "What is the date of National Day?"
+    },
+    {
+      "zh": "新臺幣",
+      "py": "xīn tái bì",
+      "en": "New Taiwan dollar (NT$)",
+      "note": "新 new + 臺 Taiwan + 幣 currency; in speech prices use 元 or 塊.",
+      "context": "新臺幣",
+      "context_en": "The New Taiwan dollar."
+    },
+    {
+      "zh": "地址",
+      "py": "dì zhǐ",
+      "en": "address",
+      "note": "地 place + 址 site; the sample answer gives only the city and district, 新北市淡水區.",
+      "context": "請問你的居住地址在哪裡？",
+      "context_en": "Where is your home address?"
+    },
+    {
+      "zh": "休閒活動",
+      "py": "xiū xián huó dòng",
+      "en": "leisure activities",
+      "note": "休閒 leisure + 活動 activity: the interview asks 你平常都作哪些休閒活動？",
+      "context": "休閒活動",
+      "context_en": "Leisure activities."
+    },
+    {
+      "zh": "粽子",
+      "py": "zòng zi",
+      "en": "rice dumpling (zongzi)",
+      "note": "Sticky rice wrapped in leaves, eaten at the Dragon Boat Festival.",
+      "context": "吃粽子、划龍舟是哪個節日的習俗？",
+      "context_en": "Eating rice dumplings and racing dragon boats are customs of which festival?"
+    },
+    {
+      "zh": "划龍舟",
+      "py": "huá lóng zhōu",
+      "en": "to race dragon boats",
+      "note": "划 (huá) to row + 龍舟 dragon boat.",
+      "context": "吃粽子、划龍舟是哪個節日的習俗？",
+      "context_en": "Eating rice dumplings and racing dragon boats are customs of which festival?"
+    },
+    {
+      "zh": "習俗",
+      "py": "xí sú",
+      "en": "custom, tradition",
+      "note": "哪個節日的習俗 'a custom of which festival': answer with a festival name.",
+      "context": "吃粽子、划龍舟是哪個節日的習俗？",
+      "context_en": "Eating rice dumplings and racing dragon boats are customs of which festival?"
+    },
+    {
+      "zh": "月餅",
+      "py": "yuè bǐng",
+      "en": "mooncake",
+      "note": "月 moon + 餅 cake: the Mid-Autumn food.",
+      "context": "吃月餅、吃柚子是哪個節日的習俗？",
+      "context_en": "Eating mooncakes and pomelos are customs of which festival?"
+    },
+    {
+      "zh": "壓歲錢",
+      "py": "yā suì qián",
+      "en": "New Year money (red envelope)",
+      "note": "壓 to press down + 歲 year + 錢 money; given in 紅包 red envelopes.",
+      "context": "貼春聯、吃團圓飯、發壓歲錢是哪個節日的習俗？",
+      "context_en": "Putting up spring couplets, eating the reunion dinner and giving New Year money are customs of which festival?"
+    },
+    {
+      "zh": "農曆",
+      "py": "nóng lì",
+      "en": "lunar calendar",
+      "note": "農 farming + 曆 calendar: Taiwan's traditional festivals follow it.",
+      "context": "農曆春節",
+      "context_en": "Lunar New Year."
+    },
+    {
+      "zh": "先生",
+      "py": "xiān shēng",
+      "en": "husband; Mr.",
+      "note": "After 我 or in a family list it means 'husband'; a man says 太太 'wife' instead.",
+      "context": "我的家人有先生、爸爸、媽媽和兄弟姊妹。",
+      "context_en": "My family: my husband, my father, my mother, and my brothers and sisters."
+    },
+    {
+      "zh": "兄弟姊妹",
+      "py": "xiōng dì jiě mèi",
+      "en": "brothers and sisters",
+      "note": "兄 older brother + 弟 younger brother + 姊 older sister + 妹 younger sister; Taiwan writes 姊 and reads it jiě.",
+      "context": "我的家人有先生、爸爸、媽媽和兄弟姊妹。",
+      "context_en": "My family: my husband, my father, my mother, and my brothers and sisters."
+    },
+    {
+      "zh": "來自",
+      "py": "lái zì",
+      "en": "to come from",
+      "note": "我來自＋country is a neat answer to 'which country are you from?'.",
+      "context": "我來自菲律賓，因為工作來臺灣。",
+      "context_en": "I'm from the Philippines; I came to Taiwan for work."
+    }
+  ]
+}

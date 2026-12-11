@@ -1,0 +1,3550 @@
+[
+  {
+    "number": 1,
+    "category": "政府組織類",
+    "question": "中華民國總統是由誰直接投票選舉產生的？",
+    "options": [
+      "中華民國自由地區全體人民。",
+      "立法委員。",
+      "直轄市及縣（市）長。"
+    ],
+    "answer_index": 0,
+    "answer_text": "中華民國自由地區全體人民。",
+    "original_answer": "中華民國自由地區全體人民。",
+    "page": 1
+  },
+  {
+    "number": 2,
+    "category": "政府組織類",
+    "question": "中華民國總統每幾年選一次？",
+    "options": [
+      "3年。",
+      "4年。",
+      "5年。"
+    ],
+    "answer_index": 1,
+    "answer_text": "4年。",
+    "original_answer": "4年。",
+    "page": 1
+  },
+  {
+    "number": 3,
+    "category": "政府組織類",
+    "question": "中華民國的元首稱為什麼？",
+    "options": [
+      "總理。",
+      "國王。",
+      "總統。"
+    ],
+    "answer_index": 2,
+    "answer_text": "總統。",
+    "original_answer": "總統。",
+    "page": 1
+  },
+  {
+    "number": 4,
+    "category": "政府組織類",
+    "question": "中華民國的中央政府組織有五院，以下哪一項不是屬於五院之一？",
+    "options": [
+      "中央研究院。",
+      "行政院。",
+      "立法院。"
+    ],
+    "answer_index": 0,
+    "answer_text": "中央研究院。",
+    "original_answer": "中央研究院。",
+    "page": 1
+  },
+  {
+    "number": 5,
+    "category": "政府組織類",
+    "question": "中華民國最高的行政機關是什麼機關？",
+    "options": [
+      "行政院。",
+      "立法院。",
+      "司法院。"
+    ],
+    "answer_index": 0,
+    "answer_text": "行政院。",
+    "original_answer": "行政院。",
+    "page": 1
+  },
+  {
+    "number": 6,
+    "category": "政府組織類",
+    "question": "中華民國最高的立法機關是什麼機關？",
+    "options": [
+      "行政院。",
+      "立法院。",
+      "司法院。"
+    ],
+    "answer_index": 1,
+    "answer_text": "立法院。",
+    "original_answer": "立法院。",
+    "page": 1
+  },
+  {
+    "number": 7,
+    "category": "政府組織類",
+    "question": "依中華民國憲法規定，誰可以代表人民行使立法權？",
+    "options": [
+      "監察委員。",
+      "考試委員。",
+      "立法委員。"
+    ],
+    "answer_index": 2,
+    "answer_text": "立法委員。",
+    "original_answer": "立法委員。",
+    "page": 1
+  },
+  {
+    "number": 8,
+    "category": "政府組織類",
+    "question": "目前立法委員每幾年改選一次？",
+    "options": [
+      "3年。",
+      "4年。",
+      "5年。"
+    ],
+    "answer_index": 1,
+    "answer_text": "4年。",
+    "original_answer": "4年。",
+    "page": 2
+  },
+  {
+    "number": 9,
+    "category": "政府組織類",
+    "question": "以下哪一個是屬於我國地方自治的層級？",
+    "options": [
+      "行政院。",
+      "直轄市、縣（市）。",
+      "內政部。"
+    ],
+    "answer_index": 1,
+    "answer_text": "直轄市、縣（市）。",
+    "original_answer": "直轄市、縣（市）。",
+    "page": 2
+  },
+  {
+    "number": 10,
+    "category": "政府組織類",
+    "question": "直轄市、縣（市）首長是如何產生的？",
+    "options": [
+      "人民選舉產生的。",
+      "政府官派的。",
+      "行政院院長兼任的。"
+    ],
+    "answer_index": 0,
+    "answer_text": "人民選舉產生的。",
+    "original_answer": "人民選舉產生的。",
+    "page": 2
+  },
+  {
+    "number": 11,
+    "category": "政府組織類",
+    "question": "直轄市、縣（市）首長每幾年選一次？",
+    "options": [
+      "2年。",
+      "3年。",
+      "4年。"
+    ],
+    "answer_index": 2,
+    "answer_text": "4年。",
+    "original_answer": "4年。",
+    "page": 2
+  },
+  {
+    "number": 12,
+    "category": "政府組織類",
+    "question": "以下哪一個是地方的立法機關？",
+    "options": [
+      "立法院。",
+      "縣（市）議會。",
+      "村（里）民大會。"
+    ],
+    "answer_index": 1,
+    "answer_text": "縣（市）議會。",
+    "original_answer": "縣（市）議會。",
+    "page": 2
+  },
+  {
+    "number": 13,
+    "category": "政府組織類",
+    "question": "全國移民事務主管機關為何？",
+    "options": [
+      "行政院農業委員會。",
+      "原住民委員會。",
+      "內政部移民署。"
+    ],
+    "answer_index": 2,
+    "answer_text": "內政部移民署。",
+    "original_answer": "內政部移民署。",
+    "page": 2
+  },
+  {
+    "number": 14,
+    "category": "國旗類",
+    "question": "中華民國國旗的式樣是什麼？",
+    "options": [
+      "紅地，左上角青天白日。",
+      "星條旗。",
+      "紅、藍、白色的條紋旗。"
+    ],
+    "answer_index": 0,
+    "answer_text": "紅地，左上角青天白日。",
+    "original_answer": "紅地，左上角青天白日。",
+    "page": 2
+  },
+  {
+    "number": 15,
+    "category": "國旗類",
+    "question": "尊重國旗就是代表尊重國家？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 3
+  },
+  {
+    "number": 16,
+    "category": "參政權類",
+    "question": "以下所列人民的參政權中，哪一項不是對「人」的投票？",
+    "options": [
+      "罷免權。",
+      "選舉權。",
+      "公民投票。"
+    ],
+    "answer_index": 2,
+    "answer_text": "公民投票。",
+    "original_answer": "公民投票。",
+    "page": 3
+  },
+  {
+    "number": 17,
+    "category": "參政權類",
+    "question": "下列哪一項是屬於人民的參政權？",
+    "options": [
+      "選舉權。",
+      "教育權。",
+      "工作權。"
+    ],
+    "answer_index": 0,
+    "answer_text": "選舉權。",
+    "original_answer": "選舉權。",
+    "page": 3
+  },
+  {
+    "number": 18,
+    "category": "參政權類",
+    "question": "歸化國籍並設戶籍（領到國民身分證）後，在當地多久就可以投票選舉縣（市）長？",
+    "options": [
+      "4個月。",
+      "6個月。",
+      "10個月。"
+    ],
+    "answer_index": 0,
+    "answer_text": "4個月。",
+    "original_answer": "4個月。",
+    "page": 3
+  },
+  {
+    "number": 19,
+    "category": "參政權類",
+    "question": "中華民國憲法規定國民年滿幾歲就具有選舉權？",
+    "options": [
+      "18歲。",
+      "20歲。",
+      "23歲。"
+    ],
+    "answer_index": 1,
+    "answer_text": "20歲。",
+    "original_answer": "20歲。",
+    "page": 3
+  },
+  {
+    "number": 20,
+    "category": "參政權類",
+    "question": "歸化國籍後，至少須滿幾年才可以申請登記成為立法委員候選人？",
+    "options": [
+      "5年。",
+      "10年。",
+      "15年。"
+    ],
+    "answer_index": 1,
+    "answer_text": "10年。",
+    "original_answer": "10年。",
+    "page": 3
+  },
+  {
+    "number": 21,
+    "category": "參政權類",
+    "question": "歸化國籍後，可不可以登記成為總統、副總統選舉的候選人？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 3
+  },
+  {
+    "number": 22,
+    "category": "一般法律類",
+    "question": "哪個法是國家基本大法？",
+    "options": [
+      "民法。",
+      "國籍法。",
+      "憲法。"
+    ],
+    "answer_index": 2,
+    "answer_text": "憲法。",
+    "original_answer": "憲法。",
+    "page": 3
+  },
+  {
+    "number": 23,
+    "category": "一般法律類",
+    "question": "中華民國的國家主權為誰所有？",
+    "options": [
+      "總統。",
+      "軍人。",
+      "全體國民。"
+    ],
+    "answer_index": 2,
+    "answer_text": "全體國民。",
+    "original_answer": "全體國民。",
+    "page": 4
+  },
+  {
+    "number": 24,
+    "category": "一般法律類",
+    "question": "國民的基本權利是受到哪個法律的保障？",
+    "options": [
+      "國籍法。",
+      "憲法。",
+      "刑法。"
+    ],
+    "answer_index": 1,
+    "answer_text": "憲法。",
+    "original_answer": "憲法。",
+    "page": 4
+  },
+  {
+    "number": 25,
+    "category": "一般法律類",
+    "question": "以下哪些不是屬於憲法所賦予國民的主要基本權利？",
+    "options": [
+      "平等權。",
+      "人身自由權。",
+      "參政權。",
+      "用路權。"
+    ],
+    "answer_index": 3,
+    "answer_text": "用路權。",
+    "original_answer": "用路權。",
+    "page": 4
+  },
+  {
+    "number": 26,
+    "category": "一般法律類",
+    "question": "哪個法律規定中華民國人民，不論男女、宗教、種族、階級、黨派，在法律上一律平等？",
+    "options": [
+      "國籍法。",
+      "憲法。",
+      "刑法。"
+    ],
+    "answer_index": 1,
+    "answer_text": "憲法。",
+    "original_answer": "憲法。",
+    "page": 4
+  },
+  {
+    "number": 27,
+    "category": "一般法律類",
+    "question": "民法規定幾歲為成年？",
+    "options": [
+      "18歲。",
+      "20歲。",
+      "22歲。"
+    ],
+    "answer_index": 0,
+    "answer_text": "18歲。",
+    "original_answer": "18歲。",
+    "page": 4
+  },
+  {
+    "number": 28,
+    "category": "一般法律類",
+    "question": "父母婚姻關係存續中，誰是未成年子女權利義務的法定代理人？",
+    "options": [
+      "祖父母。",
+      "叔伯。",
+      "父母。"
+    ],
+    "answer_index": 2,
+    "answer_text": "父母。",
+    "original_answer": "父母。",
+    "page": 4
+  },
+  {
+    "number": 29,
+    "category": "一般法律類",
+    "question": "販賣第一級毒品（例如海洛因、嗎啡、鴉片、古柯鹼等），最高會被判處什麼刑責？",
+    "options": [
+      "死刑。",
+      "坐牢。",
+      "罰錢。"
+    ],
+    "answer_index": 0,
+    "answer_text": "死刑。",
+    "original_answer": "死刑。",
+    "page": 4
+  },
+  {
+    "number": 30,
+    "category": "一般法律類",
+    "question": "選舉時，可不可以拿候選人贈送的禮物或金錢？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 5
+  },
+  {
+    "number": 31,
+    "category": "一般法律類",
+    "question": "民法規定女兒和兒子，是不是都有遺產的繼承權？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 5
+  },
+  {
+    "number": 32,
+    "category": "一般法律類",
+    "question": "撿到別人遺失的財物，可以送到哪裡讓遺失者認領？",
+    "options": [
+      "警察派出所或分駐所。",
+      "自己藏起來。",
+      "戶政事務所。"
+    ],
+    "answer_index": 0,
+    "answer_text": "警察派出所或分駐所。",
+    "original_answer": "警察派出所或分駐所。",
+    "page": 5
+  },
+  {
+    "number": 33,
+    "category": "一般法律類",
+    "question": "為了自身的安全，你可以私自持有槍械嗎？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 5
+  },
+  {
+    "number": 34,
+    "category": "一般法律類",
+    "question": "遭到別人勒索強取財物時，你應該向哪個機關報案處理？",
+    "options": [
+      "戶政機關。",
+      "警察機關。",
+      "消防機關。"
+    ],
+    "answer_index": 1,
+    "answer_text": "警察機關。",
+    "original_answer": "警察機關。",
+    "page": 5
+  },
+  {
+    "number": 35,
+    "category": "一般法律類",
+    "question": "我國法律是不是禁止獵捕如臺灣黑熊、穿山甲、石虎等保育類動物？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 5
+  },
+  {
+    "number": 36,
+    "category": "一般法律類",
+    "question": "兒童及少年福利與權益保障法有規定，父母不可以單獨讓幾歲以下的兒童獨處？",
+    "options": [
+      "18歲。",
+      "10歲。",
+      "6歲。"
+    ],
+    "answer_index": 2,
+    "answer_text": "6歲。",
+    "original_answer": "6歲。",
+    "page": 5
+  },
+  {
+    "number": 37,
+    "category": "一般法律類",
+    "question": "接受他人委託攜帶物品出入境，若知有夾帶為毒品可僅以推說不知內容物而不受處罰嗎？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 5
+  },
+  {
+    "number": 38,
+    "category": "一般法律類",
+    "question": "在國內吸食大麻是否合法？",
+    "options": [
+      "合法。",
+      "不合法。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不合法。",
+    "original_answer": "不合法。",
+    "page": 6
+  },
+  {
+    "number": 39,
+    "category": "一般法律類",
+    "question": "在國內持有或販售大麻、罌粟或古柯種子是否合法？",
+    "options": [
+      "合法。",
+      "不合法。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不合法。",
+    "original_answer": "不合法。",
+    "page": 6
+  },
+  {
+    "number": 40,
+    "category": "一般法律類",
+    "question": "在街道上，因生氣而對他人罵『笨蛋』、『王八蛋』等難聽的話，可能犯了公然侮辱罪？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 6
+  },
+  {
+    "number": 41,
+    "category": "一般法律類",
+    "question": "已經離婚的夫妻，如果先生持續到前妻住家、辦公室吵鬧，前妻可否向法院聲請保護令？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 0,
+    "answer_text": "可以。",
+    "original_answer": "可以。",
+    "page": 6
+  },
+  {
+    "number": 42,
+    "category": "簽證及護照類",
+    "question": "外國護照的效期在幾個月以上，才可以申請來臺簽證？",
+    "options": [
+      "2個月以上。",
+      "4個月以上。",
+      "6個月以上。"
+    ],
+    "answer_index": 2,
+    "answer_text": "6個月以上。",
+    "original_answer": "6個月以上。",
+    "page": 6
+  },
+  {
+    "number": 43,
+    "category": "簽證及護照類",
+    "question": "想在我國境內居留超過180天以上的外籍人士，必須要申請哪一種簽證？",
+    "options": [
+      "停留簽證。",
+      "居留簽證。",
+      "觀光簽證。"
+    ],
+    "answer_index": 1,
+    "answer_text": "居留簽證。",
+    "original_answer": "居留簽證。",
+    "page": 6
+  },
+  {
+    "number": 44,
+    "category": "簽證及護照類",
+    "question": "未滿18歲的人，在申請護照時，需要得到誰的同意？",
+    "options": [
+      "父或母或法定代理人。",
+      "法院。",
+      "不需要任何人的同意。"
+    ],
+    "answer_index": 0,
+    "answer_text": "父或母或法定代理人。",
+    "original_answer": "父或母或法定代理人。",
+    "page": 6
+  },
+  {
+    "number": 45,
+    "category": "簽證及護照類",
+    "question": "外國人持觀光停留簽證入境後，能不能在臺打工？",
+    "options": [
+      "可以。",
+      "不可以。",
+      "看外國人自己的需要。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 6
+  },
+  {
+    "number": 46,
+    "category": "簽證及護照類",
+    "question": "駐外館處核發簽證代表行使國家的什麼權力？",
+    "options": [
+      "主權。",
+      "話語權。",
+      "警察權。"
+    ],
+    "answer_index": 0,
+    "answer_text": "主權。",
+    "original_answer": "主權。",
+    "page": 7
+  },
+  {
+    "number": 47,
+    "category": "簽證及護照類",
+    "question": "駐外館處拒絕核發簽證，一般外國人可不可以提起訴願？",
+    "options": [
+      "可以。",
+      "不可以。",
+      "可以委託臺灣朋友提出。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 7
+  },
+  {
+    "number": 48,
+    "category": "簽證及護照類",
+    "question": "第一次辦理中華民國護照，若無法親自向外交部領事事務局或外交部各辦事處申請者，應先向哪個單位辦理人別確認?",
+    "options": [
+      "區公所。",
+      "戶政事務所。",
+      "警察局。"
+    ],
+    "answer_index": 1,
+    "answer_text": "戶政事務所。",
+    "original_answer": "戶政事務所。",
+    "page": 7
+  },
+  {
+    "number": 49,
+    "category": "居留類",
+    "question": "遺失外僑居留證或永久居留證，應向哪個機關申請補發？",
+    "options": [
+      "警察派出所。",
+      "居留地之移民署服務站。",
+      "戶政事務所。"
+    ],
+    "answer_index": 1,
+    "answer_text": "居留地之移民署服務站。",
+    "original_answer": "居留地之移民署服務站。",
+    "page": 7
+  },
+  {
+    "number": 50,
+    "category": "居留類",
+    "question": "外國人持居留簽證入境後，必須在15天以內，向哪一個機關申請外僑居留證？",
+    "options": [
+      "居留地之移民署服務站。",
+      "警察派出所。",
+      "戶政事務所。"
+    ],
+    "answer_index": 0,
+    "answer_text": "居留地之移民署服務站。",
+    "original_answer": "居留地之移民署服務站。",
+    "page": 7
+  },
+  {
+    "number": 51,
+    "category": "居留類",
+    "question": "外國人持有的外僑居留證在到期前多久，應該辦理延期？",
+    "options": [
+      "1個月內。",
+      "2個月內。",
+      "3個月內。"
+    ],
+    "answer_index": 2,
+    "answer_text": "3個月內。",
+    "original_answer": "3個月內。",
+    "page": 7
+  },
+  {
+    "number": 52,
+    "category": "居留類",
+    "question": "外國人在國內的居留地址有變更時，應該向哪一個機關申請登記？",
+    "options": [
+      "居留地之移民署服務站。",
+      "衛生所。",
+      "戶政事務所。"
+    ],
+    "answer_index": 0,
+    "answer_text": "居留地之移民署服務站。",
+    "original_answer": "居留地之移民署服務站。",
+    "page": 7
+  },
+  {
+    "number": 53,
+    "category": "居留類",
+    "question": "外國人在國內逾期居留的話，不會受到哪些處罰？",
+    "options": [
+      "罰錢。",
+      "驅逐出國。",
+      "有期徒刑。"
+    ],
+    "answer_index": 2,
+    "answer_text": "有期徒刑。",
+    "original_answer": "有期徒刑。",
+    "page": 8
+  },
+  {
+    "number": 54,
+    "category": "居留類",
+    "question": "外國人所持的外僑居留證如果沒有按時申請延期的話，是不是也會影響到日後申請歸化時的合法居留期間之計算？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 8
+  },
+  {
+    "number": 55,
+    "category": "居留類",
+    "question": "在哪些情形下，外僑居留證不會被撤銷或註銷？",
+    "options": [
+      "申請資料係虛偽或不實。（例如提供虛偽的房屋租賃契約登載居留地址）",
+      "持用不法取得、偽造或變造之證件。（例如持用假造的居留簽證辦理外僑居留證）",
+      "經司法機關判處1年以上有期徒刑。（例如因竊盜罪被法院判處1年以上有期徒刑確定）",
+      "居留期間出國超過30日。"
+    ],
+    "answer_index": 3,
+    "answer_text": "居留期間出國超過30日。",
+    "original_answer": "居留期間出國超過30日。",
+    "page": 8
+  },
+  {
+    "number": 56,
+    "category": "居留類",
+    "question": "外籍配偶在臺合法居留期間，國人配偶如不幸死亡，該外籍配偶可不可以繼續在國內居留？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 0,
+    "answer_text": "可以。",
+    "original_answer": "可以。",
+    "page": 8
+  },
+  {
+    "number": 57,
+    "category": "居留類",
+    "question": "外國人在國內居留期間，如果護照遺失了，無法向哪個機關申辦遺失報案紀錄證明，以便向外國駐我國使領館或授權代表機構申請新護照？",
+    "options": [
+      "居留地之移民署服務站。",
+      "在機場之移民署國境事務隊。",
+      "在港口之移民署國境事務隊。",
+      "戶政事務所。"
+    ],
+    "answer_index": 3,
+    "answer_text": "戶政事務所。",
+    "original_answer": "戶政事務所。",
+    "page": 8
+  },
+  {
+    "number": 58,
+    "category": "歸化類",
+    "question": "申請歸化國籍，下列哪一個不是必須要具備的要件？",
+    "options": [
+      "合法居留一定期間。",
+      "無不良素行，且無警察刑事紀錄證明之刑事案件紀錄。",
+      "基本語言能力及國民權利義務基本常識。",
+      "高級專業能力。"
+    ],
+    "answer_index": 3,
+    "answer_text": "高級專業能力。",
+    "original_answer": "高級專業能力。",
+    "page": 8
+  },
+  {
+    "number": 59,
+    "category": "歸化類",
+    "question": "為我國人之配偶申請歸化，其上課總時數至少須達到多少小時，才可被認定具備我國基本語言能力及國民權利義務基本常識？",
+    "options": [
+      "60小時。",
+      "72小時。",
+      "100小時。"
+    ],
+    "answer_index": 1,
+    "answer_text": "72小時。",
+    "original_answer": "72小時。",
+    "page": 9
+  },
+  {
+    "number": 60,
+    "category": "歸化類",
+    "question": "為我國人之配偶申請歸化，其歸化測試成績至少須達多少分，可被認定具備我國基本語言能力及國民權利義務基本常識？",
+    "options": [
+      "60分以上。",
+      "70分以上。",
+      "80分以上。"
+    ],
+    "answer_index": 0,
+    "answer_text": "60分以上。",
+    "original_answer": "60分以上。",
+    "page": 9
+  },
+  {
+    "number": 61,
+    "category": "歸化類",
+    "question": "為我國國人之配偶申請歸化，需不需要提出相當之財產或專業技能之證明文件？",
+    "options": [
+      "需要。",
+      "不需要。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不需要。",
+    "original_answer": "不需要。",
+    "page": 9
+  },
+  {
+    "number": 62,
+    "category": "歸化類",
+    "question": "為我國國人之配偶如果離婚或配偶死亡，下列何種情形不可以申請歸化？",
+    "options": [
+      "因受家庭暴力離婚且未再婚。",
+      "配偶死亡後未再婚且有事實足認與其亡故配偶家屬仍有往來。",
+      "兩願離婚且無其他合法居留事由繼續居留在臺者。"
+    ],
+    "answer_index": 2,
+    "answer_text": "兩願離婚且無其他合法居留事由繼續居留在臺者。",
+    "original_answer": "兩願離婚且無其他合法居留事由繼續居留在臺者。",
+    "page": 9
+  },
+  {
+    "number": 63,
+    "category": "歸化類",
+    "question": "申請歸化國籍，不需要喪失原屬國的國籍，不包含下列哪些情形?",
+    "options": [
+      "不可歸責當事人之事由。",
+      "有殊勳於中華民國者。",
+      "高級專業人才，有助中華民國利益者。",
+      "當事人原屬國承認雙重國籍者。"
+    ],
+    "answer_index": 3,
+    "answer_text": "當事人原屬國承認雙重國籍者。",
+    "original_answer": "當事人原屬國承認雙重國籍者。",
+    "page": 9
+  },
+  {
+    "number": 64,
+    "category": "歸化類",
+    "question": "申請歸化國籍者，哪種情形不得認定具備「基本語言能力及國民權利義務基本常識」？",
+    "options": [
+      "曾就讀國內公私立各級各類學校1年以上。",
+      "曾參加國內政府機關所開設之課程上課總時數或累計時數達一定時間以上。",
+      "參加歸化取得我國國籍者基本語言能力及國民權利義務基本常識測試合格。",
+      "就讀國外華語文學校者。"
+    ],
+    "answer_index": 3,
+    "answer_text": "就讀國外華語文學校者。",
+    "original_answer": "就讀國外華語文學校者。",
+    "page": 9
+  },
+  {
+    "number": 65,
+    "category": "歸化類",
+    "question": "外國人應先向哪個機關提出歸化國籍的申請？",
+    "options": [
+      "住所地的戶政事務所。",
+      "住所地的警察局。",
+      "住所地的區公所。"
+    ],
+    "answer_index": 0,
+    "answer_text": "住所地的戶政事務所。",
+    "original_answer": "住所地的戶政事務所。",
+    "page": 10
+  },
+  {
+    "number": 66,
+    "category": "歸化類",
+    "question": "我國人的外籍配偶或外籍養子女，可不可以不經過歸化之申請程序，就自動取得我國國籍？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 10
+  },
+  {
+    "number": 67,
+    "category": "歸化類",
+    "question": "一般的外籍人士繼續在我國合法居留至少幾年且每年合計有183日以上居留事實就可以申請歸化國籍？",
+    "options": [
+      "3年。",
+      "5年。",
+      "7年"
+    ],
+    "answer_index": 1,
+    "answer_text": "5年。",
+    "original_answer": "5年。",
+    "page": 10
+  },
+  {
+    "number": 68,
+    "category": "歸化類",
+    "question": "我國人的外籍配偶、有行為能力之養子女，在我國合法居留繼續幾年且每年合計有183日以上居留事實就可以申請歸化國籍？",
+    "options": [
+      "不須居留一定期間。",
+      "1年。",
+      "3年"
+    ],
+    "answer_index": 2,
+    "answer_text": "3年",
+    "original_answer": "3年。",
+    "page": 10
+  },
+  {
+    "number": 69,
+    "category": "歸化類",
+    "question": "申請歸化國籍人的未婚未成年子女，可不可以申請隨同歸化國籍？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 0,
+    "answer_text": "可以。",
+    "original_answer": "可以。",
+    "page": 10
+  },
+  {
+    "number": 70,
+    "category": "歸化類",
+    "question": "申請歸化必須繳付證書規費新臺幣多少元？",
+    "options": [
+      "800元。",
+      "1,000元。",
+      "1,200元。"
+    ],
+    "answer_index": 2,
+    "answer_text": "1,200元。",
+    "original_answer": "1,200元。",
+    "page": 10
+  },
+  {
+    "number": 71,
+    "category": "歸化類",
+    "question": "歸化國籍的申請，須經過哪個機關的許可後生效？",
+    "options": [
+      "外交部。",
+      "教育部。",
+      "內政部。"
+    ],
+    "answer_index": 2,
+    "answer_text": "內政部。",
+    "original_answer": "內政部。",
+    "page": 10
+  },
+  {
+    "number": 72,
+    "category": "歸化類",
+    "question": "經許可歸化後，多久期間內，須提出喪失原有國籍證明送內政部核備？",
+    "options": [
+      "3個月。",
+      "半年。",
+      "1年內。"
+    ],
+    "answer_index": 2,
+    "answer_text": "1年內。",
+    "original_answer": "1年內。",
+    "page": 11
+  },
+  {
+    "number": 73,
+    "category": "歸化類",
+    "question": "經許可歸化後，如果無法在規定期限內，提出喪失原有國籍證明送內政部核備，必須在屆期前多久期間內，申請展延？",
+    "options": [
+      "15日前。",
+      "20日前。",
+      "30日前。"
+    ],
+    "answer_index": 2,
+    "answer_text": "30日前。",
+    "original_answer": "30日前。",
+    "page": 11
+  },
+  {
+    "number": 74,
+    "category": "歸化類",
+    "question": "在歸化經許可後，下列哪些情事，沒有撤銷期限之限制？",
+    "options": [
+      "居留期間中斷誤許可歸化我國國籍。",
+      "經法院確定判決，係通謀虛偽結婚。",
+      "有警察刑事案件記錄證明之刑事案件紀錄誤許可歸化我國國籍。"
+    ],
+    "answer_index": 1,
+    "answer_text": "經法院確定判決，係通謀虛偽結婚。",
+    "original_answer": "經法院確定判決，係通謀虛偽結婚。",
+    "page": 11
+  },
+  {
+    "number": 75,
+    "category": "歸化類",
+    "question": "申請歸化我國國籍時，外僑居留證即將到期者，是否須向內政部移民署辦理延期？",
+    "options": [
+      "須申請延期。",
+      "不須申請延期。"
+    ],
+    "answer_index": 0,
+    "answer_text": "須申請延期。",
+    "original_answer": "須申請延期。",
+    "page": 11
+  },
+  {
+    "number": 76,
+    "category": "歸化類",
+    "question": "歸化國籍並領取臺灣地區居留證後，是不是仍須在國內居留滿一定的期間後，才可以向內政部移民署申請臺灣地區定居證，再向戶政事務所申請初設戶籍登記及申領國民身分證？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 11
+  },
+  {
+    "number": 77,
+    "category": "歸化類",
+    "question": "外籍配偶申請歸化我國國籍，是否須由當事人親自申請？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 11
+  },
+  {
+    "number": 78,
+    "category": "歸化類",
+    "question": "外籍配偶申請歸化我國國籍，是否須先經過國人配偶同意？",
+    "options": [
+      "須先經配偶同意。",
+      "不須先經配偶同意。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不須先經配偶同意。",
+    "original_answer": "不須先經配偶同意。",
+    "page": 11
+  },
+  {
+    "number": 79,
+    "category": "歸化類",
+    "question": "歸化國籍後，應續向哪個機關申請臺灣地區居留證在臺居留，以辦理後續定居設戶籍事宜？",
+    "options": [
+      "居留地之移民署服務站。",
+      "衛生所。",
+      "戶政事務所。"
+    ],
+    "answer_index": 0,
+    "answer_text": "居留地之移民署服務站。",
+    "original_answer": "居留地之移民署服務站。",
+    "page": 11
+  },
+  {
+    "number": 80,
+    "category": "歸化類",
+    "question": "辦理歸化中華民國國籍時，可不可以申請中英文對照版歸化國籍許可證書？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 0,
+    "answer_text": "可以。",
+    "original_answer": "可以。",
+    "page": 12
+  },
+  {
+    "number": 81,
+    "category": "戶籍類",
+    "question": "國民年滿幾歲應請領國民身分證？",
+    "options": [
+      "10歲。",
+      "12歲。",
+      "14歲。"
+    ],
+    "answer_index": 2,
+    "answer_text": "14歲。",
+    "original_answer": "14歲。",
+    "page": 12
+  },
+  {
+    "number": 82,
+    "category": "戶籍類",
+    "question": "國民身分證是要向哪個機關申請？",
+    "options": [
+      "區公所。",
+      "警察局。",
+      "戶政事務所。"
+    ],
+    "answer_index": 2,
+    "answer_text": "戶政事務所。",
+    "original_answer": "戶政事務所。",
+    "page": 12
+  },
+  {
+    "number": 83,
+    "category": "戶籍類",
+    "question": "辦理戶籍登記時，國民身分證上記載事項如有變更，是不是應同時申請換發國民身分證？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 12
+  },
+  {
+    "number": 84,
+    "category": "戶籍類",
+    "question": "歸化國籍並經核准在我國定居，並向戶政事務所申請初設戶籍後，還需多久時間就可以申辦初領國民身分證？",
+    "options": [
+      "30天。",
+      "7天。",
+      "當天。"
+    ],
+    "answer_index": 2,
+    "answer_text": "當天。",
+    "original_answer": "當天。",
+    "page": 12
+  },
+  {
+    "number": 85,
+    "category": "戶籍類",
+    "question": "拿到臺灣地區定居證後，多少天之內，要到戶政事務所辦理初設戶籍登記？",
+    "options": [
+      "30天。",
+      "60天。",
+      "90天。"
+    ],
+    "answer_index": 0,
+    "answer_text": "30天。",
+    "original_answer": "30天。",
+    "page": 12
+  },
+  {
+    "number": 86,
+    "category": "戶籍類",
+    "question": "有死亡、判決離婚、認領、收養、監護等情形時，應該在多少天內向戶政事務所辦理登記？",
+    "options": [
+      "30天。",
+      "60天。",
+      "90天。"
+    ],
+    "answer_index": 0,
+    "answer_text": "30天。",
+    "original_answer": "30天。",
+    "page": 12
+  },
+  {
+    "number": 87,
+    "category": "戶籍類",
+    "question": "外國人與我國人結婚辦理結婚登記時，是不是要取用中文姓名，且符合我國國民使用姓名的習慣？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 13
+  },
+  {
+    "number": 88,
+    "category": "戶籍類",
+    "question": "初設戶籍後，以下哪些人不可以向戶政事務所申請你的戶籍謄本？",
+    "options": [
+      "本人。",
+      "配偶。",
+      "受你委託的人。",
+      "配偶的父母。"
+    ],
+    "answer_index": 3,
+    "answer_text": "配偶的父母。",
+    "original_answer": "配偶的父母。",
+    "page": 13
+  },
+  {
+    "number": 89,
+    "category": "戶籍類",
+    "question": "辦理戶籍登記，應向哪個機關辦理？",
+    "options": [
+      "區公所。",
+      "警察局。",
+      "戶政事務所。"
+    ],
+    "answer_index": 2,
+    "answer_text": "戶政事務所。",
+    "original_answer": "戶政事務所。",
+    "page": 13
+  },
+  {
+    "number": 90,
+    "category": "戶籍類",
+    "question": "夫妻協議離婚時，未成年子女的權利義務行使負擔如何確定？",
+    "options": [
+      "由夫一方決定。",
+      "由妻一方決定。",
+      "由夫妻雙方書面協議約定。"
+    ],
+    "answer_index": 2,
+    "answer_text": "由夫妻雙方書面協議約定。",
+    "original_answer": "由夫妻雙方書面協議約定。",
+    "page": 13
+  },
+  {
+    "number": 91,
+    "category": "戶籍類",
+    "question": "收養他人或配偶之子女，是否應向法院聲請裁定認可才生效？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 13
+  },
+  {
+    "number": 92,
+    "category": "戶籍類",
+    "question": "申請戶籍謄本要向哪個機關申請？",
+    "options": [
+      "區公所。",
+      "警察局。",
+      "戶政事務所。"
+    ],
+    "answer_index": 2,
+    "answer_text": "戶政事務所。",
+    "original_answer": "戶政事務所。",
+    "page": 13
+  },
+  {
+    "number": 93,
+    "category": "戶籍類",
+    "question": "子女出生後，最遲幾天內向戶政事務所辦理登記，才不會受罰？",
+    "options": [
+      "30天。",
+      "60天。",
+      "90天。"
+    ],
+    "answer_index": 1,
+    "answer_text": "60天。",
+    "original_answer": "60天。",
+    "page": 13
+  },
+  {
+    "number": 94,
+    "category": "戶籍類",
+    "question": "辦理出生登記時，新生兒的姓氏如何決定?",
+    "options": [
+      "只能從父姓。",
+      "只能從母姓。",
+      "父母以書面約定子女從父姓或母姓。未約定或約定不成者，於戶政事務所抽籤決定之。"
+    ],
+    "answer_index": 2,
+    "answer_text": "父母以書面約定子女從父姓或母姓。未約定或約定不成者，於戶政事務所抽籤決定之。",
+    "original_answer": "父母以書面約定子女從父姓或母姓。未約定或約定不成者，於戶政事務所抽籤決定之。",
+    "page": 14
+  },
+  {
+    "number": 95,
+    "category": "戶籍類",
+    "question": "子女出生後，應向哪個機關辦理出生登記？",
+    "options": [
+      "區公所。",
+      "警察局。",
+      "戶政事務所。"
+    ],
+    "answer_index": 2,
+    "answer_text": "戶政事務所。",
+    "original_answer": "戶政事務所。",
+    "page": 14
+  },
+  {
+    "number": 96,
+    "category": "戶籍類",
+    "question": "年滿14歲之國民，國民身分證遺失，應由誰申請補領？",
+    "options": [
+      "父母。",
+      "本人親自補領。",
+      "本人可委託他人代領。"
+    ],
+    "answer_index": 1,
+    "answer_text": "本人親自補領。",
+    "original_answer": "本人親自補領。",
+    "page": 14
+  },
+  {
+    "number": 97,
+    "category": "戶籍類",
+    "question": "國民身分證遺失應向哪個機關申請補領？",
+    "options": [
+      "內政部移民署服務站。",
+      "警察局。",
+      "戶政事務所。"
+    ],
+    "answer_index": 2,
+    "answer_text": "戶政事務所。",
+    "original_answer": "戶政事務所。",
+    "page": 14
+  },
+  {
+    "number": 98,
+    "category": "戶籍類",
+    "question": "國民身分證遺失向哪個機關申請掛失是錯誤的？",
+    "options": [
+      "「1996」內政服務熱線。",
+      "戶政事務所。",
+      "警察局。"
+    ],
+    "answer_index": 2,
+    "answer_text": "警察局。",
+    "original_answer": "警察局。",
+    "page": 14
+  },
+  {
+    "number": 99,
+    "category": "戶籍類",
+    "question": "以下何種情形，不會受到處罰？",
+    "options": [
+      "偽造、變造國民身分證。",
+      "冒用他人國民身分證。",
+      "將國民身分證委託他人辦理遷徙登記。"
+    ],
+    "answer_index": 2,
+    "answer_text": "將國民身分證委託他人辦理遷徙登記。",
+    "original_answer": "將國民身分證委託他人辦理遷徙登記。",
+    "page": 14
+  },
+  {
+    "number": 100,
+    "category": "戶籍類",
+    "question": "戶口名簿遺失，應由誰申請補領？",
+    "options": [
+      "戶長。",
+      "家人。",
+      "父母一方。"
+    ],
+    "answer_index": 0,
+    "answer_text": "戶長。",
+    "original_answer": "戶長。",
+    "page": 14
+  },
+  {
+    "number": 101,
+    "category": "戶籍類",
+    "question": "請問內政服務熱線是幾號？",
+    "options": [
+      "1999。",
+      "1996。",
+      "1995。"
+    ],
+    "answer_index": 1,
+    "answer_text": "1996。",
+    "original_answer": "1996。",
+    "page": 14
+  },
+  {
+    "number": 102,
+    "category": "戶籍類",
+    "question": "如果身分證遺失要申請掛失或是需要詢問內政部各項業務問題，可以撥打哪支服務電話?",
+    "options": [
+      "消費者服務專線1950。",
+      "求職專線800-777-888。",
+      "內政服務熱線電話1996。"
+    ],
+    "answer_index": 2,
+    "answer_text": "內政服務熱線電話1996。",
+    "original_answer": "內政服務熱線電話1996。",
+    "page": 15
+  },
+  {
+    "number": 103,
+    "category": "教育類",
+    "question": "國民義務教育的對象是幾歲到幾歲的國民？",
+    "options": [
+      "6到15歲。",
+      "15到17歲。",
+      "17到20歲。"
+    ],
+    "answer_index": 0,
+    "answer_text": "6到15歲。",
+    "original_answer": "6歲到15歲。",
+    "page": 15
+  },
+  {
+    "number": 104,
+    "category": "教育類",
+    "question": "國民義務教育共有幾年？",
+    "options": [
+      "6年。",
+      "9年。",
+      "12年。"
+    ],
+    "answer_index": 1,
+    "answer_text": "9年。",
+    "original_answer": "9年。",
+    "page": 15
+  },
+  {
+    "number": 105,
+    "category": "教育類",
+    "question": "年滿幾歲的國民應就讀國民小學？",
+    "options": [
+      "3歲。",
+      "5歲。",
+      "6歲。"
+    ],
+    "answer_index": 2,
+    "answer_text": "6歲。",
+    "original_answer": "6歲。",
+    "page": 15
+  },
+  {
+    "number": 106,
+    "category": "教育類",
+    "question": "你可以向哪個機關查詢合法立案的幼兒園？",
+    "options": [
+      "直轄市、縣（市）政府教育局（處）。",
+      "直轄市、縣（市）政府民政局。",
+      "直轄市、縣（市）政府勞工局。"
+    ],
+    "answer_index": 0,
+    "answer_text": "直轄市、縣（市）政府教育局（處）。",
+    "original_answer": "直轄市、縣（市）政府教育局（處）。",
+    "page": 15
+  },
+  {
+    "number": 107,
+    "category": "教育類",
+    "question": "學生於何種教育階段無法申請政府的就學貸款？",
+    "options": [
+      "私立小學或國中。",
+      "高級中等學校。",
+      "大專校院（含專科學校、大學校院、科技大學、技術學院、研究所）。"
+    ],
+    "answer_index": 0,
+    "answer_text": "私立小學或國中。",
+    "original_answer": "私立小學或國中。",
+    "page": 15
+  },
+  {
+    "number": 108,
+    "category": "教育類",
+    "question": "對於未接受正規教育或失學的民眾，不可以到哪些學校登記入學？",
+    "options": [
+      "國小附設補習學校（年滿12歲以上）。",
+      "國中附設補習學校（年滿15歲以上，具國小學歷或經自學進修學力鑑定考試及格，或具有同等學力資格者）。",
+      "高級中等以上學校。"
+    ],
+    "answer_index": 2,
+    "answer_text": "高級中等以上學校。",
+    "original_answer": "高級中等以上學校。",
+    "page": 15
+  },
+  {
+    "number": 109,
+    "category": "教育類",
+    "question": "在哪個求學階段，政府沒有補助低收入戶、清寒或家庭突發因素之學生「午餐費」？",
+    "options": [
+      "國民小學。",
+      "國民中學。",
+      "大專院校。"
+    ],
+    "answer_index": 2,
+    "answer_text": "大專院校。",
+    "original_answer": "大專院校。",
+    "page": 16
+  },
+  {
+    "number": 110,
+    "category": "教育類",
+    "question": "未滿6歲資賦優異的兒童，是否可以由父母提出提早入國民小學之申請？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 0,
+    "answer_text": "可以。",
+    "original_answer": "可以。",
+    "page": 16
+  },
+  {
+    "number": 111,
+    "category": "教育類",
+    "question": "發現學校合作社有販賣不符規定的東西時，可以向哪裡檢舉？",
+    "options": [
+      "直轄市、縣市政府教育局（處）。",
+      "直轄市、縣市政府民政局。",
+      "直轄市、縣市政府環保局。"
+    ],
+    "answer_index": 0,
+    "answer_text": "直轄市、縣市政府教育局（處）。",
+    "original_answer": "直轄市、縣市政府教育局（處）。",
+    "page": 16
+  },
+  {
+    "number": 112,
+    "category": "教育類",
+    "question": "學齡兒童自國外返國就學，只要檢附經我國派駐當地辦事處認證之成績證明，即可到哪裡申請銜接就讀？",
+    "options": [
+      "戶籍所在地的戶政事務所。",
+      "戶籍所在地的警察局。",
+      "戶籍所在地學區的國民中小學。"
+    ],
+    "answer_index": 2,
+    "answer_text": "戶籍所在地學區的國民中小學。",
+    "original_answer": "戶籍所在地學區的國民中小學。",
+    "page": 16
+  },
+  {
+    "number": 113,
+    "category": "教育類",
+    "question": "如果您不知道子女就讀國民中小學的學區，可以向哪裡查詢？",
+    "options": [
+      "直轄市、縣（市）政府環保局。",
+      "直轄市、縣（市）政府社會局。",
+      "直轄市、縣（市）政府教育局（處）。"
+    ],
+    "answer_index": 2,
+    "answer_text": "直轄市、縣（市）政府教育局（處）。",
+    "original_answer": "直轄市、縣（市）政府教育局（處）。",
+    "page": 16
+  },
+  {
+    "number": 114,
+    "category": "財稅金融類",
+    "question": "納稅是不是國民應盡的義務？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 16
+  },
+  {
+    "number": 115,
+    "category": "財稅金融類",
+    "question": "你如果有個人工作的所得收入，應該要繳納什麼稅？",
+    "options": [
+      "綜合所得稅。",
+      "地價稅。",
+      "房屋稅。"
+    ],
+    "answer_index": 0,
+    "answer_text": "綜合所得稅。",
+    "original_answer": "綜合所得稅。",
+    "page": 16
+  },
+  {
+    "number": 116,
+    "category": "財稅金融類",
+    "question": "申報年度綜合所得稅的期間是什麼時候？",
+    "options": [
+      "次年2月15日至3月15日。",
+      "次年3月1日至3月31日。",
+      "次年5月1日至5月31日。"
+    ],
+    "answer_index": 2,
+    "answer_text": "次年5月1日至5月31日。",
+    "original_answer": "次年的5月1日至5月31日。",
+    "page": 17
+  },
+  {
+    "number": 117,
+    "category": "財稅金融類",
+    "question": "以下哪個不是申報綜合所得稅的途徑？",
+    "options": [
+      "向戶籍地的國稅局所屬分局、稽徵所申報。",
+      "向居留地的移民署服務站申報。",
+      "網站申報。"
+    ],
+    "answer_index": 1,
+    "answer_text": "向居留地的移民署服務站申報。",
+    "original_answer": "向居留地的移民署服務站申報。",
+    "page": 17
+  },
+  {
+    "number": 118,
+    "category": "財稅金融類",
+    "question": "為了避免商店逃、漏稅，在買東西之後，記得要向店家索取什麼？",
+    "options": [
+      "統一發票。",
+      "公益彩券。",
+      "紅利積點券。"
+    ],
+    "answer_index": 0,
+    "answer_text": "統一發票。",
+    "original_answer": "統一發票。",
+    "page": 17
+  },
+  {
+    "number": 119,
+    "category": "財稅金融類",
+    "question": "支付房東的房租，可以申報哪一種租稅的扣除額？",
+    "options": [
+      "贈與稅。",
+      "娛樂稅。",
+      "綜合所得稅。"
+    ],
+    "answer_index": 2,
+    "answer_text": "綜合所得稅。",
+    "original_answer": "綜合所得稅。",
+    "page": 17
+  },
+  {
+    "number": 120,
+    "category": "財稅金融類",
+    "question": "你開店做生意賺的錢，每年結算申報時繳納哪一種稅？",
+    "options": [
+      "營利事業所得稅。",
+      "印花稅。",
+      "土地稅。"
+    ],
+    "answer_index": 0,
+    "answer_text": "營利事業所得稅。",
+    "original_answer": "營利事業所得稅。",
+    "page": 17
+  },
+  {
+    "number": 121,
+    "category": "財稅金融類",
+    "question": "贈與給下列哪一類親屬的財產，不論金額是多少，都可以免被課徵贈與稅？",
+    "options": [
+      "父母。",
+      "子女。",
+      "兄弟姊妹。",
+      "配偶。"
+    ],
+    "answer_index": 3,
+    "answer_text": "配偶。",
+    "original_answer": "配偶。",
+    "page": 17
+  },
+  {
+    "number": 122,
+    "category": "財稅金融類",
+    "question": "下列何種情形，外國人無法向國內銀行開設存款帳戶？",
+    "options": [
+      "持居留證者應再徵提其他具辨識力之身分證明文件。",
+      "未持有居留證者，應徵提合法入境簽證(或戳記)之護照及中華民國統一證號基資表。",
+      "僅持有外國護照者。"
+    ],
+    "answer_index": 2,
+    "answer_text": "僅持有外國護照者。",
+    "original_answer": "僅持有外國護照者。",
+    "page": 17
+  },
+  {
+    "number": 123,
+    "category": "兵役類",
+    "question": "未滿36歲歸化我國國籍的男子，是不是有服兵役（當兵）的義務？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 18
+  },
+  {
+    "number": 124,
+    "category": "兵役類",
+    "question": "歸化我國國籍的役齡（19歲至36歲）男子，自初設戶籍登記之次日起，屆滿幾年就要服兵役？",
+    "options": [
+      "1年。",
+      "2年。",
+      "3年。"
+    ],
+    "answer_index": 0,
+    "answer_text": "1年。",
+    "original_answer": "1年。",
+    "page": 18
+  },
+  {
+    "number": 125,
+    "category": "兵役類",
+    "question": "我國女子有沒有服兵役的義務？",
+    "options": [
+      "有。",
+      "沒有。"
+    ],
+    "answer_index": 1,
+    "answer_text": "沒有。",
+    "original_answer": "沒有。",
+    "page": 18
+  },
+  {
+    "number": 126,
+    "category": "兵役類",
+    "question": "歸化我國國籍之役齡男子，自初設戶籍之翌日起至屆滿1年前，如需出境應向哪個機關申請核准？",
+    "options": [
+      "內政部役政署。",
+      "內政部移民署。",
+      "內政部戶政司。"
+    ],
+    "answer_index": 1,
+    "answer_text": "內政部移民署。",
+    "original_answer": "內政部移民署。",
+    "page": 18
+  },
+  {
+    "number": 127,
+    "category": "社會福利類",
+    "question": "國民年金保險加保對象為中華民國國民，在國內設有戶籍，其年齡限制是幾歲？",
+    "options": [
+      "20歲~60歲。",
+      "25歲~60歲。",
+      "25歲~65歲。"
+    ],
+    "answer_index": 2,
+    "answer_text": "25歲~65歲。",
+    "original_answer": "25歲~65歲。",
+    "page": 18
+  },
+  {
+    "number": 128,
+    "category": "社會福利類",
+    "question": "國民年金保險是由哪一個機關辦理？",
+    "options": [
+      "衛生福利部中央健康保險署。",
+      "勞動部勞工保險局。",
+      "臺灣各家保險公司。"
+    ],
+    "answer_index": 1,
+    "answer_text": "勞動部勞工保險局。",
+    "original_answer": "勞動部勞工保險局。",
+    "page": 18
+  },
+  {
+    "number": 129,
+    "category": "社會福利類",
+    "question": "如果家人不幸因為颱風、水災或土石流災害死亡，要向哪個機關申請災害救助?",
+    "options": [
+      "災害發生地的衛生所。",
+      "災害發生地的戶政事務所。",
+      "災害發生地的鄉（鎮、市、區）公所。"
+    ],
+    "answer_index": 2,
+    "answer_text": "災害發生地的鄉（鎮、市、區）公所。",
+    "original_answer": "災害發生地的鄉（鎮、市、區）公所。",
+    "page": 18
+  },
+  {
+    "number": 130,
+    "category": "社會福利類",
+    "question": "低收入戶可以向哪個機關申請生活扶助？",
+    "options": [
+      "戶籍所在地的警察局。",
+      "戶籍所在地的戶政事務所。",
+      "戶籍所在地的鄉（鎮、市、區）公所。"
+    ],
+    "answer_index": 2,
+    "answer_text": "戶籍所在地的鄉（鎮、市、區）公所。",
+    "original_answer": "戶籍所在地的鄉（鎮、市、區）公所。",
+    "page": 19
+  },
+  {
+    "number": 131,
+    "category": "社會福利類",
+    "question": "低收入戶的認定，可以向哪個機關提出申請？",
+    "options": [
+      "戶籍所在地的警察局。",
+      "戶籍所在地的戶政事務所。",
+      "戶籍所在地的鄉（鎮、市、區）公所。"
+    ],
+    "answer_index": 2,
+    "answer_text": "戶籍所在地的鄉（鎮、市、區）公所。",
+    "original_answer": "戶籍所在地的鄉（鎮、市、區）公所。",
+    "page": 19
+  },
+  {
+    "number": 132,
+    "category": "社會福利類",
+    "question": "如果生活發生緊急事故或意外事件，造成家庭經濟陷於困境時，可以向哪個機關提出急難救助申請？",
+    "options": [
+      "警察局。",
+      "鄉（鎮、市、區）公所。",
+      "戶政事務所。"
+    ],
+    "answer_index": 1,
+    "answer_text": "鄉（鎮、市、區）公所。",
+    "original_answer": "鄉（鎮、市、區）公所。",
+    "page": 19
+  },
+  {
+    "number": 133,
+    "category": "社會福利類",
+    "question": "如果已參加勞工保險是否可以同時參加國民年金？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 19
+  },
+  {
+    "number": 134,
+    "category": "社會福利類",
+    "question": "農保的投保單位是哪個單位？",
+    "options": [
+      "漁會。",
+      "農會。",
+      "鄉（鎮、市、區）公所。"
+    ],
+    "answer_index": 1,
+    "answer_text": "農會。",
+    "original_answer": "農會。",
+    "page": 19
+  },
+  {
+    "number": 135,
+    "category": "社會福利類",
+    "question": "身心障礙者參加社會保險（如：健保），政府是否有補助其自付部分保險費？",
+    "options": [
+      "有。",
+      "沒有。"
+    ],
+    "answer_index": 0,
+    "answer_text": "有。",
+    "original_answer": "有。",
+    "page": 19
+  },
+  {
+    "number": 136,
+    "category": "社會福利類",
+    "question": "出版品、電腦軟體、電腦網路應予分級，兒童及少年可以觀看的是哪一級？",
+    "options": [
+      "限制級。",
+      "普遍級。",
+      "成人級。",
+      "沒有限制。"
+    ],
+    "answer_index": 1,
+    "answer_text": "普遍級。",
+    "original_answer": "普遍級。",
+    "page": 19
+  },
+  {
+    "number": 137,
+    "category": "社會福利類",
+    "question": "發展遲緩兒童應於幾歲以前接受早期療育較能改善其發展？",
+    "options": [
+      "3歲。",
+      "10歲。",
+      "15歲。"
+    ],
+    "answer_index": 0,
+    "answer_text": "3歲。",
+    "original_answer": "3歲。",
+    "page": 20
+  },
+  {
+    "number": 138,
+    "category": "社會福利類",
+    "question": "為發現孩子是否有疑似發展遲緩，使其提早接受早期療育，下列何者作法錯誤?",
+    "options": [
+      "醫院或診所之兒童預防保健服務檢查。",
+      "衛生所及幼兒園之健康檢查。",
+      "參加政府或民間福利機構團體辦理之篩檢活動。",
+      "去教會祈禱或宮廟求神問卜。"
+    ],
+    "answer_index": 3,
+    "answer_text": "去教會祈禱或宮廟求神問卜。",
+    "original_answer": "去教會祈禱或宮廟求神問卜。",
+    "page": 20
+  },
+  {
+    "number": 139,
+    "category": "社會福利類",
+    "question": "發現兒童及少年受到虐待，可以打哪支電話幫助他們？",
+    "options": [
+      "166。",
+      "113。",
+      "104。",
+      "105。"
+    ],
+    "answer_index": 1,
+    "answer_text": "113。",
+    "original_answer": "113。",
+    "page": 20
+  },
+  {
+    "number": 140,
+    "category": "社會福利類",
+    "question": "如果農民因為颱風、水災或土石流災害而造成農作損失要向哪個機關申請災害補助？",
+    "options": [
+      "戶籍所在地之戶政事務所。",
+      "戶籍所在地之鄉（鎮、市、區）公所。",
+      "戶籍所在地之衛生所。"
+    ],
+    "answer_index": 1,
+    "answer_text": "戶籍所在地之鄉（鎮、市、區）公所。",
+    "original_answer": "戶籍所在地之鄉（鎮、市、區）公所。",
+    "page": 20
+  },
+  {
+    "number": 141,
+    "category": "社會福利類",
+    "question": "加入農會成為會員是那個單位審查？",
+    "options": [
+      "農會。",
+      "鄉鎮區公所。",
+      "農田水利會。"
+    ],
+    "answer_index": 0,
+    "answer_text": "農會。",
+    "original_answer": "農會。",
+    "page": 20
+  },
+  {
+    "number": 142,
+    "category": "社會福利類",
+    "question": "如果已參加農民健康保險，農暇時可否再參加勞工保險？",
+    "options": [
+      "可以，無條件重複加保。",
+      "可以，但每年度以參加勞工保險累計180日為限。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "可以，但每年度以參加勞工保險累計180日為限。",
+    "original_answer": "可以，但每年度以參加勞工保險累計180日為限。",
+    "page": 20
+  },
+  {
+    "number": 143,
+    "category": "社會福利類",
+    "question": "什麼地方可以提供年滿40歲以上新住民接受成人預防保健服務?",
+    "options": [
+      "戶政事務所。",
+      "區公所。",
+      "全國各地衛生所或特約醫事服務機構。"
+    ],
+    "answer_index": 2,
+    "answer_text": "全國各地衛生所或特約醫事服務機構。",
+    "original_answer": "全國各地衛生所或特約醫事服務機構。",
+    "page": 20
+  },
+  {
+    "number": 144,
+    "category": "社會福利類",
+    "question": "兒童於中華民國完成出生登記或初設戶籍登記後，應要向那一個機關申請育兒津貼?",
+    "options": [
+      "衛生福利部。",
+      "內政部移民署。",
+      "兒童戶籍所在地的鄉（鎮、市、區）公所。"
+    ],
+    "answer_index": 2,
+    "answer_text": "兒童戶籍所在地的鄉（鎮、市、區）公所。",
+    "original_answer": "兒童戶籍所在地的鄉（鎮、市、區）公所。",
+    "page": 21
+  },
+  {
+    "number": 145,
+    "category": "家庭暴力防治類",
+    "question": "有家庭暴力事件發生時，誰不可以提出聲請保護令？",
+    "options": [
+      "被害人。",
+      "檢察官、警察機關。",
+      "各直轄市、縣（市）主管機關。",
+      "加害人。"
+    ],
+    "answer_index": 3,
+    "answer_text": "加害人。",
+    "original_answer": "加害人。",
+    "page": 21
+  },
+  {
+    "number": 146,
+    "category": "家庭暴力防治類",
+    "question": "有家庭暴力事件發生時，可以向法院聲請什麼？",
+    "options": [
+      "保護令。",
+      "訴訟狀。"
+    ],
+    "answer_index": 0,
+    "answer_text": "保護令。",
+    "original_answer": "保護令。",
+    "page": 21
+  },
+  {
+    "number": 147,
+    "category": "家庭暴力防治類",
+    "question": "有家庭暴力事件發生時，可以向哪個機關聲請保護令？",
+    "options": [
+      "衛生所。",
+      "區公所。",
+      "法院。",
+      "警察局。"
+    ],
+    "answer_index": 2,
+    "answer_text": "法院。",
+    "original_answer": "法院。",
+    "page": 21
+  },
+  {
+    "number": 148,
+    "category": "家庭暴力防治類",
+    "question": "如果你遭受到家庭暴力或性侵害時，可以撥打哪支專線電話求助？",
+    "options": [
+      "「113」婦幼保護專線。",
+      "「1990」外來人士在臺生活諮詢服務熱線。",
+      "「1950」全國消費者服務專線。"
+    ],
+    "answer_index": 0,
+    "answer_text": "「113」婦幼保護專線。",
+    "original_answer": "「113」婦幼保護專線。",
+    "page": 21
+  },
+  {
+    "number": 149,
+    "category": "家庭暴力防治類",
+    "question": "如果希望了解在臺灣生活需求及適應方面的相關訊息（例如居留、工作、教育文化、交通、健保、福利等），可以撥打哪支多國語言服務的專線電話？",
+    "options": [
+      "「113」保護專線。",
+      "「1990」外來人士在臺生活諮詢服務熱線。",
+      "「119」救護專線。"
+    ],
+    "answer_index": 1,
+    "answer_text": "「1990」外來人士在臺生活諮詢服務熱線。",
+    "original_answer": "「1990」外來人士在臺生活諮詢服務熱線。",
+    "page": 21
+  },
+  {
+    "number": 150,
+    "category": "地政類",
+    "question": "要申請土地建物登記謄本或是地價謄本等證明，可以向哪一個機關申請﹖",
+    "options": [
+      "戶政事務所。",
+      "地政事務所。",
+      "衛生所。"
+    ],
+    "answer_index": 1,
+    "answer_text": "地政事務所。",
+    "original_answer": "地政事務所。",
+    "page": 22
+  },
+  {
+    "number": 151,
+    "category": "地政類",
+    "question": "土地買賣簽約後，應在幾個月內到地政事務所辦理產權移轉登記，以免逾期受罰？",
+    "options": [
+      "1個月內。",
+      "2個月內。",
+      "3個月內。"
+    ],
+    "answer_index": 0,
+    "answer_text": "1個月內。",
+    "original_answer": "1個月內。",
+    "page": 22
+  },
+  {
+    "number": 152,
+    "category": "地政類",
+    "question": "被繼承人死亡，繼承人應於被繼承人死亡之日起幾個月內到地政事務所辦理繼承登記，以免逾期受罰？",
+    "options": [
+      "6個月內。",
+      "9個月內。",
+      "12個月內。"
+    ],
+    "answer_index": 0,
+    "answer_text": "6個月內。",
+    "original_answer": "6個月內。",
+    "page": 22
+  },
+  {
+    "number": 153,
+    "category": "全民健保及醫療類",
+    "question": "外籍人士領有居留證明文件且無工作者，自在臺連續居留滿多久起，應參加全民健康保險？",
+    "options": [
+      "4個月起。",
+      "6個月起。",
+      "7個月起。"
+    ],
+    "answer_index": 1,
+    "answer_text": "6個月起。",
+    "original_answer": "6個月起。",
+    "page": 22
+  },
+  {
+    "number": 154,
+    "category": "全民健保及醫療類",
+    "question": "外籍人士無工作，又不符合以眷屬身分參加全民健康保險者，可以到哪裡加保？",
+    "options": [
+      "居留地的鄉、鎮、市、區公所。",
+      "居留地的戶政事務所。",
+      "居留地的衛生所。"
+    ],
+    "answer_index": 0,
+    "answer_text": "居留地的鄉、鎮、市、區公所。",
+    "original_answer": "居留地的鄉、鎮、市、區公所。",
+    "page": 22
+  },
+  {
+    "number": 155,
+    "category": "全民健保及醫療類",
+    "question": "國民符合參加全民健康保險的資格，是不是一定要參加全民健康保險？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 22
+  },
+  {
+    "number": 156,
+    "category": "全民健保及醫療類",
+    "question": "你參加全民健康保險後，在國外緊急就醫，回國後，何者非申請退還醫療費用的條件？",
+    "options": [
+      "在治療或出院當日起6個月內提出證明文件。",
+      "向國內醫院申請複檢。",
+      "向衛生福利部中央健康保險署申請。"
+    ],
+    "answer_index": 1,
+    "answer_text": "向國內醫院申請複檢。",
+    "original_answer": "向國內醫院申請複檢。",
+    "page": 22
+  },
+  {
+    "number": 157,
+    "category": "全民健保及醫療類",
+    "question": "如果你是屬於健保重大傷病就醫時，提憑重大傷病證明卡是不是因上開證明所載傷病之相關治療就醫免部分負擔費用？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 23
+  },
+  {
+    "number": 158,
+    "category": "全民健保及醫療類",
+    "question": "要詢問有關全民健康保險的問題，應向哪個機關詢問？",
+    "options": [
+      "戶政事務所。",
+      "衛生福利部中央健康保險署。",
+      "社會福利機關。"
+    ],
+    "answer_index": 1,
+    "answer_text": "衛生福利部中央健康保險署。",
+    "original_answer": "衛生福利部中央健康保險署。",
+    "page": 23
+  },
+  {
+    "number": 159,
+    "category": "全民健保及醫療類",
+    "question": "到醫療院所看病的時候，是不是記得要帶健保卡？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 23
+  },
+  {
+    "number": 160,
+    "category": "全民健保及醫療類",
+    "question": "生病時應該先到診所，經由醫師診斷，如有需要再進一步轉診至大型醫院就診，對不對？",
+    "options": [
+      "對。",
+      "不對。"
+    ],
+    "answer_index": 0,
+    "answer_text": "對。",
+    "original_answer": "對。",
+    "page": 23
+  },
+  {
+    "number": 161,
+    "category": "全民健保及醫療類",
+    "question": "下列哪個機關可以提供各種健康服務及諮詢？",
+    "options": [
+      "戶政事務所。",
+      "區公所。",
+      "衛生所。"
+    ],
+    "answer_index": 2,
+    "answer_text": "衛生所。",
+    "original_answer": "衛生所。",
+    "page": 23
+  },
+  {
+    "number": 162,
+    "category": "全民健保及醫療類",
+    "question": "幼兒可以到哪裡接種政府提供的疫苗（打預防針）或身體檢查？",
+    "options": [
+      "里鄰長辦公室。",
+      "區公所。",
+      "全國各地衛生所或預防接種合約醫院診所。"
+    ],
+    "answer_index": 2,
+    "answer_text": "全國各地衛生所或預防接種合約醫院診所。",
+    "original_answer": "全國各地衛生所或預防接種合約醫院診所。",
+    "page": 23
+  },
+  {
+    "number": 163,
+    "category": "全民健保及醫療類",
+    "question": "預防腸病毒的最好方法是什麼？",
+    "options": [
+      "常洗手。",
+      "多運動。",
+      "睡眠充足。"
+    ],
+    "answer_index": 0,
+    "answer_text": "常洗手。",
+    "original_answer": "常洗手。",
+    "page": 23
+  },
+  {
+    "number": 164,
+    "category": "全民健保及醫療類",
+    "question": "未滿18歲的人可不可以去商店買菸酒？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 24
+  },
+  {
+    "number": 165,
+    "category": "就業類",
+    "question": "取得外僑居留證或外僑永久居留證的外籍配偶，如果想要工作，需不需要申請工作許可？",
+    "options": [
+      "需要。",
+      "不需要。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不需要。",
+    "original_answer": "不需要。",
+    "page": 24
+  },
+  {
+    "number": 166,
+    "category": "就業類",
+    "question": "外籍配偶想要找工作，如果雇主因為他（她）沒有國民身分證就拒絕僱用，可以向哪個單位求助？",
+    "options": [
+      "戶政事務所。",
+      "各直轄市、縣（市）政府勞工局或社會局（處）等勞工主管單位。",
+      "衛生所。"
+    ],
+    "answer_index": 1,
+    "answer_text": "各直轄市、縣（市）政府勞工局或社會局（處）等勞工主管單位。",
+    "original_answer": "各直轄市、縣（市）政府勞工局或社會局（處）等勞工主管單位。",
+    "page": 24
+  },
+  {
+    "number": 167,
+    "category": "就業類",
+    "question": "哪種方式無法協助外籍配偶找工作？",
+    "options": [
+      "向公立就業中心或就業服務站詢問。",
+      "撥打求職專線：0800-777-888。",
+      "台灣就業通。",
+      "到警察局去詢問。"
+    ],
+    "answer_index": 3,
+    "answer_text": "到警察局去詢問。",
+    "original_answer": "到警察局去詢問。",
+    "page": 24
+  },
+  {
+    "number": 168,
+    "category": "就業類",
+    "question": "下列哪個單位無法提供外籍配偶媒合工作？",
+    "options": [
+      "公立就業中心或就業服務站提供就業諮詢。",
+      "公立就業中心或就業服務站提供就業促進研習活動。",
+      "各直轄市、縣（市）政府的勞工局或社會局（處）等勞工主管單位提供就業諮詢、促進研習活動。",
+      "戶政事務所。"
+    ],
+    "answer_index": 3,
+    "answer_text": "戶政事務所。",
+    "original_answer": "戶政事務所。",
+    "page": 24
+  },
+  {
+    "number": 169,
+    "category": "就業類",
+    "question": "雇主僱用外籍人士時，可以收取保證金或扣留證件嗎？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 24
+  },
+  {
+    "number": 170,
+    "category": "就業類",
+    "question": "公司行號僱用外籍人士及本國人之外籍配偶時，是否應該要為他們投保勞工保險、勞工職業災害保險及全民健康保險？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 24
+  },
+  {
+    "number": 171,
+    "category": "就業類",
+    "question": "勞工求職時遭遇詐騙的申訴管道為何？",
+    "options": [
+      "向各直轄市、縣（市）政府的勞工局（處）或社會處等勞工行政主管單位申訴。",
+      "向各直轄市、縣（市）政府教育局（處）申訴。",
+      "向各直轄市、縣(市)政府民政局（處）申訴。"
+    ],
+    "answer_index": 0,
+    "answer_text": "向各直轄市、縣（市）政府的勞工局（處）或社會處等勞工行政主管單位申訴。",
+    "original_answer": "向各直轄市、縣（市）政府的勞工局（處）或社會處等勞工行政主管單位申訴。",
+    "page": 25
+  },
+  {
+    "number": 172,
+    "category": "就業類",
+    "question": "哪些機關（單位）並未開立職業訓練課程？",
+    "options": [
+      "勞動力發展署所屬分署。",
+      "縣（市）政府勞工局或社會局（處）等勞工主管單位。",
+      "內政部移民署。"
+    ],
+    "answer_index": 2,
+    "answer_text": "內政部移民署。",
+    "original_answer": "內政部移民署。",
+    "page": 25
+  },
+  {
+    "number": 173,
+    "category": "就業類",
+    "question": "勞工及雇主間所訂立之口頭或書面勞動契約有變更的時候，需要得到誰的同意？",
+    "options": [
+      "勞工一方。",
+      "雇主一方。",
+      "勞雇雙方。"
+    ],
+    "answer_index": 2,
+    "answer_text": "勞雇雙方。",
+    "original_answer": "勞雇雙方。",
+    "page": 25
+  },
+  {
+    "number": 174,
+    "category": "就業類",
+    "question": "若勞工與雇主有所爭議時，可向哪一個機關申請協助調解？",
+    "options": [
+      "法院。",
+      "警察局。",
+      "工作地的勞工局或社會局（處）等勞工主管單位。"
+    ],
+    "answer_index": 2,
+    "answer_text": "工作地的勞工局或社會局（處）等勞工主管單位。",
+    "original_answer": "工作地的勞工局或社會局（處）等勞工主管單位。",
+    "page": 25
+  },
+  {
+    "number": 175,
+    "category": "就業類",
+    "question": "適用勞動基準法之職場，雇主必須為勞工提繳每月工資至少百分之幾以上的退休金？",
+    "options": [
+      "5﹪。",
+      "6﹪。",
+      "7﹪。"
+    ],
+    "answer_index": 1,
+    "answer_text": "6﹪。",
+    "original_answer": "6﹪。",
+    "page": 25
+  },
+  {
+    "number": 176,
+    "category": "就業類",
+    "question": "目前在國內適用勞動基準法勞工，是否有基本工資之保障？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 25
+  },
+  {
+    "number": 177,
+    "category": "就業類",
+    "question": "老闆對於求職的人或是員工有就業歧視的情形，可以去哪裡申訴？",
+    "options": [
+      "事業單位（如：公司、工廠等）所在地的勞工局或社會局（處）等勞工主管單位。",
+      "直轄市、縣（市）政府民政業務主管機關。",
+      "直轄市、縣（市）政府交通業務主管機關。"
+    ],
+    "answer_index": 0,
+    "answer_text": "事業單位（如：公司、工廠等）所在地的勞工局或社會局（處）等勞工主管單位。",
+    "original_answer": "事業單位（如：公司、工廠等）所在地的勞工局或社會局（處）等勞工主管單位。",
+    "page": 25
+  },
+  {
+    "number": 178,
+    "category": "就業類",
+    "question": "如果你想要接受職業訓練，可以向哪個機關詢問相關資訊？",
+    "options": [
+      "行政院衛生福利部或各直轄市、縣（市）政府的衛生局。",
+      "行政院環境保護署或各直轄市、縣（市）政府的環保局。",
+      "勞動部或各直轄市、縣（市）政府的勞工局或社會局（處）等勞工主管單位。"
+    ],
+    "answer_index": 2,
+    "answer_text": "勞動部或各直轄市、縣（市）政府的勞工局或社會局（處）等勞工主管單位。",
+    "original_answer": "勞動部或各直轄市、縣（市）政府的勞工局或社會局（處）等勞工主管單位。",
+    "page": 26
+  },
+  {
+    "number": 179,
+    "category": "就業類",
+    "question": "哪個機關無法免費提供國民求職登記服務、就業諮詢服務？",
+    "options": [
+      "公立就業中心、就業服務站或就業服務台。",
+      "各直轄市、縣（市）政府的勞工局或社會局（處）等勞工主管單位所設置之就業服務據點。",
+      "中央健康保險署。"
+    ],
+    "answer_index": 2,
+    "answer_text": "中央健康保險署。",
+    "original_answer": "中央健康保險署。",
+    "page": 26
+  },
+  {
+    "number": 180,
+    "category": "就業類",
+    "question": "取得居留證的外籍配偶，報名參加技能檢定，如果有疑義時，可向哪個單位詢問？",
+    "options": [
+      "直轄市或縣(市)政府勞工局。",
+      "勞動力發展署技能檢定中心。",
+      "勞工保險局。"
+    ],
+    "answer_index": 1,
+    "answer_text": "勞動力發展署技能檢定中心。",
+    "original_answer": "勞動力發展署技能檢定中心。",
+    "page": 26
+  },
+  {
+    "number": 181,
+    "category": "就業類",
+    "question": "如果有勞工法令諮詢需求或有勞資爭議情形想申訴時，可以撥打哪支電話？",
+    "options": [
+      "110。",
+      "1955。",
+      "119。"
+    ],
+    "answer_index": 1,
+    "answer_text": "1955。",
+    "original_answer": "1955。",
+    "page": 26
+  },
+  {
+    "number": 182,
+    "category": "交通安全類",
+    "question": "機車的前座駕駛人或後座被載的乘客，沒有戴上安全帽的話，駕駛人會被處罰多少元？",
+    "options": [
+      "300元",
+      "500元。",
+      "700元。"
+    ],
+    "answer_index": 1,
+    "answer_text": "500元。",
+    "original_answer": "500元。",
+    "page": 26
+  },
+  {
+    "number": 183,
+    "category": "交通安全類",
+    "question": "依規定需強制投保「強制汽車責任保險」之車輛為哪些？",
+    "options": [
+      "腳踏自行車。",
+      "微型電動二輪車、機車及汽車。",
+      "三輪腳踏車。"
+    ],
+    "answer_index": 1,
+    "answer_text": "微型電動二輪車、機車及汽車。",
+    "original_answer": "微型電動二輪車、機車及汽車。",
+    "page": 26
+  },
+  {
+    "number": 184,
+    "category": "交通安全類",
+    "question": "考領普通（自用）小型車駕駛執照、輕型或普通重型機車駕駛執照，須年滿幾歲？",
+    "options": [
+      "18歲。",
+      "19歲。",
+      "20歲。"
+    ],
+    "answer_index": 0,
+    "answer_text": "18歲。",
+    "original_answer": "18歲。",
+    "page": 27
+  },
+  {
+    "number": 185,
+    "category": "交通安全類",
+    "question": "託人代考駕照者，報考人除了會被取消考試資格外，幾年內不能再行報考駕照？",
+    "options": [
+      "3年。",
+      "4年。",
+      "5年。"
+    ],
+    "answer_index": 2,
+    "answer_text": "5年。",
+    "original_answer": "5年。",
+    "page": 27
+  },
+  {
+    "number": 186,
+    "category": "交通安全類",
+    "question": "汽車行駛於道路上，其駕駛人、前座或小型車後座乘客未依規定繫安全帶者，駕駛人會不會受到處罰？",
+    "options": [
+      "會。",
+      "不會"
+    ],
+    "answer_index": 0,
+    "answer_text": "會。",
+    "original_answer": "會。",
+    "page": 27
+  },
+  {
+    "number": 187,
+    "category": "交通安全類",
+    "question": "慢速車及大型車行駛高速公路時，應該行駛在哪個車道？",
+    "options": [
+      "內側車道。",
+      "外側車道。"
+    ],
+    "answer_index": 1,
+    "answer_text": "外側車道。",
+    "original_answer": "外側車道。",
+    "page": 27
+  },
+  {
+    "number": 188,
+    "category": "交通安全類",
+    "question": "可不可以利用路肩超車？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 27
+  },
+  {
+    "number": 189,
+    "category": "交通安全類",
+    "question": "交通號誌燈顯示紅燈時，可不可以因為沒有來車，就闖越紅燈自行通過馬路？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 27
+  },
+  {
+    "number": 190,
+    "category": "交通安全類",
+    "question": "搭飛機是否可以隨身攜帶指甲刀或瑞士刀？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 27
+  },
+  {
+    "number": 191,
+    "category": "交通安全類",
+    "question": "搭乘我國國內線飛機應經過安全檢查？",
+    "options": [
+      "是。",
+      "不是。"
+    ],
+    "answer_index": 0,
+    "answer_text": "是。",
+    "original_answer": "是。",
+    "page": 27
+  },
+  {
+    "number": 192,
+    "category": "交通安全類",
+    "question": "搭乘我國國內線飛機，於飛行途中是否可以使用行動電話？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 28
+  },
+  {
+    "number": 193,
+    "category": "交通安全類",
+    "question": "飛機上的緊急逃生艙門（EmergencyExit）是否可以任意開啟？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 28
+  },
+  {
+    "number": 194,
+    "category": "交通安全類",
+    "question": "飛機的駕駛艙好像很有趣，我可以要求機長或是空服員讓我進去參觀?",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 28
+  },
+  {
+    "number": 195,
+    "category": "交通安全類",
+    "question": "以下哪些物品可隨身攜帶上飛機？",
+    "options": [
+      "液體、膠狀（如乳液）及噴霧類物品容器100毫升以上。",
+      "高爾夫球桿、撞球桿、釣魚竿。",
+      "折疊刀、菜刀。",
+      "超過100毫升的旅程必需藥物（如糖尿病藥物）。"
+    ],
+    "answer_index": 3,
+    "answer_text": "超過100毫升的旅程必需藥物（如糖尿病藥物）。",
+    "original_answer": "超過100毫升的旅程必需藥物（如糖尿病藥物）。",
+    "page": 28
+  },
+  {
+    "number": 196,
+    "category": "交通安全類",
+    "question": "喝酒可否騎乘電動機車？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 28
+  },
+  {
+    "number": 197,
+    "category": "交通安全類",
+    "question": "喝酒可否騎乘微型電動二輪車？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 28
+  },
+  {
+    "number": 198,
+    "category": "交通安全類",
+    "question": "騎乘微型電動二輪車時，以下事項何者有誤？",
+    "options": [
+      "不可酒駕。",
+      "不可載人。",
+      "可以在快速道路上騎乘。",
+      "需要配戴安全帽。"
+    ],
+    "answer_index": 2,
+    "answer_text": "可以在快速道路上騎乘。",
+    "original_answer": "可以在快速道路上騎乘。",
+    "page": 28
+  },
+  {
+    "number": 199,
+    "category": "交通安全類",
+    "question": "幾歲的孩童，乘坐小客車時不需要使用兒童安全座椅？",
+    "options": [
+      "3歲。",
+      "滿月的新生兒。",
+      "7歲。"
+    ],
+    "answer_index": 2,
+    "answer_text": "7歲。",
+    "original_answer": "7歲。",
+    "page": 28
+  },
+  {
+    "number": 200,
+    "category": "交通安全類",
+    "question": "汽車行駛於高速公路或快速道路上，下列行為何者正確？",
+    "options": [
+      "迴轉。",
+      "倒車。",
+      "逆向行駛。",
+      "遇車輛故障時，將車輛逐漸滑離車道停在路肩上。"
+    ],
+    "answer_index": 3,
+    "answer_text": "遇車輛故障時，將車輛逐漸滑離車道停在路肩上。",
+    "original_answer": "遇車輛故障時，將車輛逐漸滑離車道停在路肩上。",
+    "page": 29
+  },
+  {
+    "number": 201,
+    "category": "交通安全類",
+    "question": "飲酒後可以開車嗎？",
+    "options": [
+      "可以。",
+      "不可以。",
+      "慢慢開可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 29
+  },
+  {
+    "number": 202,
+    "category": "交通安全類",
+    "question": "機車後座最多能附載多少人？",
+    "options": [
+      "1人",
+      "2人",
+      "沒有限制，擠得下就可以。"
+    ],
+    "answer_index": 0,
+    "answer_text": "1人",
+    "original_answer": "1人。",
+    "page": 29
+  },
+  {
+    "number": 203,
+    "category": "交通安全類",
+    "question": "下列何者不得行駛及進入高速公路或快速道路？",
+    "options": [
+      "普通機車。",
+      "遊覽車。",
+      "砂石車。"
+    ],
+    "answer_index": 0,
+    "answer_text": "普通機車。",
+    "original_answer": "普通機車。",
+    "page": 29
+  },
+  {
+    "number": 204,
+    "category": "環境保護類",
+    "question": "機車出廠滿5年，每年應實施幾次排氣定期檢驗？",
+    "options": [
+      "1次。",
+      "2次。",
+      "3次。"
+    ],
+    "answer_index": 0,
+    "answer_text": "1次。",
+    "original_answer": "1次。",
+    "page": 29
+  },
+  {
+    "number": 205,
+    "category": "環境保護類",
+    "question": "新出廠機車在幾年內，可以免接受排氣定期檢驗？",
+    "options": [
+      "1年。",
+      "2年。",
+      "5年。"
+    ],
+    "answer_index": 2,
+    "answer_text": "5年。",
+    "original_answer": "5年。",
+    "page": 29
+  },
+  {
+    "number": 206,
+    "category": "環境保護類",
+    "question": "家中的廢棄物，哪一類不可以直接丟進垃圾車？",
+    "options": [
+      "資源類。",
+      "廚餘類。",
+      "垃圾類。",
+      "大型傢俱類。"
+    ],
+    "answer_index": 3,
+    "answer_text": "大型傢俱類。",
+    "original_answer": "大型傢俱類。",
+    "page": 29
+  },
+  {
+    "number": 207,
+    "category": "環境保護類",
+    "question": "清除室外的積水容器，可以防治傳染何種疾病？",
+    "options": [
+      "腸病毒。",
+      "肺炎。",
+      "登革熱。"
+    ],
+    "answer_index": 2,
+    "answer_text": "登革熱。",
+    "original_answer": "登革熱。",
+    "page": 30
+  },
+  {
+    "number": 208,
+    "category": "環境保護類",
+    "question": "發現有人或工廠排放廢水、製造噪音時，可以向什麼機關陳情或檢舉？",
+    "options": [
+      "警察局。",
+      "衛生所。",
+      "環境保護局。"
+    ],
+    "answer_index": 2,
+    "answer_text": "環境保護局。",
+    "original_answer": "環境保護局。",
+    "page": 30
+  },
+  {
+    "number": 209,
+    "category": "環境保護類",
+    "question": "容器或物品標有下列何種標誌，代表可回收再利用，丟棄時應分類在「資源」類？",
+    "options": [
+      "（2）",
+      "（4）"
+    ],
+    "answer_index": 0,
+    "answer_text": "（2）",
+    "original_answer": "。",
+    "page": 30
+  },
+  {
+    "number": 210,
+    "category": "環境保護類",
+    "question": "節能減碳十大無悔措施，其中冷氣控溫不外洩，冷氣應控溫於幾度？",
+    "options": [
+      "20℃～22℃。",
+      "23℃～25℃。",
+      "26℃～28℃。"
+    ],
+    "answer_index": 2,
+    "answer_text": "26℃～28℃。",
+    "original_answer": "26℃～28℃。",
+    "page": 30
+  },
+  {
+    "number": 211,
+    "category": "環境保護類",
+    "question": "當民眾因環境污染事件引發抗爭時，是否可循公害糾紛處理程序申請當地政府進行調處？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 0,
+    "answer_text": "可以。",
+    "original_answer": "可以。",
+    "page": 30
+  },
+  {
+    "number": 212,
+    "category": "環境保護類",
+    "question": "下列何者為不可資源回收項目？",
+    "options": [
+      "電池。",
+      "紙便當盒。",
+      "舊衣服。",
+      "絨毛玩具。"
+    ],
+    "answer_index": 3,
+    "answer_text": "絨毛玩具。",
+    "original_answer": "絨毛玩具。",
+    "page": 30
+  },
+  {
+    "number": 213,
+    "category": "災害防治類",
+    "question": "颱風期間可不可以進入山區、海邊……等危險警戒管制區域？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 31
+  },
+  {
+    "number": 214,
+    "category": "災害防治類",
+    "question": "發現沒有貼合格標識或逾期未檢驗的瓦斯桶，應該撥打哪支電話號碼向消防局檢舉？",
+    "options": [
+      "104。",
+      "119。",
+      "113。"
+    ],
+    "answer_index": 1,
+    "answer_text": "119。",
+    "original_answer": "119。",
+    "page": 31
+  },
+  {
+    "number": 215,
+    "category": "災害防治類",
+    "question": "人在房間內遇有火災發生，於逃離房間或獲救前，可利用哪個空間吸取殘存的空氣，以利逃生？",
+    "options": [
+      "貼近地面處。",
+      "靠近天花板。",
+      "靠近站著高度的牆面。"
+    ],
+    "answer_index": 0,
+    "answer_text": "貼近地面處。",
+    "original_answer": "貼近地面處。",
+    "page": 31
+  },
+  {
+    "number": 216,
+    "category": "災害防治類",
+    "question": "如果你發現有影響治安的事情發生，或是遇到急難需要警察協助的時候，應該撥打哪支電話號碼向警察機關報案？",
+    "options": [
+      "110。",
+      "105。",
+      "113。"
+    ],
+    "answer_index": 0,
+    "answer_text": "110。",
+    "original_answer": "110。",
+    "page": 31
+  },
+  {
+    "number": 217,
+    "category": "災害防治類",
+    "question": "如果你遇到災害或意外、路倒病患無法行動、孕婦待產等急待救護的情形時，可以撥打哪支電話號碼求救？",
+    "options": [
+      "104。",
+      "119。",
+      "113。"
+    ],
+    "answer_index": 1,
+    "answer_text": "119。",
+    "original_answer": "119。",
+    "page": 31
+  },
+  {
+    "number": 218,
+    "category": "災害防治類",
+    "question": "以下哪一項不是臺灣常見的天然災害？",
+    "options": [
+      "颱風。",
+      "地震。",
+      "暴風雪。"
+    ],
+    "answer_index": 2,
+    "answer_text": "暴風雪。",
+    "original_answer": "暴風雪。",
+    "page": 31
+  },
+  {
+    "number": 219,
+    "category": "災害防治類",
+    "question": "如果你遭遇緊急危難（如地震、颱風、山難、海難）需要救援，欲撥打行動電話求救卻發現收不到訊號，請問可試撥打下列哪支電話求救？",
+    "options": [
+      "104。",
+      "112。",
+      "113。"
+    ],
+    "answer_index": 1,
+    "answer_text": "112。",
+    "original_answer": "112。",
+    "page": 31
+  },
+  {
+    "number": 220,
+    "category": "災害防治類",
+    "question": "地震來臨時，如於室內其最佳避難動作為何？",
+    "options": [
+      "趴下、掩護、穩住。",
+      "地震還沒結束前慌亂逃向戶外。",
+      "站在吊燈下面等待地震結束。"
+    ],
+    "answer_index": 0,
+    "answer_text": "趴下、掩護、穩住。",
+    "original_answer": "趴下、掩護、穩住。",
+    "page": 32
+  },
+  {
+    "number": 221,
+    "category": "災害防治類",
+    "question": "以下哪一個是正確使用延長線的方式？",
+    "options": [
+      "將延長線上所有插座插滿電器。",
+      "將電暖器、吹風機等高功率電器插在延長線上。",
+      "電器使用完，隨手拔掉插頭。",
+      "將延長線插在另一個延長線上。"
+    ],
+    "answer_index": 2,
+    "answer_text": "電器使用完，隨手拔掉插頭。",
+    "original_answer": "電器使用完，隨手拔掉插頭。",
+    "page": 32
+  },
+  {
+    "number": 222,
+    "category": "消費者保護類",
+    "question": "直接保護消費者權益最重要的基本法規是什麼法？",
+    "options": [
+      "消費者保護法。",
+      "公平交易法。",
+      "商品標示法。"
+    ],
+    "answer_index": 0,
+    "answer_text": "消費者保護法。",
+    "original_answer": "消費者保護法。",
+    "page": 32
+  },
+  {
+    "number": 223,
+    "category": "消費者保護類",
+    "question": "以通訊（例如電視、網路購物）或訪問交易（例如馬路推銷員）的方式購買的商品或服務，除有合理例外情事外，可以在收受商品或接收服務後的幾天內退回商品或書面通知方式解除契約，不需要說明理由及負擔任何費用？",
+    "options": [
+      "5天。",
+      "7天。",
+      "10天。"
+    ],
+    "answer_index": 1,
+    "answer_text": "7天。",
+    "original_answer": "7天。",
+    "page": 32
+  },
+  {
+    "number": 224,
+    "category": "消費者保護類",
+    "question": "你因為商品或服務有瑕疵，而與企業經營者發生消費爭議時，下列申訴管道何者錯誤？",
+    "options": [
+      "業者。",
+      "消費者保護團體。",
+      "消費者服務中心或其分中心。",
+      "警察局。"
+    ],
+    "answer_index": 3,
+    "answer_text": "警察局。",
+    "original_answer": "警察局。",
+    "page": 32
+  },
+  {
+    "number": 225,
+    "category": "消費者保護類",
+    "question": "消費者因為企業經營者的商品或服務有瑕疵，而向企業經營者、消費者保護團體或消費者服務中心等單位提出申訴後，如果都沒有獲得處理時，可以再向哪裡申訴？",
+    "options": [
+      "法官。",
+      "警察局。",
+      "直轄市、縣（市）政府消費者保護官。"
+    ],
+    "answer_index": 2,
+    "answer_text": "直轄市、縣（市）政府消費者保護官。",
+    "original_answer": "直轄市、縣（市）政府消費者保護官。",
+    "page": 32
+  },
+  {
+    "number": 226,
+    "category": "消費者保護類",
+    "question": "消費者服務專線電話是幾號？",
+    "options": [
+      "4321。",
+      "1234。",
+      "1950。"
+    ],
+    "answer_index": 2,
+    "answer_text": "1950。",
+    "original_answer": "1950。",
+    "page": 33
+  },
+  {
+    "number": 227,
+    "category": "自然環境及原住民類",
+    "question": "臺灣最長的山脈是什麼山脈？",
+    "options": [
+      "雪山山脈。",
+      "中央山脈。",
+      "玉山山脈。"
+    ],
+    "answer_index": 1,
+    "answer_text": "中央山脈。",
+    "original_answer": "中央山脈。",
+    "page": 33
+  },
+  {
+    "number": 228,
+    "category": "自然環境及原住民類",
+    "question": "臺灣最高的山峰是什麼山？",
+    "options": [
+      "阿里山。",
+      "太平山。",
+      "玉山。"
+    ],
+    "answer_index": 2,
+    "answer_text": "玉山。",
+    "original_answer": "玉山。",
+    "page": 33
+  },
+  {
+    "number": 229,
+    "category": "自然環境及原住民類",
+    "question": "臺灣位處世界的哪一洲？",
+    "options": [
+      "美洲。",
+      "非洲。",
+      "亞洲。"
+    ],
+    "answer_index": 2,
+    "answer_text": "亞洲。",
+    "original_answer": "亞洲。",
+    "page": 33
+  },
+  {
+    "number": 230,
+    "category": "自然環境及原住民類",
+    "question": "最早生活在臺灣這片土地上的人是什麼人？",
+    "options": [
+      "西班牙人。",
+      "原住民。",
+      "日本人。"
+    ],
+    "answer_index": 1,
+    "answer_text": "原住民。",
+    "original_answer": "原住民。",
+    "page": 33
+  },
+  {
+    "number": 231,
+    "category": "自然環境及原住民類",
+    "question": "目前人數最多的原住民族是哪一族？",
+    "options": [
+      "阿美族。",
+      "泰雅族。",
+      "鄒族。"
+    ],
+    "answer_index": 0,
+    "answer_text": "阿美族。",
+    "original_answer": "阿美族。",
+    "page": 33
+  },
+  {
+    "number": 232,
+    "category": "自然環境及原住民類",
+    "question": "全國原住民族事務主管機關為何？",
+    "options": [
+      "原住民族委員會。",
+      "行政院客家委員會。",
+      "臺北市政府原住民事務委員會。"
+    ],
+    "answer_index": 0,
+    "answer_text": "原住民族委員會。",
+    "original_answer": "原住民族委員會。",
+    "page": 33
+  },
+  {
+    "number": 233,
+    "category": "自然環境及原住民類",
+    "question": "如果想多了解臺灣原住民族之歷史、文化及現況，可以收看第16頻道之哪一個電視台？",
+    "options": [
+      "客家電視台。",
+      "原住民族電視台。",
+      "公共電視台。"
+    ],
+    "answer_index": 1,
+    "answer_text": "原住民族電視台。",
+    "original_answer": "原住民族電視台。",
+    "page": 34
+  },
+  {
+    "number": 234,
+    "category": "自然環境及原住民類",
+    "question": "國家語言之一的原住民族語是屬於世界上的哪一個語系？",
+    "options": [
+      "漢藏語系。",
+      "南島語系。",
+      "印歐語系。"
+    ],
+    "answer_index": 1,
+    "answer_text": "南島語系。",
+    "original_answer": "南島語系。",
+    "page": 34
+  },
+  {
+    "number": 235,
+    "category": "民俗節慶類",
+    "question": "吃粽子、划龍舟是哪個節日的習俗？",
+    "options": [
+      "端午節。",
+      "中元節。",
+      "元宵節。"
+    ],
+    "answer_index": 0,
+    "answer_text": "端午節。",
+    "original_answer": "端午節。",
+    "page": 34
+  },
+  {
+    "number": 236,
+    "category": "民俗節慶類",
+    "question": "到祖先墓園掃墓是哪個節日的習俗？",
+    "options": [
+      "端午節。",
+      "清明節。",
+      "元宵節。"
+    ],
+    "answer_index": 1,
+    "answer_text": "清明節。",
+    "original_answer": "清明節。",
+    "page": 34
+  },
+  {
+    "number": 237,
+    "category": "民俗節慶類",
+    "question": "吃月餅、吃柚子是哪個節日的習俗？",
+    "options": [
+      "端午節。",
+      "清明節。",
+      "中秋節。"
+    ],
+    "answer_index": 2,
+    "answer_text": "中秋節。",
+    "original_answer": "中秋節。",
+    "page": 34
+  },
+  {
+    "number": 238,
+    "category": "民俗節慶類",
+    "question": "貼春聯、吃團圓飯、發壓歲錢是哪個節日的習俗？",
+    "options": [
+      "端午節。",
+      "清明節。",
+      "農曆春節。"
+    ],
+    "answer_index": 2,
+    "answer_text": "農曆春節。",
+    "original_answer": "農曆春節。",
+    "page": 34
+  },
+  {
+    "number": 239,
+    "category": "民俗節慶類",
+    "question": "迎花燈、猜燈謎、吃湯圓是哪個節日的習俗？",
+    "options": [
+      "端午節。",
+      "清明節。",
+      "元宵節。"
+    ],
+    "answer_index": 2,
+    "answer_text": "元宵節。",
+    "original_answer": "元宵節。",
+    "page": 34
+  },
+  {
+    "number": 240,
+    "category": "民俗節慶類",
+    "question": "國慶日是幾月幾日？",
+    "options": [
+      "1月1日。",
+      "5月5日。",
+      "10月10日。"
+    ],
+    "answer_index": 2,
+    "answer_text": "10月10日。",
+    "original_answer": "10月10日。",
+    "page": 34
+  },
+  {
+    "number": 241,
+    "category": "民俗節慶類",
+    "question": "勞動節是幾月幾日？",
+    "options": [
+      "5月1日。",
+      "6月1日。",
+      "7月1日。"
+    ],
+    "answer_index": 0,
+    "answer_text": "5月1日。",
+    "original_answer": "5月1日。",
+    "page": 35
+  },
+  {
+    "number": 242,
+    "category": "民俗節慶類",
+    "question": "教師節是幾月幾日？",
+    "options": [
+      "9月1日。",
+      "9月15日。",
+      "9月28日。"
+    ],
+    "answer_index": 2,
+    "answer_text": "9月28日。",
+    "original_answer": "9月28日。",
+    "page": 35
+  },
+  {
+    "number": 243,
+    "category": "民俗節慶類",
+    "question": "婦女節是幾月幾日？",
+    "options": [
+      "2月28日。",
+      "3月8日。",
+      "12月25日。"
+    ],
+    "answer_index": 1,
+    "answer_text": "3月8日。",
+    "original_answer": "3月8日。",
+    "page": 35
+  },
+  {
+    "number": 244,
+    "category": "民俗節慶類",
+    "question": "兒童節是幾月幾日？",
+    "options": [
+      "2月2日。",
+      "4月4日。",
+      "6月6日。"
+    ],
+    "answer_index": 1,
+    "answer_text": "4月4日。",
+    "original_answer": "4月4日。",
+    "page": 35
+  },
+  {
+    "number": 245,
+    "category": "日常生活類",
+    "question": "在臺灣所使用的貨幣叫什麼？",
+    "options": [
+      "美金。",
+      "日圓。",
+      "新臺幣。"
+    ],
+    "answer_index": 2,
+    "answer_text": "新臺幣。",
+    "original_answer": "新臺幣。",
+    "page": 35
+  },
+  {
+    "number": 246,
+    "category": "日常生活類",
+    "question": "防詐騙的電話是幾號？",
+    "options": [
+      "165。",
+      "125。",
+      "105。"
+    ],
+    "answer_index": 0,
+    "answer_text": "165。",
+    "original_answer": "165。",
+    "page": 35
+  },
+  {
+    "number": 247,
+    "category": "日常生活類",
+    "question": "在國家公園內採折花木，或是在樹林、岩石及標示牌上刻文字或圖形，會不會被罰錢？",
+    "options": [
+      "不會。",
+      "會，罰新臺幣1,000元以下罰鍰。"
+    ],
+    "answer_index": 1,
+    "answer_text": "會，罰新臺幣1,000元以下罰鍰。",
+    "original_answer": "會，罰新臺幣1,000元以下罰鍰。",
+    "page": 35
+  },
+  {
+    "number": 248,
+    "category": "日常生活類",
+    "question": "住戶間有糾紛難以解決的時候，可請求哪個單位幫忙調解？",
+    "options": [
+      "鄉鎮市區戶政事務所。",
+      "鄉鎮市區衛生所。",
+      "鄉鎮市區調解委員會。"
+    ],
+    "answer_index": 2,
+    "answer_text": "鄉鎮市區調解委員會。",
+    "original_answer": "鄉鎮市區調解委員會。",
+    "page": 35
+  },
+  {
+    "number": 249,
+    "category": "日常生活類",
+    "question": "年齡未滿幾歲的人，不可以進入電玩店？",
+    "options": [
+      "18歲。",
+      "沒有限制。"
+    ],
+    "answer_index": 0,
+    "answer_text": "18歲。",
+    "original_answer": "18歲。",
+    "page": 36
+  },
+  {
+    "number": 250,
+    "category": "日常生活類",
+    "question": "家中的家屬如果失蹤，可以向哪個機關報案請求協尋？",
+    "options": [
+      "戶政機關。",
+      "衛生機關。",
+      "警察機關。"
+    ],
+    "answer_index": 2,
+    "answer_text": "警察機關。",
+    "original_answer": "警察機關。",
+    "page": 36
+  },
+  {
+    "number": 251,
+    "category": "日常生活類",
+    "question": "如果住家門前附近有消防栓，可不可以把車停在消防栓前？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 36
+  },
+  {
+    "number": 252,
+    "category": "日常生活類",
+    "question": "在臺灣可以殺狗、吃狗肉嗎？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 36
+  },
+  {
+    "number": 253,
+    "category": "日常生活類",
+    "question": "飼養寵物，下列何者不正確？",
+    "options": [
+      "提供適當、乾淨的食物及飲水。",
+      "提供安全、乾淨的生活環境。",
+      "寵物登記、絕育及注射狂犬病疫苗。",
+      "不想養就丟到戶外讓他自生自滅。"
+    ],
+    "answer_index": 3,
+    "answer_text": "不想養就丟到戶外讓他自生自滅。",
+    "original_answer": "不想養就丟到戶外讓他自生自滅。",
+    "page": 36
+  },
+  {
+    "number": 254,
+    "category": "日常生活類",
+    "question": "可以用哪些方式捕捉動物？",
+    "options": [
+      "獸鋏。",
+      "毒物。",
+      "爆裂物。",
+      "誘捕籠。"
+    ],
+    "answer_index": 3,
+    "answer_text": "誘捕籠。",
+    "original_answer": "誘捕籠。",
+    "page": 36
+  },
+  {
+    "number": 255,
+    "category": "日常生活類",
+    "question": "從國外入境時，可否直接在行李攜帶豬肉或肉類產品如香腸、火腿，或是攜帶水果或蔬菜產品如蘋果、生菜等？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以。",
+    "page": 36
+  },
+  {
+    "number": 256,
+    "category": "日常生活類",
+    "question": "是否可以請家人或朋友從國外寄送豬肉或肉類產品等動物檢疫物到臺灣？",
+    "options": [
+      "可以。",
+      "不可以。"
+    ],
+    "answer_index": 1,
+    "answer_text": "不可以。",
+    "original_answer": "不可以",
+    "page": 36
+  }
+]
