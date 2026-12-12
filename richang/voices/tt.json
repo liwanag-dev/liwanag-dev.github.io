@@ -1,0 +1,311 @@
+{
+ "files": {
+  "night-market": {
+   "opus": "night-market.opus?v=9bf5e2053a"
+  },
+  "greetings": {
+   "opus": "greetings.opus?v=ef054a1dc0"
+  },
+  "small-talk": {
+   "opus": "small-talk.opus?v=6140a2680c"
+  },
+  "daily-life": {
+   "opus": "daily-life.opus?v=18d56723df"
+  },
+  "convenience-store": {
+   "opus": "convenience-store.opus?v=50129de940"
+  },
+  "drink-shop": {
+   "opus": "drink-shop.opus?v=045bef31f0"
+  },
+  "mrt": {
+   "opus": "mrt.opus?v=a98f64bcf1"
+  },
+  "taxi": {
+   "opus": "taxi.opus?v=b8b11a3701"
+  },
+  "landlord": {
+   "opus": "landlord.opus?v=2c60306b39"
+  },
+  "neighbors": {
+   "opus": "neighbors.opus?v=bf65e64033"
+  },
+  "clinic": {
+   "opus": "clinic.opus?v=1aec7287bb"
+  },
+  "office": {
+   "opus": "office.opus?v=0838b14673"
+  },
+  "classroom": {
+   "opus": "classroom.opus?v=24fc3a60f3"
+  },
+  "family-dinner": {
+   "opus": "family-dinner.opus?v=e4a989476b"
+  },
+  "weather": {
+   "opus": "weather.opus?v=050a54f434"
+  },
+  "bank": {
+   "opus": "bank.opus?v=dbd13a9a92"
+  },
+  "residency": {
+   "opus": "residency.opus?v=44ef8aa3c8"
+  },
+  "player-f/greetings": {
+   "opus": "player-f/greetings.opus?v=fee3afd3fa"
+  },
+  "player-f/small-talk": {
+   "opus": "player-f/small-talk.opus?v=eccb69930f"
+  },
+  "player-f/daily-life": {
+   "opus": "player-f/daily-life.opus?v=98a4b3513c"
+  },
+  "player-f/convenience-store": {
+   "opus": "player-f/convenience-store.opus?v=1d714bc67d"
+  },
+  "player-f/night-market": {
+   "opus": "player-f/night-market.opus?v=481f8b0c6e"
+  },
+  "player-f/drink-shop": {
+   "opus": "player-f/drink-shop.opus?v=ef560f8593"
+  },
+  "player-f/mrt": {
+   "opus": "player-f/mrt.opus?v=5195444767"
+  },
+  "player-f/taxi": {
+   "opus": "player-f/taxi.opus?v=efb80cc7e4"
+  },
+  "player-f/landlord": {
+   "opus": "player-f/landlord.opus?v=e31a0a2142"
+  },
+  "player-f/neighbors": {
+   "opus": "player-f/neighbors.opus?v=279fa2dc34"
+  },
+  "player-f/clinic": {
+   "opus": "player-f/clinic.opus?v=304f6ee86b"
+  },
+  "player-f/office": {
+   "opus": "player-f/office.opus?v=471173b0fb"
+  },
+  "player-f/classroom": {
+   "opus": "player-f/classroom.opus?v=5378b4b819"
+  },
+  "player-f/family-dinner": {
+   "opus": "player-f/family-dinner.opus?v=b790623dec"
+  },
+  "player-f/weather": {
+   "opus": "player-f/weather.opus?v=67bc4262b4"
+  },
+  "player-f/bank": {
+   "opus": "player-f/bank.opus?v=b7c155f528"
+  },
+  "player-f/hardware-store": {
+   "opus": "player-f/hardware-store.opus?v=c3649f2a6b"
+  },
+  "player-f/moving-in": {
+   "opus": "player-f/moving-in.opus?v=4ec099d84c"
+  },
+  "player-f/utilities": {
+   "opus": "player-f/utilities.opus?v=5e61c25ec4"
+  },
+  "player-f/airport": {
+   "opus": "player-f/airport.opus?v=727cab1c0a"
+  },
+  "player-f/directions": {
+   "opus": "player-f/directions.opus?v=0c7de9738c"
+  },
+  "player-f/scooter-rental": {
+   "opus": "player-f/scooter-rental.opus?v=a72c98dc43"
+  },
+  "player-f/post-office": {
+   "opus": "player-f/post-office.opus?v=0f2ace86ea"
+  },
+  "player-f/pharmacy": {
+   "opus": "player-f/pharmacy.opus?v=8daabe2273"
+  },
+  "player-f/dentist": {
+   "opus": "player-f/dentist.opus?v=eff52510f9"
+  },
+  "player-f/gym": {
+   "opus": "player-f/gym.opus?v=ae22d669c8"
+  },
+  "player-f/hiking": {
+   "opus": "player-f/hiking.opus?v=c612fb5e2c"
+  },
+  "player-f/beach": {
+   "opus": "player-f/beach.opus?v=39aa9a15f9"
+  },
+  "player-f/making-friends": {
+   "opus": "player-f/making-friends.opus?v=0bbd58f772"
+  },
+  "player-f/job-interview": {
+   "opus": "player-f/job-interview.opus?v=04de49b5cd"
+  },
+  "player-f/library": {
+   "opus": "player-f/library.opus?v=3acf35fc74"
+  },
+  "player-f/clothes-shopping": {
+   "opus": "player-f/clothes-shopping.opus?v=2218bd10b1"
+  },
+  "player-f/market": {
+   "opus": "player-f/market.opus?v=7713ec1ebc"
+  },
+  "player-f/residency": {
+   "opus": "player-f/residency.opus?v=60c02ee487"
+  },
+  "player-m/greetings": {
+   "opus": "player-m/greetings.opus?v=d1deb8b065"
+  },
+  "player-m/small-talk": {
+   "opus": "player-m/small-talk.opus?v=ef8eac76f8"
+  },
+  "player-m/daily-life": {
+   "opus": "player-m/daily-life.opus?v=6d2b8a7bc8"
+  },
+  "player-m/convenience-store": {
+   "opus": "player-m/convenience-store.opus?v=a5d1a9c8a4"
+  },
+  "player-m/night-market": {
+   "opus": "player-m/night-market.opus?v=708687a561"
+  },
+  "player-m/drink-shop": {
+   "opus": "player-m/drink-shop.opus?v=b7603dacf2"
+  },
+  "player-m/mrt": {
+   "opus": "player-m/mrt.opus?v=a96276e2f9"
+  },
+  "player-m/taxi": {
+   "opus": "player-m/taxi.opus?v=42b9cb29ca"
+  },
+  "player-m/landlord": {
+   "opus": "player-m/landlord.opus?v=65a482641b"
+  },
+  "player-m/neighbors": {
+   "opus": "player-m/neighbors.opus?v=b5dc0e656a"
+  },
+  "player-m/clinic": {
+   "opus": "player-m/clinic.opus?v=6172a881db"
+  },
+  "player-m/office": {
+   "opus": "player-m/office.opus?v=a62cff5cde"
+  },
+  "player-m/classroom": {
+   "opus": "player-m/classroom.opus?v=327327e5b4"
+  },
+  "player-m/family-dinner": {
+   "opus": "player-m/family-dinner.opus?v=48e77d6793"
+  },
+  "player-m/weather": {
+   "opus": "player-m/weather.opus?v=1aa0d1f82f"
+  },
+  "player-m/bank": {
+   "opus": "player-m/bank.opus?v=c579c896bf"
+  },
+  "player-m/hardware-store": {
+   "opus": "player-m/hardware-store.opus?v=75372a170c"
+  },
+  "player-m/moving-in": {
+   "opus": "player-m/moving-in.opus?v=1afaa34f54"
+  },
+  "player-m/utilities": {
+   "opus": "player-m/utilities.opus?v=e53ffbcdb0"
+  },
+  "player-m/airport": {
+   "opus": "player-m/airport.opus?v=473f3fe3f6"
+  },
+  "player-m/directions": {
+   "opus": "player-m/directions.opus?v=181e6b416a"
+  },
+  "player-m/scooter-rental": {
+   "opus": "player-m/scooter-rental.opus?v=a763406b39"
+  },
+  "player-m/post-office": {
+   "opus": "player-m/post-office.opus?v=56015c6c49"
+  },
+  "player-m/pharmacy": {
+   "opus": "player-m/pharmacy.opus?v=c2c97e1560"
+  },
+  "player-m/dentist": {
+   "opus": "player-m/dentist.opus?v=ed14b4957f"
+  },
+  "player-m/gym": {
+   "opus": "player-m/gym.opus?v=f1a484fe32"
+  },
+  "player-m/hiking": {
+   "opus": "player-m/hiking.opus?v=4f834cc246"
+  },
+  "player-m/beach": {
+   "opus": "player-m/beach.opus?v=59571534bd"
+  },
+  "player-m/making-friends": {
+   "opus": "player-m/making-friends.opus?v=c25fcf1a6d"
+  },
+  "player-m/job-interview": {
+   "opus": "player-m/job-interview.opus?v=3f092bc729"
+  },
+  "player-m/library": {
+   "opus": "player-m/library.opus?v=5ab778b3bc"
+  },
+  "player-m/clothes-shopping": {
+   "opus": "player-m/clothes-shopping.opus?v=c0d7d38154"
+  },
+  "player-m/market": {
+   "opus": "player-m/market.opus?v=ca3cf9b2c0"
+  },
+  "player-m/residency": {
+   "opus": "player-m/residency.opus?v=a1cd48e04c"
+  },
+  "hardware-store": {
+   "opus": "hardware-store.opus?v=c30d38f34a"
+  },
+  "moving-in": {
+   "opus": "moving-in.opus?v=3338a0d9d0"
+  },
+  "utilities": {
+   "opus": "utilities.opus?v=f9b40c929e"
+  },
+  "airport": {
+   "opus": "airport.opus?v=95387c719d"
+  },
+  "directions": {
+   "opus": "directions.opus?v=e9a705d4f1"
+  },
+  "scooter-rental": {
+   "opus": "scooter-rental.opus?v=6e33e794f0"
+  },
+  "post-office": {
+   "opus": "post-office.opus?v=618d9bcfb3"
+  },
+  "pharmacy": {
+   "opus": "pharmacy.opus?v=b44333280d"
+  },
+  "dentist": {
+   "opus": "dentist.opus?v=d0032cb564"
+  },
+  "gym": {
+   "opus": "gym.opus?v=a4c512f2f9"
+  },
+  "hiking": {
+   "opus": "hiking.opus?v=50f3406a40"
+  },
+  "beach": {
+   "opus": "beach.opus?v=58c4a0672f"
+  },
+  "making-friends": {
+   "opus": "making-friends.opus?v=99254369b3"
+  },
+  "job-interview": {
+   "opus": "job-interview.opus?v=1ca6199c16"
+  },
+  "library": {
+   "opus": "library.opus?v=3f82b60d39"
+  },
+  "clothes-shopping": {
+   "opus": "clothes-shopping.opus?v=322c9c7826"
+  },
+  "market": {
+   "opus": "market.opus?v=e48ec52c44"
+  }
+ },
+ "format": "TT File Format 0.3 (Ogg Opus .opus)"
+}

@@ -3,7 +3,9 @@
 // - Recordings (audio/*.mp3?v=hash): saved once and reused. The ?v= hash changes when a clip is
 //   re-recorded, so the new version is fetched. Range requests (Safari/iOS audio) get a 206 slice.
 // - Fonts and icons: saved on first use.
-const SHELL = 'shell-v1', AUDIO = 'audio-v1', STATIC = 'static-v1';
+// - Other apps on this site (OTHER_APPS) have their own service worker: their pages, files and caches are left alone.
+const OTHER_APPS = ['richang/'].map(p => new URL(p, self.registration.scope).pathname);
+const SHELL = 'shell-v2', AUDIO = 'audio-v1', STATIC = 'static-v1';
 const SHELL_FILES = ['./', 'index.html', 'voice_manifest.js', 'narrations.js', 'narration_readings.js',
   'manifest.webmanifest', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
@@ -14,13 +16,14 @@ self.addEventListener('install', e => {
 
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => ![SHELL, AUDIO, STATIC].includes(k)).map(k => caches.delete(k))))
+    .then(keys => Promise.all(keys.filter(k => /^(shell|audio|static)-v\d+$/.test(k) && ![SHELL, AUDIO, STATIC].includes(k)).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
 self.addEventListener('fetch', e => {
   const req = e.request, url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== location.origin) return;
+  if (OTHER_APPS.some(p => url.pathname.startsWith(p) || url.pathname + '/' === p)) return;
   if (url.pathname.endsWith('.mp3')) { e.respondWith(audio(req)); return; }
   if (req.mode === 'navigate' || /\.(html|js|webmanifest)$/.test(url.pathname) || url.pathname.endsWith('/')) {
     e.respondWith(networkFirst(req)); return;
