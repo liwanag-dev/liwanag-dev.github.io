@@ -3,7 +3,7 @@
 //   "media" (pictures, stroke data, voices) the first time each file is used, or all at once from the settings.
 // - File names carry a hash of their content, so a saved file is never out of date. Pages: network first.
 // Cache names start with "richang-": other apps on the same origin keep their own caches.
-const VERSION = '9d3260399c47'; // replaced by the build
+const VERSION = '8a7a56736a83'; // replaced by the build
 const CORE = `richang-core-${VERSION}`, MEDIA = 'richang-media-v1';
 const full = (u) => new URL(u, self.registration.scope).href;
 
