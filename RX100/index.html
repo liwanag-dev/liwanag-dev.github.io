@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RX100 Recipe Lab</title>
+<meta name="claude:search" content="A film recipe editor for a Sony RX100 with a custom film engine. Open a photo, design five film looks with colour, tone, toning and grain sliders, compare before and after with a drag divider and a 100% view, then copy the recipe. Also known as a film simulation lab or preset maker.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Archivo+Narrow:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#eceae6,#141312);--panel:light-dark(#f8f7f4,#1d1b19);--ink:light-dark(#1d1b19,#ece8e2);
+  --muted:light-dark(#6c6660,#a39b92);--rule:light-dark(#d5d0c9,#36322e);--accent:light-dark(#b8321f,#e0553d);
+  --on:light-dark(#fff,#140f0d);--stage:light-dark(#2a2724,#0b0a09);--chip:light-dark(#e4dfd8,#2b2825);
+  --display:"Archivo Narrow","Arial Narrow",Arial,sans-serif;--body:"Archivo",system-ui,"Segoe UI",sans-serif;--mono:"JetBrains Mono",Consolas,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 var(--body);overflow-x:clip}
+.wrap{max-width:1440px;margin:0 auto;padding:14px 16px 24px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-bottom:12px}
+h1{font:600 26px/1.1 var(--display);margin:0}
+.sub,.note{color:var(--muted)}.note{font-size:13px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:16px;align-items:start}
+.stage{background:var(--stage);border-radius:6px;padding:10px}
+.viewer{position:relative;width:fit-content;max-width:100%;margin:0 auto;touch-action:none;cursor:crosshair}
+canvas{display:block;max-width:100%}
+.divider{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 0 1px #0006;pointer-events:none}
+.divider::after{content:"";position:absolute;top:50%;left:-9px;width:20px;height:20px;margin-top:-10px;border-radius:50%;background:#fff;box-shadow:0 1px 4px #0007}
+.tag{position:absolute;top:8px;font:500 12px var(--mono);color:#fff;background:#0009;padding:3px 7px;border-radius:3px;pointer-events:none;max-width:calc(50% - 14px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tag.l{left:8px}.tag.r{right:8px}
+.bar{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:space-between;margin:8px 0;color:#cfc8bf;font-size:13px}
+.loupes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.loupes p{margin:0 0 3px;overflow:hidden;border-radius:3px;height:240px}.loupes canvas{max-width:none;position:relative;left:50%;transform:translateX(-50%)}
+.loupes div{text-align:center;color:#b5ada3;font:500 12px var(--mono)}
+aside{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:14px;display:flex;flex-direction:column;gap:18px}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+legend{font:600 16px var(--display);padding:0;margin-bottom:7px}
+.seg{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));border:1px solid var(--rule);border-radius:5px;overflow:hidden}
+.seg button{font:600 13px var(--body);padding:9px 4px;background:none;color:var(--ink);border:0;border-left:1px solid var(--rule);cursor:pointer;min-height:44px}
+.seg button:first-child{border-left:0}.seg button[aria-pressed=true]{background:var(--ink);color:var(--panel)}
+.row{display:grid;grid-template-columns:98px minmax(0,1fr) 50px;gap:8px;align-items:center;min-height:26px}
+.row.two{grid-template-columns:98px minmax(0,1fr)}
+label{font-weight:500}output{font:500 12.5px var(--mono);text-align:right}
+input[type=range]{width:100%;accent-color:var(--accent);margin:0}
+input.hue{appearance:none;-webkit-appearance:none;height:8px;border-radius:4px;background:linear-gradient(90deg,#e33,#ee3,#3c3,#3cc,#36e,#c3e,#e33)}
+input.hue::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:var(--panel);border:2px solid var(--ink)}
+select,input[type=text],textarea{font:500 14px var(--body);padding:8px 9px;border:1px solid var(--rule);border-radius:5px;background:var(--bg);color:var(--ink);width:100%}
+textarea{font:12px/1.45 var(--mono);height:150px;resize:vertical}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btn{font:600 13px var(--body);padding:10px 12px;border-radius:5px;border:1px solid var(--rule);background:var(--chip);color:var(--ink);cursor:pointer}
+.btn.p{background:var(--accent);color:var(--on);border-color:var(--accent)}
+:is(.btn,button,input,select,textarea):focus-visible,input:focus-visible+.btn{outline:2px solid var(--accent);outline-offset:2px}
+#file{position:absolute;opacity:0;width:1px;height:1px}
+#plot{width:100%;height:120px;border:1px solid var(--rule);border-radius:4px}
+.drop{outline:2px dashed var(--accent);outline-offset:-6px}
+@media(min-width:901px){.wrap{height:100dvh;display:flex;flex-direction:column}.grid{flex:1;min-height:0;align-items:stretch}
+  .stage{align-self:start;max-height:100%;overflow:hidden}#main{max-height:calc(78dvh - 170px)}.loupes p{height:min(240px,22dvh)}aside{overflow-y:auto;scrollbar-gutter:stable}}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.stage{position:sticky;top:0;z-index:5;margin-inline:-16px;border-radius:0}#main{max-height:34dvh}.loupes p{height:13dvh}.hint{display:none}
+  select,input[type=text]{font-size:16px}}
+</style></head><body><div class="wrap">
+<header><h1>RX100 Recipe Lab</h1><div class="sub">Design the five films in your camera's film engine on your own photo. Photos stay in this page.</div></header>
+<div class="grid">
+<section class="stage" id="stage" aria-label="Preview">
+  <div class="viewer" id="viewer"><canvas id="main" width="1200" height="800"></canvas><div class="divider" id="divider"></div><div class="tag l">Before</div><div class="tag r" id="tagR">After</div></div>
+  <div class="bar"><span id="src">Sample scene</span><span class="hint">Drag to compare. Click a spot for the 100% view.</span></div>
+  <div class="loupes"><div><p><canvas id="la" width="360" height="240"></canvas></p>100% before</div><div><p><canvas id="lb" width="360" height="240"></canvas></p>100% after, real grain size</div></div>
+</section>
+<aside>
+  <fieldset><legend>Photo</legend>
+    <div class="btns"><input id="file" type="file" accept="image/jpeg"><label class="btn p" for="file">Open a photo</label><button class="btn" id="sample">Sample</button><button class="btn" id="save">Save JPEG</button></div>
+    <div class="note" id="msg" role="status">Use a JPEG shot in Creative Style Standard with Picture Effect off. The engine works on that picture.</div></fieldset>
+  <fieldset><legend>Film</legend>
+    <div class="seg" id="slots" role="group" aria-label="Film slot"></div>
+    <div class="row two"><label for="preset">Start from</label><select id="preset"></select></div>
+    <div class="row two"><label for="name">Menu name</label><input id="name" type="text" maxlength="11" autocomplete="off"></div></fieldset>
+  <fieldset><legend>Colour</legend>
+    <div class="row two"><label for="kind">Type</label><select id="kind"><option value="c">Colour</option><option value="m">Black &amp; white</option></select></div>
+    <div id="colour"></div><div id="mono" hidden></div></fieldset>
+  <fieldset><legend>Tone</legend><div id="tone"></div><canvas id="plot" aria-label="Tone curve"></canvas></fieldset>
+  <fieldset><legend>Split toning</legend><div id="toning"></div></fieldset>
+  <fieldset><legend>Grain</legend><div id="grainBox"></div>
+    <div class="row"><label for="sharp">On camera</label><input type="range" id="sharp" min="-3" max="3" step="1" value="0"><output for="sharp"></output></div>
+    <div class="note">Strength is built into the film. "On camera" is the Sharpness setting of the film style: -3 turns grain off, 0 is the film's own, +3 doubles it. It is only a preview here and isn't part of the recipe.</div></fieldset>
+  <fieldset><legend>Date imprint</legend>
+    <div class="row two"><label for="dateOn">Show date</label><input type="checkbox" id="dateOn" style="justify-self:start"></div>
+    <div class="row two"><label for="dateVal">Preview date</label><input type="date" id="dateVal" min="2000-01-01" max="2099-12-31"></div>
+    <div class="note">On the camera, the Write Date menu item turns this on and off, and it prints the day the photo was taken.</div></fieldset>
+  <fieldset><legend>Recipe</legend>
+    <div class="row two"><label for="rname">Name</label><input id="rname" type="text" value="My recipe" autocomplete="off"></div>
+    <div class="btns"><button class="btn p" id="copy">Copy recipe</button><button class="btn" id="load">Load pasted recipe</button><button class="btn" id="reset">Reset this film</button></div>
+    <textarea id="json" aria-label="Recipe text" spellcheck="false"></textarea>
+    <div class="note" id="rmsg" role="status">Paste the copied recipe to Claude in the RX100 project to build it for the camera.</div></fieldset>
+  <div class="note">The preview runs the camera engine's own whole-number maths. The big picture shows lighter grain because it is shrunk; the 100% view is true size. The real photo can still differ a little, because the engine runs before the camera saves the JPEG.</div>
+</aside></div></div>
+<script>{
+/*CORE*/
+const D={"contrast":[[0.0,26.469208211143695,42.71847507331378,57.72140762463343,71.72727272727273,85.23460410557185,99.48973607038123,112.99706744868035,126.00586510263929,138.51612903225805,150.77712609970675,163.53665689149557,178.04105571847506,193.54252199413486,209.79178885630498,229.23753665689148,255.0],[0.0,23.228739002932553,39.13489736070381,54.2316715542522,69.29618768328446,83.73900293255132,98.2434017595308,112.74780058651027,126.50439882697947,140.01173020527855,153.26979472140764,167.00879765395894,182.52785923753666,197.78005865102637,213.5307917888563,232.4780058651026,255.0],[0.0,18.24340175953079,34.99120234604106,50.74193548387097,66.49266862170089,81.99413489736071,97.24633431085044,112.41935483870968,127.25219941348973,141.50733137829909,155.7624633431085,170.51612903225805,187.01466275659823,203.0146627565982,218.76539589442814,235.76246334310846,255.0],[0.0,16.0,32.0,48.0,64.0,80.0,96.0,112.0,128.0,143.99999999999997,160.0,175.99999999999997,192.0,207.99999999999997,224.0,239.99999999999997,255.0],[0.0,10.765395894428153,26.01759530791789,41.51906158357771,59.51319648093842,76.51026392961877,94.00586510263929,111.50146627565982,128.87390029325513,146.1671554252199,162.99120234604106,179.4897360703812,195.98826979472142,211.9882697947214,227.98826979472142,243.24046920821112,255.0],[0.0,8.272727272727273,20.439882697947215,35.5366568914956,55.4633431085044,74.01759530791789,92.51026392961877,111.00293255131965,129.74486803519062,148.73607038123166,166.73020527859236,183.4780058651026,200.2258064516129,215.97653958944278,230.73020527859236,244.03225806451613,255.0],[0.0,7.7272727272727275,16.296187683284458,30.941348973607038,51.287390029325515,71.7741935483871,90.76539589442815,110.33431085043988,131.73900293255133,152.72434017595305,171.46627565982405,189.21114369501464,205.46041055718476,220.2140762463343,233.47214076246334,245.4838709677419,255.0]],"gold":{"y":[3,11,25,44,64,85,106,125,143,159,174,188,201,213,225,236,243],"cb":[0,0,0,-1,-3,-4,-5,-5,-3,-1,0,1,1,1,0,0,0],"cr":[1,0,0,2,5,6,6,5,3,1,0,0,-1,-1,0,0,0]},"presets":{"Portra 400":{"sat":0.95,"hue":-2,"gains":[1,0.97,0.88],"shadows":-1,"toning":[154,6,40,3]},"Kodak Gold":{"base":"gold","sat":1.0251,"hue":2.66},"Superia 400":{"sat":1.08,"hue":4,"gains":[0.96,1,0.94],"shadows":1,"toning":[165,5,330,3],"grain":1.15},"Cinestill":{"sat":1.02,"hue":-4,"gains":[0.9,0.97,1],"shadows":1,"highlights":-1,"toning":[190,12,25,8],"grain":1.3},"Ektar 100":{"sat":1.25,"gains":[1,0.98,0.94],"shadows":1,"highlights":-1,"toning":[220,4,30,4],"grain":0.6},"Acros":{"mono":[0.31,0.6,0.09],"shadows":1,"highlights":-1,"grain":0.8},"Plain":{"grain":0}},"date":{"font":[14,17,17,17,17,17,17,14,4,6,4,4,4,4,4,14,14,17,16,8,4,2,1,31,14,17,16,12,16,16,17,14,8,12,10,9,31,8,8,8,31,1,1,15,16,16,17,14,14,17,1,15,17,17,17,14,31,16,8,4,4,2,2,2,14,17,17,14,17,17,17,14,14,17,17,17,30,16,17,14,1,1,0,0,0,0,0,0,2,62,9,30,10,10,63,8,62,34,62,34,62,34,33,49,31,17,17,31,17,17,17,31],"right":[632,608,568,528,482,442,400,354,312,272],"bottom":236,"lut":[15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,14,14,13,12,11,10,9,8,7,6,5,5,4,3,2,1,1,1,1,1,1,1,1],"rgb":[221,204,51]}};
+const BLANK={base:'curves',sat:1,hue:0,gains:[1,1,1],mono:null,shadows:0,highlights:0,bright:0,fade:0,toning:[210,0,40,0],grain:1};
+const SHAPE=[3,5,8,11,13,14,14,14,13,12,10,8,6,4,3,2];
+const py=v=>{const f=Math.floor(v),d=v-f;return d>.5||(d===.5&&f%2!==0)?f+1:f};       // Python's round()
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),byte=v=>clamp(py(v),0,255),smooth=t=>{t=clamp(t,0,1);return t*t*(3-2*t)};
+const mul=(a,b)=>a.map(r=>b[0].map((_,j)=>r[0]*b[0][j]+r[1]*b[1][j]+r[2]*b[2][j]));
+function matrix(f){
+  if(f.mono){const n=f.mono[0]+f.mono[1]+f.mono[2],[r,g,b]=f.mono.map(x=>x/n);return[[1,-.344136*g+1.772*b,1.402*r-.714136*g],[0,0,0],[0,0,0]]}
+  const to=[[.299,.587,.114],[-.168736,-.331264,.5],[.5,-.418688,-.081312]],back=[[1,0,1.402],[1,-.344136,-.714136],[1,1.772,0]],g=f.gains;
+  const norm=to[0][0]*g[0]+to[0][1]*g[1]+to[0][2]*g[2],m=mul(to.map(r=>r.map((x,j)=>x*g[j]/norm)),back),t=f.hue*(Math.PI/180),c=f.sat*Math.cos(t),s=f.sat*Math.sin(t);
+  return[m[0],m[1].map((x,j)=>c*x-s*m[2][j]),m[1].map((x,j)=>s*x+c*m[2][j])]}
+function tint(hue){const h=(((hue%360)+360)%360)/60,x=1-Math.abs(h%2-1),[r,g,b]=[[1,x,0],[x,1,0],[0,1,x],[0,x,1],[x,0,1],[1,0,x]][Math.floor(h)%6];
+  const u=-.1687*r-.3313*g+.5*b,v=.5*r-.4187*g-.0813*b,n=Math.hypot(u,v)||1;return[u/n,v/n]}
+const contrast=(s,k)=>{const lo=Math.floor(s),a=D.contrast[lo+3][k];return s===lo?a:a+(D.contrast[lo+4][k]-a)*(s-lo)};
+function record(x){                                        // the 78 bytes the camera engine reads for one film
+  const f={...BLANK,...x},m=matrix(f),q=v=>clamp(py(v),-128,127),[sh,sa,hh,ha]=f.toning,s=tint(sh),h=tint(hh),gold=f.base==='gold',curve=[],cb=[],cr=[];
+  for(let k=0;k<17;k++){const y=16*k,t=smooth((y-90)/76),p=Math.min(y,255)/255;
+    let v=contrast(f.shadows,k)*(1-t)+contrast(f.highlights,k)*t;
+    if(gold)v=D.gold.y[k]+v-contrast(0,k);
+    v+=f.bright*4*p*(1-p);curve.push(byte(v+f.fade*(1-v/255)));
+    const ws=smooth((128-y)/128),wh=smooth((y-128)/127),e=smooth(y/24)*smooth((256-y)/32),g=gold&&!f.mono;
+    cb.push(byte(128+(g?D.gold.cb[k]:0)+e*(m[1][0]*y+sa*ws*s[0]+ha*wh*h[0])));cr.push(byte(128+(g?D.gold.cr[k]:0)+e*(m[2][0]*y+sa*ws*s[1]+ha*wh*h[1])))}
+  return{c:[m[1][1],m[1][2],m[2][1],m[2][2]].map(v=>py(256*v)).concat(q(256*m[0][1]),q(256*m[0][2])),curve,cb,cr,amp:SHAPE.map(v=>Math.min(255,py(v*py(14*f.grain)/14)))}}
+function tables(r,s=0){const ex=(k,st)=>{const o=[];for(let i=0;i<256;i+=st)o.push(k[i>>4]+(((k[(i>>4)+1]-k[i>>4])*(i&15)+8)>>4));return o};
+  return{c:r.c,curve:ex(r.curve,1),cb:ex(r.cb,4),cr:ex(r.cr,4),amp:r.amp.map(a=>(a*85*Math.max(0,Math.min(6,s+3))+128)>>8)}}      // s = the camera's Sharpness setting
+const sat=v=>v<0?0:v>255?255:v,xs=x=>{x^=x<<13;x^=x>>>17;return x^x<<5};
+function pixel(T,y,u,v,n){                                // one pixel, u/v already minus 128; n = grain noise; gives [Y,Cb-128,Cr-128]
+  const c=T.c,i=y>>2,l=T.curve[sat(y+((u*c[4]+v*c[5])>>8))];
+  return[sat(l+((n*T.amp[l>>4])>>8)),sat(T.cb[i]+((u*c[0]+v*c[1])>>8))-128,sat(T.cr[i]+((u*c[2]+v*c[3])>>8))-128]}
+function dateDots(w,h,[y,m,d]){                            // Map of x+y*w -> alpha 0..15, the maths of rx100_date.py (picture as seen)
+  const A=D.date,W=Math.max(w,h),k=Math.floor(1784217600/(W*W)),rad=(W*124>>16)+2,out=new Map(),t=n=>[n>9?Math.floor(n/10):-1,n%10],F=v=>Math.floor(v*W*397/65536);
+  [10,...[Math.floor(y%100/10),y%10],11,...t(m),12,...t(d),13].forEach((g,c)=>{if(g<0)return;for(let j=0;j<8;j++)for(let i=0;i<8;i++){if(!(A.font[8*g+j]>>i&1))continue;
+    const px=(w*16)-F(A.right[c]-7*i),py=(h*16)-F(A.bottom-7*j);
+    for(let Y=(py>>4)-rad;Y<=(py>>4)+rad;Y++)for(let X=(px>>4)-rad;X<=(px>>4)+rad;X++){const n=Math.floor(((16*X-px)**2+(16*Y-py)**2)*k/32768);
+      if(n<A.lut.length&&X>=0&&Y>=0&&X<w&&Y<h){const o=X+Y*w;if(A.lut[n]>(out.get(o)||0))out.set(o,A.lut[n])}}}});
+  return out}
+/*END*/
+function develop(img,f,scale){                           // scale = photo pixels per preview pixel (1 = true size)
+  const T=tables(record(f),+$("sharp").value),d=img.data,w=img.width,h=img.height,kc=Math.min(1,2/scale),kf=1/scale;let a=0x1234567|1,b=0x89abcd1|1;const line=new Int32Array(w);
+  for(let y=0,o=0;y<h;y++){const fresh=scale>=2||!(y&1);for(let x=0;x<w;x++,o+=4){
+    if(fresh&&(scale>=2||!(x&1))){a=xs(a);line[x]=a>>24;if(scale<2&&x+1<w)line[x+1]=a>>24}
+    b=xs(b);const n=Math.round(line[x]*kc+(b>>25)*kf),R=d[o],G=d[o+1],B=d[o+2];
+    const Y=Math.round(.299*R+.587*G+.114*B),[l,u,v]=pixel(T,Y,clamp(Math.round((B-Y)/1.772),-128,127),clamp(Math.round((R-Y)/1.402),-128,127),n);
+    d[o]=l+1.402*v;d[o+1]=l-.344136*u-.714136*v;d[o+2]=l+1.772*u}}
+  return img}
+
+const $=id=>document.getElementById(id),PRE=D.presets,SLOTS=['Portra 400','Kodak Gold','Superia 400','Ektar 100','Acros'],fresh=n=>({...structuredClone(BLANK),...structuredClone(PRE[n]),name:n});
+let films=SLOTS.map(fresh),cur=0,photo=null,plain=null,shown='',pw=0,ph=0,split=.5,spot=[.42,.55],before=null,after=null;
+const KEY='rx100-recipe-lab';try{const s=JSON.parse(localStorage.getItem(KEY));if(s)films=check(s)}catch{}
+function check(s){if(s?.camera!=='RX100'||![3,5].includes(s.films?.length))throw Error('That is not an RX100 recipe.');
+  const F=[...s.films,...SLOTS.slice(s.films.length).map(fresh)];
+  const num=(v,a,b,n)=>{if(typeof v!=='number'||!(v>=a&&v<=b))throw Error(n+' is out of range.')};
+  return F.map(x=>{const f={...structuredClone(BLANK),...x};
+    num(f.sat,0,2,'Saturation');num(f.hue,-30,30,'Hue');num(f.bright,-40,40,'Brightness');num(f.fade,0,40,'Fade');num(f.grain,0,3,'Grain');num(f.shadows,-3,3,'Shadows');num(f.highlights,-3,3,'Highlights');
+    if(f.gains?.length!==3||f.toning?.length!==4||(f.mono&&f.mono.length!==3)||!['curves','gold'].includes(f.base))throw Error('Some film settings are missing.');
+    f.gains.forEach(g=>num(g,.5,1.5,'Gain'));f.toning.forEach((t,i)=>num(t,0,i&1?40:360,'Toning'));f.mono?.forEach(t=>num(t,0,1,'B&W mix'));
+    if(f.mono&&!(f.mono[0]+f.mono[1]+f.mono[2]>0))throw Error('The B&W mix is empty.');
+    if(!/^[ -~]{1,11}$/.test(f.name||''))throw Error('Film names need 1 to 11 plain characters.');return f})}
+const pct=v=>Math.round(v*100)+'%',sgn=v=>(v>0?'+':'')+v;
+const CTL=[['colour','Saturation','sat',0,1.8,.01,pct],['colour','Hue shift','hue',-20,20,.5,v=>sgn(v)+'°'],['colour','Red','gains.0',.8,1.2,.005,v=>v.toFixed(3)],['colour','Green','gains.1',.8,1.2,.005,v=>v.toFixed(3)],['colour','Blue','gains.2',.8,1.2,.005,v=>v.toFixed(3)],
+ ['mono','Red','mono.0',0,1,.01,pct],['mono','Green','mono.1',0,1,.01,pct],['mono','Blue','mono.2',0,1,.01,pct],
+ ['tone','Shadows','shadows',-3,3,.5,sgn],['tone','Highlights','highlights',-3,3,.5,sgn],['tone','Brightness','bright',-40,40,1,sgn],['tone','Faded blacks','fade',0,40,1,String],
+ ['toning','Shadow hue','toning.0',0,359,1,v=>v+'°','hue'],['toning','Shadow tint','toning.1',0,30,1,String],['toning','Highlight hue','toning.2',0,359,1,v=>v+'°','hue'],['toning','Highlight tint','toning.3',0,30,1,String],
+ ['grainBox','Strength','grain',0,3,.05,pct]];
+const get=p=>{const[a,i]=p.split('.');return i===undefined?films[cur][a]:films[cur][a]?.[i]};
+const put=(p,v)=>{const[a,i]=p.split('.');if(i===undefined)films[cur][a]=v;else films[cur][a][i]=v};
+CTL.forEach((c,i)=>{const r=document.createElement('div');r.className='row';r.innerHTML=`<label for="c${i}">${c[1]}</label><input type="range" id="c${i}" min="${c[3]}" max="${c[4]}" step="${c[5]}" class="${c[7]||''}"><output for="c${i}"></output>`;$(c[0]).append(r);
+  r.children[1].oninput=e=>{put(c[2],+e.target.value);if(c[0]==='mono'&&films[cur].mono.every(x=>!x))put('mono.1',.01);$('preset').value='';refresh()}});
+for(const n of['',...Object.keys(PRE)])$('preset').add(new Option(n||'Custom',n));
+const HINT=['In place of Portrait','In place of Landscape','In place of Sunset (name: 7 letters)','In place of Vivid (name: 7 letters)','In place of Black & White'];
+function ui(){const f=films[cur];$('slots').innerHTML='';films.forEach((x,i)=>{const b=document.createElement('button');b.textContent=x.name||'–';b.title=HINT[i];b.setAttribute('aria-pressed',i===cur);b.onclick=()=>{cur=i;ui();refresh()};$('slots').append(b)});
+  $('name').value=f.name;$('kind').value=f.mono?'m':'c';const k=Object.keys(PRE).find(n=>JSON.stringify({...fresh(n),name:0})===JSON.stringify({...f,name:0}));$('preset').value=k||''}
+function plot(f){const c=$('plot'),r=devicePixelRatio||1,w=c.width=c.clientWidth*r,h=c.height=c.clientHeight*r,g=c.getContext('2d'),T=tables(record(f)),s=getComputedStyle(document.body),v=n=>{const t=document.createElement('i');t.style.color=`var(${n})`;document.body.append(t);const q=getComputedStyle(t).color;t.remove();return q};
+  g.lineWidth=r;g.strokeStyle=v('--rule');g.beginPath();g.moveTo(0,h);g.lineTo(w,0);g.stroke();g.lineWidth=2*r;g.strokeStyle=v('--accent');g.beginPath();T.curve.forEach((y,x)=>g.lineTo(x/255*w,h-y/255*h));g.stroke()}
+let queued=0;function refresh(){if(!queued)queued=requestAnimationFrame(()=>{queued=0;draw()})}
+function crop(){const w=$('la').width,h=$('la').height,x=2*Math.round(clamp(spot[0]*pw-w/2,0,Math.max(0,pw-w))/2),y=2*Math.round(clamp(spot[1]*ph-h/2,0,Math.max(0,ph-h))/2),g=$('la').getContext('2d',{willReadFrequently:true});g.clearRect(0,0,w,h);g.drawImage(photo,x,y,w,h,0,0,w,h);return g.getImageData(0,0,w,h)}
+function draw(){const f=films[cur],gs=+$('sharp').value;$('sharp').nextElementSibling.value=gs===-3?'off':sgn(gs);CTL.forEach((c,i)=>{const v=get(c[2]);if(v!==undefined&&v!==null){$('c'+i).value=v;$('c'+i).nextSibling.value=c[6](v)}});
+  $('colour').hidden=!!f.mono;$('mono').hidden=!f.mono;$('tagR').textContent=f.name||'After';
+  if(photo){after=develop(new ImageData(new Uint8ClampedArray(before.data),before.width),f,pw/before.width);paint();$('lb').getContext('2d').putImageData(develop(crop(),f,1),0,0)}
+  plot(f);const r={camera:'RX100',name:$('rname').value,films};$('json').value=JSON.stringify(r,null,1);try{localStorage.setItem(KEY,JSON.stringify(r))}catch{}}
+function paint(){const c=$('main'),g=c.getContext('2d'),x=Math.round(split*c.width);g.putImageData(before,0,0);if(x<c.width)g.putImageData(after,0,0,x,0,c.width-x,c.height);$('divider').style.left=split*100+'%'}
+function stamp(){const v=/^(\d{4})-(\d\d)-(\d\d)$/.exec($('dateVal').value);if(!$('dateOn').checked||!v)return plain;
+  const c=document.createElement('canvas');c.width=pw;c.height=ph;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(plain,0,0);
+  const y0=Math.max(0,ph-(Math.max(pw,ph)*.1|0)),img=g.getImageData(0,y0,pw,ph-y0),q=img.data,[R,G,B]=D.date.rgb;
+  for(const[o,a]of dateDots(pw,ph,[+v[1],+v[2],+v[3]])){const i=(o-y0*pw)*4;if(i<0)continue;[R,G,B].forEach((k,n)=>q[i+n]=Math.round(q[i+n]+(k-q[i+n])*a/15))}
+  g.putImageData(img,0,y0);return c}
+function use(p,w,h,label){plain=p;pw=w;ph=h;photo=stamp();p=photo;shown=label;const s=Math.min(1,1200/w,1200/h),c=$('main');c.width=Math.round(w*s);c.height=Math.round(h*s);const g=c.getContext('2d',{willReadFrequently:true});g.imageSmoothingQuality='high';g.drawImage(p,0,0,c.width,c.height);before=g.getImageData(0,0,c.width,c.height);$('src').textContent=label;refresh()}
+function scene(){const c=document.createElement('canvas');c.width=2400;c.height=1600;const g=c.getContext('2d'),R=(x,y,w,h,q)=>{g.fillStyle=q;g.fillRect(x,y,w,h)},L=(y0,y1,...q)=>{const l=g.createLinearGradient(0,y0,0,y1);q.forEach((k,i)=>l.addColorStop(i/(q.length-1),k));return l};
+  R(0,0,2400,900,L(0,900,'#3f78b8','#9cc3dd','#f3dfbf'));g.fillStyle='#fff6df';g.beginPath();g.arc(1830,560,70,0,7);g.fill();
+  const hill=(y,a,k,q)=>{g.fillStyle=q;g.beginPath();g.moveTo(0,1600);for(let x=0;x<=2400;x+=20)g.lineTo(x,y+a*Math.sin(x/k)+a/3*Math.sin(x/k*2.7));g.lineTo(2400,1600);g.fill()};
+  hill(800,60,390,'#7d93a3');hill(900,50,260,'#5d7a5a');hill(1030,40,330,L(1000,1600,'#6f8f3c','#3d5a26'));
+  R(260,690,640,480,L(690,1170,'#e9d9bd','#c9b08a'));g.fillStyle='#a8452f';g.beginPath();g.moveTo(210,700);g.lineTo(580,480);g.lineTo(950,700);g.fill();
+  R(340,790,130,150,'#27313a');R(690,790,130,150,'#f2c46a');R(520,900,130,270,'#2f5d78');
+  ['#f1c9ab','#d79c77','#a36a47','#5f3a26'].forEach((q,i)=>{const x=1180+i*170;g.fillStyle='#2a1d18';g.beginPath();g.arc(x,880,68,0,7);g.fill();g.fillStyle=q;g.beginPath();g.ellipse(x,900,52,66,0,0,7);g.fill();R(x-70,965,140,210,['#c8332b','#e8e4da','#2c4f9b','#e0a528'][i])});
+  for(let i=0;i<12;i++)R(200+i*100,1330,100,110,`rgb(${[0,0,0].map(()=>Math.round(8+i*22.2))})`);
+  ['#b3282d','#e0762a','#ecc832','#4a9a45','#2f9fa8','#2d56ad','#7b3f98','#d9659a'].forEach((q,i)=>R(1480+i*90,1330,90,110,q));use(c,2400,1600,'Sample scene (drawn)')}
+async function open(f){try{const b=await createImageBitmap(f);use(b,b.width,b.height,`${f.name}, ${b.width} × ${b.height}`);$('msg').textContent='Photo loaded. It stays in this page.'}catch{$('msg').textContent='That file could not be opened. Use a JPEG from the camera.'}}
+$('file').onchange=e=>{if(e.target.files[0])open(e.target.files[0]);e.target.value=''};$('sample').onclick=()=>{scene();$('msg').textContent='Sample scene. Open your own photo, shot in Creative Style Standard with Picture Effect off.'};
+const st=$('stage');st.ondragover=e=>{e.preventDefault();st.classList.add('drop')};st.ondragleave=()=>st.classList.remove('drop');st.ondrop=e=>{e.preventDefault();st.classList.remove('drop');if(e.dataTransfer.files[0])open(e.dataTransfer.files[0])};
+const vw=$('viewer');let down=null;const at=e=>{const r=vw.getBoundingClientRect();return[clamp((e.clientX-r.left)/r.width,0,1),clamp((e.clientY-r.top)/r.height,0,1)]};
+vw.onpointerdown=e=>{vw.setPointerCapture(e.pointerId);down=[e.clientX,e.clientY,false]};vw.onpointermove=e=>{if(!down)return;if(Math.abs(e.clientX-down[0])>4)down[2]=true;if(down[2]){split=at(e)[0];paint()}};
+vw.onpointerup=e=>{if(down&&!down[2]){spot=at(e);refresh()}down=null};vw.onpointercancel=()=>down=null;
+$('preset').onchange=e=>{const n=e.target.value;if(n){films[cur]=fresh(n);ui();refresh()}};$('reset').onclick=()=>{films[cur]=fresh(SLOTS[cur]);ui();refresh()};
+$('name').oninput=e=>{const v=e.target.value.replace(/[^ -~]/g,'');films[cur].name=v||'Film '+(cur+1);$('slots').children[cur].textContent=films[cur].name;refresh()};$('rname').oninput=refresh;
+$('kind').onchange=e=>{films[cur].mono=e.target.value==='m'?[.3,.59,.11]:null;$('preset').value='';refresh()};
+$('copy').onclick=async()=>{draw();try{await navigator.clipboard.writeText($('json').value);$('rmsg').textContent='Copied. Paste it to Claude in the RX100 project to build it.'}catch{$('json').select();$('rmsg').textContent='Press Ctrl+C to copy the selected text.'}};
+$('load').onclick=()=>{try{const r=JSON.parse($('json').value);films=check(r);$('rname').value=String(r.name||'My recipe');ui();refresh();$('rmsg').textContent='Recipe loaded.'}catch(e){$('rmsg').textContent=e instanceof SyntaxError?'That text is not a complete recipe.':e.message}};
+let framed=true;try{framed=window.top!==window}catch{}$('save').hidden=framed;
+$('save').onclick=async()=>{const c=document.createElement('canvas');c.width=pw;c.height=ph;const g=c.getContext('2d',{willReadFrequently:true}),f=structuredClone(films[cur]);$('save').disabled=true;
+  try{g.drawImage(photo,0,0);for(let y=0;y<ph;y+=256){const h=Math.min(256,ph-y);g.putImageData(develop(g.getImageData(0,y,pw,h),f,1),0,y);$('msg').textContent=`Saving ${Math.round((y+h)/ph*100)}%`;await new Promise(r=>setTimeout(r))}
+    const b=await new Promise(r=>c.toBlob(r,'image/jpeg',.95)),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`${f.name}.jpg`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);$('msg').textContent='Saved at full size.'}catch{$('msg').textContent='This photo is too big for this device to save. The preview still works.'}$('save').disabled=false};
+const ro=new ResizeObserver(()=>plot(films[cur]));ro.observe($('plot'));
+$('sharp').oninput=refresh;{const t=new Date();$('dateVal').value=[t.getFullYear(),String(t.getMonth()+1).padStart(2,'0'),String(t.getDate()).padStart(2,'0')].join('-')}
+$('dateOn').onchange=$('dateVal').onchange=()=>{if(plain)use(plain,pw,ph,shown)};
+ui();scene()}
+</script></body></html>
