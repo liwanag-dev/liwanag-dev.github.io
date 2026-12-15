@@ -4,7 +4,7 @@
 //   re-recorded, so the new version is fetched. Range requests (Safari/iOS audio) get a 206 slice.
 // - Fonts and icons: saved on first use.
 // - Other apps on this site (OTHER_APPS) have their own service worker: their pages, files and caches are left alone.
-const OTHER_APPS = ['richang/', 'trip/'].map(p => new URL(p, self.registration.scope).pathname);
+const OTHER_APPS = ['richang/', 'trip/', 'RX100/', 'sigma/'].map(p => new URL(p, self.registration.scope).pathname);
 const SHELL = 'shell-v2', AUDIO = 'audio-v1', STATIC = 'static-v1';
 const SHELL_FILES = ['./', 'index.html', 'voice_manifest.js', 'narrations.js', 'narration_readings.js',
   'manifest.webmanifest', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png'];
